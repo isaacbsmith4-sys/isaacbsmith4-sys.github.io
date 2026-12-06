@@ -2,7 +2,7 @@
  "sport": "CFB",
  "app": "College Football Model",
  "format": 1,
- "generated_at": "2026-12-06T02:00Z",
+ "generated_at": "2026-12-06T16:01Z",
  "plays": [
   {
    "id": "cfb-401856766-total",
@@ -9306,9 +9306,9 @@
    "edge_display": "9.5 pts",
    "tier": "2U",
    "units": 2,
-   "status": "pending",
-   "result_units": null,
-   "beat_close": null
+   "status": "win",
+   "result_units": 1.818,
+   "beat_close": true
   },
   {
    "id": "cfb-401869534-total",
@@ -9328,9 +9328,9 @@
    "edge_display": "7.3 pts",
    "tier": "1U",
    "units": 1,
-   "status": "pending",
-   "result_units": null,
-   "beat_close": null
+   "status": "win",
+   "result_units": 0.909,
+   "beat_close": true
   },
   {
    "id": "cfb-401869532-spread",
@@ -9350,9 +9350,9 @@
    "edge_display": "6.4 pts",
    "tier": "Lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "beat_close": null
+   "status": "win",
+   "result_units": 0.909,
+   "beat_close": true
   },
   {
    "id": "cfb-401869536-spread",
@@ -9390,7 +9390,7 @@
    "model_prob": 0.643,
    "market_prob": 0.5,
    "edge_prob": 0.143,
-   "ev": 0.227,
+   "ev": 0.228,
    "edge_display": "14.7 pts",
    "tier": "3U",
    "units": 3,
