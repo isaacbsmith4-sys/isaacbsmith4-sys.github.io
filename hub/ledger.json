@@ -5870,8 +5870,8 @@
   "stake": 1.0,
   "locked_at": "2026-12-09 14:44 ET",
   "backfilled": false,
-  "status": "pending",
-  "result_units": null,
+  "status": "loss",
+  "result_units": -1.0,
   "potd": true
  },
  {
@@ -5895,8 +5895,8 @@
   "stake": 1.0,
   "locked_at": "2026-12-09 14:44 ET",
   "backfilled": false,
-  "status": "pending",
-  "result_units": null,
+  "status": "loss",
+  "result_units": -1.0,
   "potd": false
  },
  {
@@ -5920,8 +5920,8 @@
   "stake": 1.0,
   "locked_at": "2026-12-09 14:44 ET",
   "backfilled": false,
-  "status": "pending",
-  "result_units": null,
+  "status": "win",
+  "result_units": 0.909,
   "potd": false
  }
 ]
