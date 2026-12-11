@@ -2,7 +2,7 @@
  "sport": "NBA",
  "app": "NBA Model",
  "format": 1,
- "generated_at": "2026-12-11T11:46Z",
+ "generated_at": "2026-12-11T22:52Z",
  "plays": [
   {
    "id": "nba-401909088-4351852-reb",
@@ -117956,8 +117956,8 @@
    "id": "nba-401909456-4395630-ast",
    "sport": "NBA",
    "date": "2026-12-11",
-   "start": "2026-12-12T01:00Z",
-   "event": "Spurs @ Celtics",
+   "start": null,
+   "event": "Spurs vs Celtics",
    "market": "prop",
    "selection": "Devin Vassell over 2.5 assists",
    "player": "Devin Vassell",
@@ -117972,148 +117972,7 @@
    "units": 1,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Victor Wembanyama in, Stephon Castle in tonight; 99 of his past games match that",
-    "Went over 2.5 in 6 of his last 10 games",
-    "About 58 minutes of teammates out tonight",
-    "Model says 53%; book says 41%; realistic \u2248 49% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 2.9,
-   "open_line": 2.5,
-   "recent": [
-    {
-     "date": "2026-11-19",
-     "opp": "Los Angeles Clippers",
-     "val": 4
-    },
-    {
-     "date": "2026-11-21",
-     "opp": "New Orleans Pelicans",
-     "val": 2
-    },
-    {
-     "date": "2026-11-23",
-     "opp": "Sacramento Kings",
-     "val": 2
-    },
-    {
-     "date": "2026-11-25",
-     "opp": "Portland Trail Blazers",
-     "val": 1
-    },
-    {
-     "date": "2026-11-27",
-     "opp": "Los Angeles Lakers",
-     "val": 3
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "Boston Celtics",
-     "val": 3
-    },
-    {
-     "date": "2026-11-30",
-     "opp": "Milwaukee Bucks",
-     "val": 9
-    },
-    {
-     "date": "2026-12-02",
-     "opp": "Toronto Raptors",
-     "val": 3
-    },
-    {
-     "date": "2026-12-04",
-     "opp": "Dallas Mavericks",
-     "val": 2
-    },
-    {
-     "date": "2026-12-08",
-     "opp": "Memphis Grizzlies",
-     "val": 5
-    }
-   ]
-  },
-  {
-   "id": "nba-401909456-4066354-reb",
-   "sport": "NBA",
-   "date": "2026-12-11",
-   "start": "2026-12-12T01:00Z",
-   "event": "Celtics vs Spurs",
-   "market": "prop",
-   "selection": "Payton Pritchard under 2.5 rebounds",
-   "player": "Payton Pritchard",
-   "line": 2.5,
-   "price": 132.0,
-   "model_prob": 0.508,
-   "market_prob": 0.404,
-   "edge_prob": 0.103,
-   "ev": 0.178,
-   "edge_display": "10%",
-   "tier": "1U",
-   "units": 1,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Jayson Tatum in, Paul George in tonight; 18 of his past games match that, where his rebounds ran 7% lower",
-    "Went over 2.5 in 4 of his last 10 games",
-    "Model says 51%; book says 40%; realistic \u2248 49% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 2.8,
-   "open_line": 2.5,
-   "recent": [
-    {
-     "date": "2026-11-18",
-     "opp": "Denver Nuggets",
-     "val": 1
-    },
-    {
-     "date": "2026-11-21",
-     "opp": "Sacramento Kings",
-     "val": 6
-    },
-    {
-     "date": "2026-11-22",
-     "opp": "Golden State Warriors",
-     "val": 1
-    },
-    {
-     "date": "2026-11-24",
-     "opp": "Washington Wizards",
-     "val": 4
-    },
-    {
-     "date": "2026-11-27",
-     "opp": "Atlanta Hawks",
-     "val": 3
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "San Antonio Spurs",
-     "val": 2
-    },
-    {
-     "date": "2026-11-30",
-     "opp": "Dallas Mavericks",
-     "val": 1
-    },
-    {
-     "date": "2026-12-02",
-     "opp": "Charlotte Hornets",
-     "val": 3
-    },
-    {
-     "date": "2026-12-05",
-     "opp": "Detroit Pistons",
-     "val": 1
-    },
-    {
-     "date": "2026-12-08",
-     "opp": "Atlanta Hawks",
-     "val": 2
-    }
-   ]
+   "beat_close": true
   },
   {
    "id": "nba-401909456-5104157-reb",
@@ -118165,86 +118024,26 @@
    ]
   },
   {
-   "id": "nba-401909456-4351852-reb",
+   "id": "nba-401909456-4845367-ast",
    "sport": "NBA",
    "date": "2026-12-11",
-   "start": "2026-12-12T01:00Z",
-   "event": "Celtics vs Spurs",
+   "start": null,
+   "event": "Spurs vs Celtics",
    "market": "prop",
-   "selection": "Mitchell Robinson under 7.5 rebounds",
-   "player": "Mitchell Robinson",
-   "line": 7.5,
-   "price": -144.0,
-   "model_prob": 0.681,
-   "market_prob": 0.552,
-   "edge_prob": 0.129,
-   "ev": 0.155,
-   "edge_display": "13%",
+   "selection": "Stephon Castle under 6.5 assists",
+   "player": "Stephon Castle",
+   "line": 6.5,
+   "price": -109.0,
+   "model_prob": 0.588,
+   "market_prob": 0.488,
+   "edge_prob": 0.1,
+   "ev": 0.127,
+   "edge_display": "10%",
    "tier": "1U",
    "units": 1,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Jayson Tatum in, Paul George in tonight; 14 of his past games match that",
-    "Went over 7.5 in 2 of his last 10 games",
-    "Early season: 7% weighted to the book's expected number",
-    "Model says 68%; book says 55%; realistic \u2248 52% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 6.3,
-   "open_line": 6.5,
-   "recent": [
-    {
-     "date": "2026-11-08",
-     "opp": "Milwaukee Bucks",
-     "val": 7
-    },
-    {
-     "date": "2026-11-10",
-     "opp": "Philadelphia 76ers",
-     "val": 6
-    },
-    {
-     "date": "2026-11-11",
-     "opp": "Toronto Raptors",
-     "val": 2
-    },
-    {
-     "date": "2026-11-15",
-     "opp": "Dallas Mavericks",
-     "val": 7
-    },
-    {
-     "date": "2026-11-16",
-     "opp": "Orlando Magic",
-     "val": 5
-    },
-    {
-     "date": "2026-11-18",
-     "opp": "Denver Nuggets",
-     "val": 4
-    },
-    {
-     "date": "2026-11-30",
-     "opp": "Dallas Mavericks",
-     "val": 8
-    },
-    {
-     "date": "2026-12-02",
-     "opp": "Charlotte Hornets",
-     "val": 5
-    },
-    {
-     "date": "2026-12-05",
-     "opp": "Detroit Pistons",
-     "val": 5
-    },
-    {
-     "date": "2026-12-08",
-     "opp": "Atlanta Hawks",
-     "val": 15
-    }
-   ]
+   "beat_close": true
   },
   {
    "id": "nba-401909456-3078576-fg3m",
@@ -118256,20 +118055,20 @@
    "selection": "Derrick White under 1.5 threes",
    "player": "Derrick White",
    "line": 1.5,
-   "price": 138.0,
-   "model_prob": 0.484,
-   "market_prob": 0.394,
-   "edge_prob": 0.09,
-   "ev": 0.153,
-   "edge_display": "9%",
-   "tier": "1U",
-   "units": 1,
+   "price": 129.0,
+   "model_prob": 0.485,
+   "market_prob": 0.409,
+   "edge_prob": 0.076,
+   "ev": 0.111,
+   "edge_display": "8%",
+   "tier": "Lean",
+   "units": 0,
    "status": "pending",
    "result_units": null,
    "why": [
     "Role: Jayson Tatum in, Paul George in tonight; 18 of his past games match that, where his 3-pointers ran 13% lower",
     "Went over 1.5 in 8 of his last 10 games",
-    "Model says 48%; book says 39%; realistic \u2248 48% (the model runs overconfident)"
+    "Model says 49%; book says 41%; realistic \u2248 48% (the model runs overconfident)"
    ],
    "flags": [],
    "proj": 1.8,
@@ -118328,111 +118127,30 @@
    ]
   },
   {
-   "id": "nba-401909456-3078576-ast",
-   "sport": "NBA",
-   "date": "2026-12-11",
-   "start": "2026-12-12T01:00Z",
-   "event": "Celtics vs Spurs",
-   "market": "prop",
-   "selection": "Derrick White under 4.5 assists",
-   "player": "Derrick White",
-   "line": 4.5,
-   "price": -109.0,
-   "model_prob": 0.595,
-   "market_prob": 0.489,
-   "edge_prob": 0.106,
-   "ev": 0.141,
-   "edge_display": "11%",
-   "tier": "1U",
-   "units": 1,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Jayson Tatum in, Paul George in tonight; 18 of his past games match that",
-    "Went over 4.5 in 7 of his last 10 games",
-    "Model says 60%; book says 49%; realistic \u2248 50% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 4.2,
-   "open_line": 4.5,
-   "recent": [
-    {
-     "date": "2026-11-16",
-     "opp": "Orlando Magic",
-     "val": 2
-    },
-    {
-     "date": "2026-11-18",
-     "opp": "Denver Nuggets",
-     "val": 8
-    },
-    {
-     "date": "2026-11-22",
-     "opp": "Golden State Warriors",
-     "val": 5
-    },
-    {
-     "date": "2026-11-24",
-     "opp": "Washington Wizards",
-     "val": 5
-    },
-    {
-     "date": "2026-11-27",
-     "opp": "Atlanta Hawks",
-     "val": 0
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "San Antonio Spurs",
-     "val": 5
-    },
-    {
-     "date": "2026-11-30",
-     "opp": "Dallas Mavericks",
-     "val": 8
-    },
-    {
-     "date": "2026-12-02",
-     "opp": "Charlotte Hornets",
-     "val": 4
-    },
-    {
-     "date": "2026-12-05",
-     "opp": "Detroit Pistons",
-     "val": 8
-    },
-    {
-     "date": "2026-12-08",
-     "opp": "Atlanta Hawks",
-     "val": 5
-    }
-   ]
-  },
-  {
    "id": "nba-401909456-4251-reb",
    "sport": "NBA",
    "date": "2026-12-11",
    "start": "2026-12-12T01:00Z",
    "event": "Celtics vs Spurs",
    "market": "prop",
-   "selection": "Paul George under 4.5 rebounds",
+   "selection": "Paul George under 5.5 rebounds",
    "player": "Paul George",
-   "line": 4.5,
-   "price": 114.0,
-   "model_prob": 0.53,
-   "market_prob": 0.438,
-   "edge_prob": 0.092,
-   "ev": 0.134,
-   "edge_display": "9%",
+   "line": 5.5,
+   "price": -154.0,
+   "model_prob": 0.669,
+   "market_prob": 0.568,
+   "edge_prob": 0.101,
+   "ev": 0.104,
+   "edge_display": "10%",
    "tier": "1U",
    "units": 1,
    "status": "pending",
    "result_units": null,
    "why": [
     "Role: Jayson Tatum in, Payton Pritchard in tonight; 18 of his past games match that",
-    "Went over 4.5 in 5 of his last 10 games",
+    "Went over 5.5 in 4 of his last 10 games",
     "Early season: 6% weighted to the book's expected number",
-    "Model says 53%; book says 44%; realistic \u2248 49% (the model runs overconfident)"
+    "Model says 67%; book says 57%; realistic \u2248 52% (the model runs overconfident)"
    ],
    "flags": [],
    "proj": 4.6,
@@ -118491,83 +118209,83 @@
    ]
   },
   {
-   "id": "nba-401909456-4065648-ast",
+   "id": "nba-401909456-4066354-reb",
    "sport": "NBA",
    "date": "2026-12-11",
    "start": "2026-12-12T01:00Z",
    "event": "Celtics vs Spurs",
    "market": "prop",
-   "selection": "Jayson Tatum under 6.5 assists",
-   "player": "Jayson Tatum",
-   "line": 6.5,
-   "price": -127.0,
-   "model_prob": 0.625,
-   "market_prob": 0.523,
-   "edge_prob": 0.102,
-   "ev": 0.117,
+   "selection": "Payton Pritchard under 3.5 rebounds",
+   "player": "Payton Pritchard",
+   "line": 3.5,
+   "price": -165.0,
+   "model_prob": 0.687,
+   "market_prob": 0.584,
+   "edge_prob": 0.103,
+   "ev": 0.103,
    "edge_display": "10%",
    "tier": "1U",
    "units": 1,
    "status": "pending",
    "result_units": null,
    "why": [
-    "Role: Paul George in, Payton Pritchard in tonight; 18 of his past games match that",
-    "Went over 6.5 in 4 of his last 10 games",
-    "Model says 62%; book says 52%; realistic \u2248 51% (the model runs overconfident)"
+    "Role: Jayson Tatum in, Paul George in tonight; 18 of his past games match that, where his rebounds ran 7% lower",
+    "Went over 3.5 in 2 of his last 10 games",
+    "Model says 69%; book says 58%; realistic \u2248 52% (the model runs overconfident)"
    ],
    "flags": [],
-   "proj": 5.9,
-   "open_line": 6.5,
+   "proj": 2.8,
+   "open_line": 2.5,
    "recent": [
-    {
-     "date": "2026-11-16",
-     "opp": "Orlando Magic",
-     "val": 4
-    },
     {
      "date": "2026-11-18",
      "opp": "Denver Nuggets",
-     "val": 3
+     "val": 1
+    },
+    {
+     "date": "2026-11-21",
+     "opp": "Sacramento Kings",
+     "val": 6
     },
     {
      "date": "2026-11-22",
      "opp": "Golden State Warriors",
-     "val": 6
+     "val": 1
     },
     {
      "date": "2026-11-24",
      "opp": "Washington Wizards",
-     "val": 8
+     "val": 4
     },
     {
      "date": "2026-11-27",
      "opp": "Atlanta Hawks",
-     "val": 5
+     "val": 3
     },
     {
      "date": "2026-11-29",
      "opp": "San Antonio Spurs",
-     "val": 7
+     "val": 2
     },
     {
      "date": "2026-11-30",
      "opp": "Dallas Mavericks",
-     "val": 10
+     "val": 1
     },
     {
      "date": "2026-12-02",
      "opp": "Charlotte Hornets",
-     "val": 7
+     "val": 3
     },
     {
      "date": "2026-12-05",
      "opp": "Detroit Pistons",
-     "val": 6
+     "val": 1
     },
     {
      "date": "2026-12-08",
      "opp": "Atlanta Hawks",
-     "val": 3
+     "val": 2
     }
    ]
   },
@@ -118581,12 +118299,12 @@
    "selection": "Derrick White under 3.5 rebounds",
    "player": "Derrick White",
    "line": 3.5,
-   "price": -136.0,
+   "price": -139.0,
    "model_prob": 0.636,
-   "market_prob": 0.539,
-   "edge_prob": 0.097,
-   "ev": 0.103,
-   "edge_display": "10%",
+   "market_prob": 0.544,
+   "edge_prob": 0.092,
+   "ev": 0.093,
+   "edge_display": "9%",
    "tier": "1U",
    "units": 1,
    "status": "pending",
@@ -118653,6 +118371,87 @@
    ]
   },
   {
+   "id": "nba-401909456-3078576-ast",
+   "sport": "NBA",
+   "date": "2026-12-11",
+   "start": "2026-12-12T01:00Z",
+   "event": "Celtics vs Spurs",
+   "market": "prop",
+   "selection": "Derrick White under 4.5 assists",
+   "player": "Derrick White",
+   "line": 4.5,
+   "price": -122.0,
+   "model_prob": 0.596,
+   "market_prob": 0.514,
+   "edge_prob": 0.082,
+   "ev": 0.085,
+   "edge_display": "8%",
+   "tier": "Lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "why": [
+    "Role: Jayson Tatum in, Paul George in tonight; 18 of his past games match that",
+    "Went over 4.5 in 7 of his last 10 games",
+    "Model says 60%; book says 51%; realistic \u2248 50% (the model runs overconfident)"
+   ],
+   "flags": [],
+   "proj": 4.2,
+   "open_line": 4.5,
+   "recent": [
+    {
+     "date": "2026-11-16",
+     "opp": "Orlando Magic",
+     "val": 2
+    },
+    {
+     "date": "2026-11-18",
+     "opp": "Denver Nuggets",
+     "val": 8
+    },
+    {
+     "date": "2026-11-22",
+     "opp": "Golden State Warriors",
+     "val": 5
+    },
+    {
+     "date": "2026-11-24",
+     "opp": "Washington Wizards",
+     "val": 5
+    },
+    {
+     "date": "2026-11-27",
+     "opp": "Atlanta Hawks",
+     "val": 0
+    },
+    {
+     "date": "2026-11-29",
+     "opp": "San Antonio Spurs",
+     "val": 5
+    },
+    {
+     "date": "2026-11-30",
+     "opp": "Dallas Mavericks",
+     "val": 8
+    },
+    {
+     "date": "2026-12-02",
+     "opp": "Charlotte Hornets",
+     "val": 4
+    },
+    {
+     "date": "2026-12-05",
+     "opp": "Detroit Pistons",
+     "val": 8
+    },
+    {
+     "date": "2026-12-08",
+     "opp": "Atlanta Hawks",
+     "val": 5
+    }
+   ]
+  },
+  {
    "id": "nba-401909456-5104157-ast",
    "sport": "NBA",
    "date": "2026-12-11",
@@ -118675,213 +118474,6 @@
    "beat_close": false
   },
   {
-   "id": "nba-401909456-4065648-fg3m",
-   "sport": "NBA",
-   "date": "2026-12-11",
-   "start": "2026-12-12T01:00Z",
-   "event": "Celtics vs Spurs",
-   "market": "prop",
-   "selection": "Jayson Tatum under 2.5 threes",
-   "player": "Jayson Tatum",
-   "line": 2.5,
-   "price": 107.0,
-   "model_prob": 0.517,
-   "market_prob": 0.452,
-   "edge_prob": 0.065,
-   "ev": 0.07,
-   "edge_display": "6%",
-   "tier": "Lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Paul George in, Payton Pritchard in tonight; 18 of his past games match that",
-    "Went over 2.5 in 6 of his last 10 games",
-    "Model says 52%; book says 45%; realistic \u2248 49% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 2.7,
-   "open_line": 2.5,
-   "recent": [
-    {
-     "date": "2026-11-16",
-     "opp": "Orlando Magic",
-     "val": 3
-    },
-    {
-     "date": "2026-11-18",
-     "opp": "Denver Nuggets",
-     "val": 3
-    },
-    {
-     "date": "2026-11-22",
-     "opp": "Golden State Warriors",
-     "val": 4
-    },
-    {
-     "date": "2026-11-24",
-     "opp": "Washington Wizards",
-     "val": 6
-    },
-    {
-     "date": "2026-11-27",
-     "opp": "Atlanta Hawks",
-     "val": 1
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "San Antonio Spurs",
-     "val": 1
-    },
-    {
-     "date": "2026-11-30",
-     "opp": "Dallas Mavericks",
-     "val": 2
-    },
-    {
-     "date": "2026-12-02",
-     "opp": "Charlotte Hornets",
-     "val": 0
-    },
-    {
-     "date": "2026-12-05",
-     "opp": "Detroit Pistons",
-     "val": 4
-    },
-    {
-     "date": "2026-12-08",
-     "opp": "Atlanta Hawks",
-     "val": 7
-    }
-   ]
-  },
-  {
-   "id": "nba-401909456-4066259-fg3m",
-   "sport": "NBA",
-   "date": "2026-12-11",
-   "start": "2026-12-12T01:00Z",
-   "event": "Spurs @ Celtics",
-   "market": "prop",
-   "selection": "De'Aaron Fox under 1.5 threes",
-   "player": "De'Aaron Fox",
-   "line": 1.5,
-   "price": -208.0,
-   "model_prob": 0.708,
-   "market_prob": 0.633,
-   "edge_prob": 0.075,
-   "ev": 0.049,
-   "edge_display": "7%",
-   "tier": "Lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Victor Wembanyama in, Stephon Castle in tonight; 96 of his past games match that, where his 3-pointers ran 10% lower",
-    "Went over 1.5 in 2 of his last 10 games",
-    "About 58 minutes of teammates out tonight",
-    "Model says 71%; book says 63%; realistic \u2248 52% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 1.1,
-   "open_line": 1.5,
-   "recent": [
-    {
-     "date": "2026-11-13",
-     "opp": "Golden State Warriors",
-     "val": 0
-    },
-    {
-     "date": "2026-11-17",
-     "opp": "Detroit Pistons",
-     "val": 0
-    },
-    {
-     "date": "2026-11-19",
-     "opp": "Los Angeles Clippers",
-     "val": 0
-    },
-    {
-     "date": "2026-11-21",
-     "opp": "New Orleans Pelicans",
-     "val": 0
-    },
-    {
-     "date": "2026-11-27",
-     "opp": "Los Angeles Lakers",
-     "val": 0
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "Boston Celtics",
-     "val": 0
-    },
-    {
-     "date": "2026-11-30",
-     "opp": "Milwaukee Bucks",
-     "val": 1
-    },
-    {
-     "date": "2026-12-02",
-     "opp": "Toronto Raptors",
-     "val": 2
-    },
-    {
-     "date": "2026-12-04",
-     "opp": "Dallas Mavericks",
-     "val": 1
-    },
-    {
-     "date": "2026-12-08",
-     "opp": "Memphis Grizzlies",
-     "val": 2
-    }
-   ]
-  },
-  {
-   "id": "nba-401909456-4397424-fg3m",
-   "sport": "NBA",
-   "date": "2026-12-11",
-   "start": null,
-   "event": "Celtics vs Spurs",
-   "market": "prop",
-   "selection": "Neemias Queta under 0.5 threes",
-   "player": "Neemias Queta",
-   "line": 0.5,
-   "price": -267.0,
-   "model_prob": 0.762,
-   "market_prob": 0.684,
-   "edge_prob": 0.078,
-   "ev": 0.048,
-   "edge_display": "8%",
-   "tier": "Lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "beat_close": null
-  },
-  {
-   "id": "nba-401909456-4845367-reb",
-   "sport": "NBA",
-   "date": "2026-12-11",
-   "start": null,
-   "event": "Spurs vs Celtics",
-   "market": "prop",
-   "selection": "Stephon Castle under 5.5 rebounds",
-   "player": "Stephon Castle",
-   "line": 5.5,
-   "price": -124.0,
-   "model_prob": 0.579,
-   "market_prob": 0.518,
-   "edge_prob": 0.061,
-   "ev": 0.047,
-   "edge_display": "6%",
-   "tier": "Lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "beat_close": false
-  },
-  {
    "id": "nba-401909456-4251-ast",
    "sport": "NBA",
    "date": "2026-12-11",
@@ -118891,11 +118483,11 @@
    "selection": "Paul George under 3.5 assists",
    "player": "Paul George",
    "line": 3.5,
-   "price": -123.0,
+   "price": -121.0,
    "model_prob": 0.577,
-   "market_prob": 0.516,
-   "edge_prob": 0.061,
-   "ev": 0.047,
+   "market_prob": 0.512,
+   "edge_prob": 0.065,
+   "ev": 0.054,
    "edge_display": "6%",
    "tier": "Lean",
    "units": 0,
@@ -118905,7 +118497,7 @@
     "Role: Jayson Tatum in, Payton Pritchard in tonight; 18 of his past games match that",
     "Went over 3.5 in 5 of his last 10 games",
     "Early season: 6% weighted to the book's expected number",
-    "Model says 58%; book says 52%; realistic \u2248 50% (the model runs overconfident)"
+    "Model says 58%; book says 51%; realistic \u2248 50% (the model runs overconfident)"
    ],
    "flags": [],
    "proj": 3.4,
@@ -118964,43 +118556,43 @@
    ]
   },
   {
-   "id": "nba-401909456-4397424-ast",
+   "id": "nba-401909456-4065648-fg3m",
    "sport": "NBA",
    "date": "2026-12-11",
    "start": "2026-12-12T01:00Z",
    "event": "Celtics vs Spurs",
    "market": "prop",
-   "selection": "Neemias Queta under 1.5 assists",
-   "player": "Neemias Queta",
-   "line": 1.5,
-   "price": 110.0,
-   "model_prob": 0.498,
-   "market_prob": 0.447,
-   "edge_prob": 0.051,
-   "ev": 0.045,
-   "edge_display": "5%",
+   "selection": "Jayson Tatum under 2.5 threes",
+   "player": "Jayson Tatum",
+   "line": 2.5,
+   "price": 103.0,
+   "model_prob": 0.517,
+   "market_prob": 0.462,
+   "edge_prob": 0.056,
+   "ev": 0.05,
+   "edge_display": "6%",
    "tier": "Light lean",
    "units": 0,
    "status": "pending",
    "result_units": null,
    "why": [
-    "Role: Jayson Tatum in, Paul George in tonight; 17 of his past games match that, where his assists ran 5% higher",
-    "Went over 1.5 in 7 of his last 10 games",
-    "Model says 50%; book says 45%; realistic \u2248 48% (the model runs overconfident)"
+    "Role: Paul George in, Payton Pritchard in tonight; 18 of his past games match that",
+    "Went over 2.5 in 6 of his last 10 games",
+    "Model says 52%; book says 46%; realistic \u2248 49% (the model runs overconfident)"
    ],
    "flags": [],
-   "proj": 1.8,
-   "open_line": 1.5,
+   "proj": 2.7,
+   "open_line": 2.5,
    "recent": [
+    {
+     "date": "2026-11-16",
+     "opp": "Orlando Magic",
+     "val": 3
+    },
     {
      "date": "2026-11-18",
      "opp": "Denver Nuggets",
      "val": 3
-    },
-    {
-     "date": "2026-11-21",
-     "opp": "Sacramento Kings",
-     "val": 1
     },
     {
      "date": "2026-11-22",
@@ -119010,17 +118602,17 @@
     {
      "date": "2026-11-24",
      "opp": "Washington Wizards",
-     "val": 2
+     "val": 6
     },
     {
      "date": "2026-11-27",
      "opp": "Atlanta Hawks",
-     "val": 3
+     "val": 1
     },
     {
      "date": "2026-11-29",
      "opp": "San Antonio Spurs",
-     "val": 0
+     "val": 1
     },
     {
      "date": "2026-11-30",
@@ -119035,94 +118627,301 @@
     {
      "date": "2026-12-05",
      "opp": "Detroit Pistons",
-     "val": 2
+     "val": 4
     },
     {
      "date": "2026-12-08",
      "opp": "Atlanta Hawks",
-     "val": 3
+     "val": 7
     }
    ]
   },
   {
-   "id": "nba-401909456-4845367-ast",
+   "id": "nba-401909456-4397424-fg3m",
+   "sport": "NBA",
+   "date": "2026-12-11",
+   "start": null,
+   "event": "Celtics vs Spurs",
+   "market": "prop",
+   "selection": "Neemias Queta under 0.5 threes",
+   "player": "Neemias Queta",
+   "line": 0.5,
+   "price": -267.0,
+   "model_prob": 0.762,
+   "market_prob": 0.684,
+   "edge_prob": 0.078,
+   "ev": 0.048,
+   "edge_display": "8%",
+   "tier": "Lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": null
+  },
+  {
+   "id": "nba-401909456-4845367-reb",
+   "sport": "NBA",
+   "date": "2026-12-11",
+   "start": null,
+   "event": "Spurs vs Celtics",
+   "market": "prop",
+   "selection": "Stephon Castle under 5.5 rebounds",
+   "player": "Stephon Castle",
+   "line": 5.5,
+   "price": -124.0,
+   "model_prob": 0.579,
+   "market_prob": 0.518,
+   "edge_prob": 0.061,
+   "ev": 0.047,
+   "edge_display": "6%",
+   "tier": "Lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": true
+  },
+  {
+   "id": "nba-401909456-4351852-reb",
    "sport": "NBA",
    "date": "2026-12-11",
    "start": "2026-12-12T01:00Z",
-   "event": "Spurs @ Celtics",
+   "event": "Celtics vs Spurs",
    "market": "prop",
-   "selection": "Stephon Castle under 6.5 assists",
-   "player": "Stephon Castle",
+   "selection": "Mitchell Robinson under 6.5 rebounds",
+   "player": "Mitchell Robinson",
    "line": 6.5,
-   "price": -113.0,
-   "model_prob": 0.55,
-   "market_prob": 0.497,
-   "edge_prob": 0.053,
-   "ev": 0.037,
-   "edge_display": "5%",
+   "price": -121.0,
+   "model_prob": 0.571,
+   "market_prob": 0.512,
+   "edge_prob": 0.059,
+   "ev": 0.043,
+   "edge_display": "6%",
    "tier": "Light lean",
    "units": 0,
    "status": "pending",
    "result_units": null,
    "why": [
-    "Role: Victor Wembanyama in, Dylan Harper in tonight; 93 of his past games match that",
-    "Went over 6.5 in 7 of his last 10 games",
-    "About 58 minutes of teammates out tonight",
-    "Model says 55%; book says 50%; realistic \u2248 49% (the model runs overconfident)"
+    "Role: Jayson Tatum in, Paul George in tonight; 14 of his past games match that",
+    "Went over 6.5 in 4 of his last 10 games",
+    "Early season: 7% weighted to the book's expected number",
+    "Model says 57%; book says 51%; realistic \u2248 50% (the model runs overconfident)"
    ],
    "flags": [],
-   "proj": 6.4,
+   "proj": 6.3,
    "open_line": 6.5,
    "recent": [
     {
-     "date": "2026-11-17",
-     "opp": "Detroit Pistons",
+     "date": "2026-11-08",
+     "opp": "Milwaukee Bucks",
      "val": 7
     },
     {
-     "date": "2026-11-19",
-     "opp": "Los Angeles Clippers",
-     "val": 12
-    },
-    {
-     "date": "2026-11-21",
-     "opp": "New Orleans Pelicans",
+     "date": "2026-11-10",
+     "opp": "Philadelphia 76ers",
      "val": 6
     },
     {
-     "date": "2026-11-23",
-     "opp": "Sacramento Kings",
-     "val": 11
+     "date": "2026-11-11",
+     "opp": "Toronto Raptors",
+     "val": 2
     },
     {
-     "date": "2026-11-25",
-     "opp": "Portland Trail Blazers",
-     "val": 9
+     "date": "2026-11-15",
+     "opp": "Dallas Mavericks",
+     "val": 7
     },
     {
-     "date": "2026-11-27",
-     "opp": "Los Angeles Lakers",
-     "val": 9
+     "date": "2026-11-16",
+     "opp": "Orlando Magic",
+     "val": 5
     },
     {
-     "date": "2026-11-29",
-     "opp": "Boston Celtics",
-     "val": 9
+     "date": "2026-11-18",
+     "opp": "Denver Nuggets",
+     "val": 4
     },
     {
      "date": "2026-11-30",
-     "opp": "Milwaukee Bucks",
+     "opp": "Dallas Mavericks",
      "val": 8
     },
     {
-     "date": "2026-12-04",
+     "date": "2026-12-02",
+     "opp": "Charlotte Hornets",
+     "val": 5
+    },
+    {
+     "date": "2026-12-05",
+     "opp": "Detroit Pistons",
+     "val": 5
+    },
+    {
+     "date": "2026-12-08",
+     "opp": "Atlanta Hawks",
+     "val": 15
+    }
+   ]
+  },
+  {
+   "id": "nba-401909456-4066354-fg3m",
+   "sport": "NBA",
+   "date": "2026-12-11",
+   "start": "2026-12-12T01:00Z",
+   "event": "Celtics vs Spurs",
+   "market": "prop",
+   "selection": "Payton Pritchard under 2.5 threes",
+   "player": "Payton Pritchard",
+   "line": 2.5,
+   "price": -157.0,
+   "model_prob": 0.633,
+   "market_prob": 0.572,
+   "edge_prob": 0.061,
+   "ev": 0.037,
+   "edge_display": "6%",
+   "tier": "Lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "why": [
+    "Role: Jayson Tatum in, Paul George in tonight; 18 of his past games match that",
+    "Went over 2.5 in 4 of his last 10 games",
+    "Model says 63%; book says 57%; realistic \u2248 51% (the model runs overconfident)"
+   ],
+   "flags": [],
+   "proj": 2.2,
+   "open_line": 2.5,
+   "recent": [
+    {
+     "date": "2026-11-18",
+     "opp": "Denver Nuggets",
+     "val": 3
+    },
+    {
+     "date": "2026-11-21",
+     "opp": "Sacramento Kings",
+     "val": 0
+    },
+    {
+     "date": "2026-11-22",
+     "opp": "Golden State Warriors",
+     "val": 1
+    },
+    {
+     "date": "2026-11-24",
+     "opp": "Washington Wizards",
+     "val": 4
+    },
+    {
+     "date": "2026-11-27",
+     "opp": "Atlanta Hawks",
+     "val": 2
+    },
+    {
+     "date": "2026-11-29",
+     "opp": "San Antonio Spurs",
+     "val": 3
+    },
+    {
+     "date": "2026-11-30",
      "opp": "Dallas Mavericks",
      "val": 4
     },
     {
+     "date": "2026-12-02",
+     "opp": "Charlotte Hornets",
+     "val": 2
+    },
+    {
+     "date": "2026-12-05",
+     "opp": "Detroit Pistons",
+     "val": 1
+    },
+    {
+     "date": "2026-12-08",
+     "opp": "Atlanta Hawks",
+     "val": 2
+    }
+   ]
+  },
+  {
+   "id": "nba-401909456-4066259-fg3m",
+   "sport": "NBA",
+   "date": "2026-12-11",
+   "start": "2026-12-12T01:00Z",
+   "event": "Spurs @ Celtics",
+   "market": "prop",
+   "selection": "De'Aaron Fox under 1.5 threes",
+   "player": "De'Aaron Fox",
+   "line": 1.5,
+   "price": -219.0,
+   "model_prob": 0.709,
+   "market_prob": 0.644,
+   "edge_prob": 0.064,
+   "ev": 0.033,
+   "edge_display": "6%",
+   "tier": "Lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "why": [
+    "Role: Victor Wembanyama in, Stephon Castle in tonight; 96 of his past games match that, where his 3-pointers ran 10% lower",
+    "Went over 1.5 in 2 of his last 10 games",
+    "About 58 minutes of teammates out tonight",
+    "Model says 71%; book says 64%; realistic \u2248 53% (the model runs overconfident)"
+   ],
+   "flags": [],
+   "proj": 1.1,
+   "open_line": 1.5,
+   "recent": [
+    {
+     "date": "2026-11-13",
+     "opp": "Golden State Warriors",
+     "val": 0
+    },
+    {
+     "date": "2026-11-17",
+     "opp": "Detroit Pistons",
+     "val": 0
+    },
+    {
+     "date": "2026-11-19",
+     "opp": "Los Angeles Clippers",
+     "val": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opp": "New Orleans Pelicans",
+     "val": 0
+    },
+    {
+     "date": "2026-11-27",
+     "opp": "Los Angeles Lakers",
+     "val": 0
+    },
+    {
+     "date": "2026-11-29",
+     "opp": "Boston Celtics",
+     "val": 0
+    },
+    {
+     "date": "2026-11-30",
+     "opp": "Milwaukee Bucks",
+     "val": 1
+    },
+    {
+     "date": "2026-12-02",
+     "opp": "Toronto Raptors",
+     "val": 2
+    },
+    {
+     "date": "2026-12-04",
+     "opp": "Dallas Mavericks",
+     "val": 1
+    },
+    {
      "date": "2026-12-08",
      "opp": "Memphis Grizzlies",
-     "val": 4
+     "val": 2
     }
    ]
   },
@@ -119149,6 +118948,190 @@
    "beat_close": true
   },
   {
+   "id": "nba-401909456-4065648-ast",
+   "sport": "NBA",
+   "date": "2026-12-11",
+   "start": "2026-12-12T01:00Z",
+   "event": "Celtics vs Spurs",
+   "market": "prop",
+   "selection": "Jayson Tatum under 6.5 assists",
+   "player": "Jayson Tatum",
+   "line": 6.5,
+   "price": -156.0,
+   "model_prob": 0.627,
+   "market_prob": 0.571,
+   "edge_prob": 0.057,
+   "ev": 0.029,
+   "edge_display": "6%",
+   "tier": "Light lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "why": [
+    "Role: Paul George in, Payton Pritchard in tonight; 18 of his past games match that",
+    "Went over 6.5 in 4 of his last 10 games",
+    "Model says 63%; book says 57%; realistic \u2248 51% (the model runs overconfident)"
+   ],
+   "flags": [],
+   "proj": 5.9,
+   "open_line": 6.5,
+   "recent": [
+    {
+     "date": "2026-11-16",
+     "opp": "Orlando Magic",
+     "val": 4
+    },
+    {
+     "date": "2026-11-18",
+     "opp": "Denver Nuggets",
+     "val": 3
+    },
+    {
+     "date": "2026-11-22",
+     "opp": "Golden State Warriors",
+     "val": 6
+    },
+    {
+     "date": "2026-11-24",
+     "opp": "Washington Wizards",
+     "val": 8
+    },
+    {
+     "date": "2026-11-27",
+     "opp": "Atlanta Hawks",
+     "val": 5
+    },
+    {
+     "date": "2026-11-29",
+     "opp": "San Antonio Spurs",
+     "val": 7
+    },
+    {
+     "date": "2026-11-30",
+     "opp": "Dallas Mavericks",
+     "val": 10
+    },
+    {
+     "date": "2026-12-02",
+     "opp": "Charlotte Hornets",
+     "val": 7
+    },
+    {
+     "date": "2026-12-05",
+     "opp": "Detroit Pistons",
+     "val": 6
+    },
+    {
+     "date": "2026-12-08",
+     "opp": "Atlanta Hawks",
+     "val": 3
+    }
+   ]
+  },
+  {
+   "id": "nba-401909456-4397424-ast",
+   "sport": "NBA",
+   "date": "2026-12-11",
+   "start": null,
+   "event": "Celtics vs Spurs",
+   "market": "prop",
+   "selection": "Neemias Queta under 1.5 assists",
+   "player": "Neemias Queta",
+   "line": 1.5,
+   "price": 106.0,
+   "model_prob": 0.499,
+   "market_prob": 0.455,
+   "edge_prob": 0.044,
+   "ev": 0.028,
+   "edge_display": "4%",
+   "tier": "Light lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": true
+  },
+  {
+   "id": "nba-401909456-4065648-reb",
+   "sport": "NBA",
+   "date": "2026-12-11",
+   "start": "2026-12-12T01:00Z",
+   "event": "Celtics vs Spurs",
+   "market": "prop",
+   "selection": "Jayson Tatum under 7.5 rebounds",
+   "player": "Jayson Tatum",
+   "line": 7.5,
+   "price": -113.0,
+   "model_prob": 0.541,
+   "market_prob": 0.497,
+   "edge_prob": 0.044,
+   "ev": 0.019,
+   "edge_display": "4%",
+   "tier": "Light lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "why": [
+    "Role: Paul George in, Payton Pritchard in tonight; 18 of his past games match that, where his rebounds ran 12% lower",
+    "Went over 7.5 in 6 of his last 10 games",
+    "Model says 54%; book says 50%; realistic \u2248 49% (the model runs overconfident)"
+   ],
+   "flags": [],
+   "proj": 7.5,
+   "open_line": 7.5,
+   "recent": [
+    {
+     "date": "2026-11-16",
+     "opp": "Orlando Magic",
+     "val": 12
+    },
+    {
+     "date": "2026-11-18",
+     "opp": "Denver Nuggets",
+     "val": 8
+    },
+    {
+     "date": "2026-11-22",
+     "opp": "Golden State Warriors",
+     "val": 10
+    },
+    {
+     "date": "2026-11-24",
+     "opp": "Washington Wizards",
+     "val": 6
+    },
+    {
+     "date": "2026-11-27",
+     "opp": "Atlanta Hawks",
+     "val": 9
+    },
+    {
+     "date": "2026-11-29",
+     "opp": "San Antonio Spurs",
+     "val": 7
+    },
+    {
+     "date": "2026-11-30",
+     "opp": "Dallas Mavericks",
+     "val": 7
+    },
+    {
+     "date": "2026-12-02",
+     "opp": "Charlotte Hornets",
+     "val": 11
+    },
+    {
+     "date": "2026-12-05",
+     "opp": "Detroit Pistons",
+     "val": 6
+    },
+    {
+     "date": "2026-12-08",
+     "opp": "Atlanta Hawks",
+     "val": 10
+    }
+   ]
+  },
+  {
    "id": "nba-401909456-5104157-fg3m",
    "sport": "NBA",
    "date": "2026-12-11",
@@ -119168,7 +119151,7 @@
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "beat_close": false
+   "beat_close": null
   },
   {
    "id": "nba-401909456-4066259-ast",
@@ -119190,7 +119173,88 @@
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "beat_close": false
+   "beat_close": null
+  },
+  {
+   "id": "nba-401909456-4066354-ast",
+   "sport": "NBA",
+   "date": "2026-12-11",
+   "start": "2026-12-12T01:00Z",
+   "event": "Celtics vs Spurs",
+   "market": "prop",
+   "selection": "Payton Pritchard under 4.5 assists",
+   "player": "Payton Pritchard",
+   "line": 4.5,
+   "price": -155.0,
+   "model_prob": 0.61,
+   "market_prob": 0.569,
+   "edge_prob": 0.041,
+   "ev": 0.003,
+   "edge_display": "4%",
+   "tier": "Light lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "why": [
+    "Role: Jayson Tatum in, Paul George in tonight; 18 of his past games match that",
+    "Went over 4.5 in 5 of his last 10 games",
+    "Model says 61%; book says 57%; realistic \u2248 51% (the model runs overconfident)"
+   ],
+   "flags": [],
+   "proj": 4.1,
+   "open_line": 3.5,
+   "recent": [
+    {
+     "date": "2026-11-18",
+     "opp": "Denver Nuggets",
+     "val": 2
+    },
+    {
+     "date": "2026-11-21",
+     "opp": "Sacramento Kings",
+     "val": 8
+    },
+    {
+     "date": "2026-11-22",
+     "opp": "Golden State Warriors",
+     "val": 4
+    },
+    {
+     "date": "2026-11-24",
+     "opp": "Washington Wizards",
+     "val": 2
+    },
+    {
+     "date": "2026-11-27",
+     "opp": "Atlanta Hawks",
+     "val": 4
+    },
+    {
+     "date": "2026-11-29",
+     "opp": "San Antonio Spurs",
+     "val": 9
+    },
+    {
+     "date": "2026-11-30",
+     "opp": "Dallas Mavericks",
+     "val": 2
+    },
+    {
+     "date": "2026-12-02",
+     "opp": "Charlotte Hornets",
+     "val": 5
+    },
+    {
+     "date": "2026-12-05",
+     "opp": "Detroit Pistons",
+     "val": 5
+    },
+    {
+     "date": "2026-12-08",
+     "opp": "Atlanta Hawks",
+     "val": 5
+    }
+   ]
   },
   {
    "id": "nba-401909456-4845367-fg3m",
@@ -119212,7 +119276,7 @@
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "beat_close": false
+   "beat_close": null
   }
  ]
 }
