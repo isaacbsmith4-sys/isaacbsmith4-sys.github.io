@@ -1,7 +1,7 @@
 {
  "sport": "NCAAB",
  "format": 1,
- "generated_at": "2026-12-11T11:38Z",
+ "generated_at": "2026-12-11T22:41Z",
  "games": [
   {
    "id": "ncaab-401917565",
@@ -456,7 +456,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Metro",
-     "Model rank": 330,
+     "Model rank": 329,
      "Overall rating (pts/100 vs avg)": -13.0,
      "Adj. offense (pts/100 vs avg)": -10.7,
      "Adj. defense (pts/100 vs avg)": -2.3,
@@ -700,9 +700,9 @@
      "Conference": "Mountain West",
      "Model rank": 325,
      "Overall rating (pts/100 vs avg)": -12.8,
-     "Adj. offense (pts/100 vs avg)": -4.5,
-     "Adj. defense (pts/100 vs avg)": -8.3,
-     "Tempo (possessions)": 73.0,
+     "Adj. offense (pts/100 vs avg)": -4.6,
+     "Adj. defense (pts/100 vs avg)": -8.2,
+     "Tempo (possessions)": 73.1,
      "Last 5": "3-2"
     }
    },
@@ -1166,25 +1166,25 @@
    "id": "ncaab-401926231",
    "date": "2026-12-11",
    "start": "2026-12-11T17:00Z",
-   "status": "pre",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Denver",
     "short": "Denver",
     "abbr": "DEN",
-    "record": "3-8",
-    "score": null,
+    "record": "4-8",
+    "score": 81,
     "rest_days": 2,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "WCC",
-     "Model rank": 218,
-     "Overall rating (pts/100 vs avg)": -4.4,
-     "Adj. offense (pts/100 vs avg)": 0.3,
-     "Adj. defense (pts/100 vs avg)": -4.6,
-     "Tempo (possessions)": 64.9,
+     "Model rank": 213,
+     "Overall rating (pts/100 vs avg)": -3.8,
+     "Adj. offense (pts/100 vs avg)": 1.3,
+     "Adj. defense (pts/100 vs avg)": -5.1,
+     "Tempo (possessions)": 64.2,
      "Last 5": "2-3"
     }
    },
@@ -1192,18 +1192,18 @@
     "name": "UTSA",
     "short": "UTSA",
     "abbr": "UTSA",
-    "record": "4-6",
-    "score": null,
+    "record": "4-7",
+    "score": 73,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "American",
-     "Model rank": 328,
-     "Overall rating (pts/100 vs avg)": -12.9,
-     "Adj. offense (pts/100 vs avg)": -7.4,
-     "Adj. defense (pts/100 vs avg)": -5.5,
-     "Tempo (possessions)": 72.8,
+     "Model rank": 332,
+     "Overall rating (pts/100 vs avg)": -13.5,
+     "Adj. offense (pts/100 vs avg)": -6.9,
+     "Adj. defense (pts/100 vs avg)": -6.6,
+     "Tempo (possessions)": 72.1,
      "Last 5": "1-4"
     }
    },
@@ -1213,15 +1213,15 @@
     "spread_open": -2.5,
     "total": 145.5,
     "total_open": 146.5,
-    "home_ml": -124.0,
-    "away_ml": 103.0,
+    "home_ml": -120.0,
+    "away_ml": 100.0,
     "home_ml_open": -132.0,
     "away_ml_open": 109.0
    },
    "model": {
     "spread": -0.4,
     "total": 149.4,
-    "home_win_prob": 0.514
+    "home_win_prob": 0.516
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
@@ -1231,15 +1231,15 @@
    "id": "ncaab-401927372",
    "date": "2026-12-11",
    "start": "2026-12-11T17:00Z",
-   "status": "pre",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Brescia",
     "short": "Brescia",
     "abbr": "BRES",
-    "record": "0-2",
-    "score": null,
+    "record": "0-3",
+    "score": 62,
     "rest_days": 6,
     "b2b": false,
     "injuries": [],
@@ -1251,8 +1251,8 @@
     "name": "Evansville",
     "short": "Evansville",
     "abbr": "EVAN",
-    "record": "6-4",
-    "score": null,
+    "record": "7-4",
+    "score": 105,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
@@ -1260,9 +1260,9 @@
      "Conference": "MVC",
      "Model rank": 256,
      "Overall rating (pts/100 vs avg)": -7.3,
-     "Adj. offense (pts/100 vs avg)": -1.2,
-     "Adj. defense (pts/100 vs avg)": -6.1,
-     "Tempo (possessions)": 64.7,
+     "Adj. offense (pts/100 vs avg)": -1.3,
+     "Adj. defense (pts/100 vs avg)": -6.0,
+     "Tempo (possessions)": 65.5,
      "Last 5": "3-2"
     }
    },
@@ -1321,19 +1321,19 @@
    },
    "lines": {
     "book": "DraftKings",
-    "spread": 12.5,
+    "spread": 11.5,
     "spread_open": 11.5,
     "total": 145.5,
     "total_open": 144.5,
-    "home_ml": 573.0,
-    "away_ml": -780.0,
+    "home_ml": 531.0,
+    "away_ml": -720.0,
     "home_ml_open": 417.0,
     "away_ml_open": -544.0
    },
    "model": {
-    "spread": 8.9,
+    "spread": 8.8,
     "total": 149.2,
-    "home_win_prob": 0.21
+    "home_win_prob": 0.212
    },
    "notes": [
     "Early season: model line is 33% the market's view of these teams"
@@ -1360,7 +1360,7 @@
      "Model rank": 299,
      "Overall rating (pts/100 vs avg)": -9.9,
      "Adj. offense (pts/100 vs avg)": -5.2,
-     "Adj. defense (pts/100 vs avg)": -4.8,
+     "Adj. defense (pts/100 vs avg)": -4.7,
      "Tempo (possessions)": 66.3,
      "Last 5": "4-1"
     }
@@ -1386,19 +1386,19 @@
    },
    "lines": {
     "book": "DraftKings",
-    "spread": -9.5,
+    "spread": -10.5,
     "spread_open": -12.5,
-    "total": 137.5,
+    "total": 139.5,
     "total_open": 136.5,
-    "home_ml": null,
-    "away_ml": null,
-    "home_ml_open": null,
-    "away_ml_open": null
+    "home_ml": -610.0,
+    "away_ml": 462.0,
+    "home_ml_open": -552.0,
+    "away_ml_open": 441.0
    },
    "model": {
-    "spread": -12.0,
+    "spread": -12.1,
     "total": 144.4,
-    "home_win_prob": 0.863
+    "home_win_prob": 0.864
    },
    "notes": [
     "Early season: model line is 28% the market's view of these teams"
@@ -1444,7 +1444,7 @@
      "Model rank": 44,
      "Overall rating (pts/100 vs avg)": 15.8,
      "Adj. offense (pts/100 vs avg)": 12.8,
-     "Adj. defense (pts/100 vs avg)": 3.0,
+     "Adj. defense (pts/100 vs avg)": 3.1,
      "Tempo (possessions)": 68.2,
      "Last 5": "3-2"
     }
@@ -1453,7 +1453,7 @@
     "book": "DraftKings",
     "spread": -23.5,
     "spread_open": -24.5,
-    "total": 150.5,
+    "total": 148.5,
     "total_open": 152.5,
     "home_ml": -6400.0,
     "away_ml": 2500.0,
@@ -1462,7 +1462,7 @@
    },
    "model": {
     "spread": -24.4,
-    "total": 156.4,
+    "total": 156.3,
     "home_win_prob": 0.987
    },
    "notes": [
@@ -1490,7 +1490,7 @@
      "Model rank": 344,
      "Overall rating (pts/100 vs avg)": -15.7,
      "Adj. offense (pts/100 vs avg)": -10.9,
-     "Adj. defense (pts/100 vs avg)": -4.9,
+     "Adj. defense (pts/100 vs avg)": -4.8,
      "Tempo (possessions)": 67.9,
      "Last 5": "1-4"
     }
@@ -1518,16 +1518,16 @@
     "book": "DraftKings",
     "spread": -8.5,
     "spread_open": -10.5,
-    "total": 147.5,
+    "total": 145.5,
     "total_open": 146.5,
-    "home_ml": -383.0,
-    "away_ml": 303.0,
+    "home_ml": -414.0,
+    "away_ml": 325.0,
     "home_ml_open": -383.0,
     "away_ml_open": 303.0
    },
    "model": {
     "spread": -10.2,
-    "total": 146.6,
+    "total": 146.5,
     "home_win_prob": 0.823
    },
    "notes": [
@@ -1614,7 +1614,7 @@
      "Overall rating (pts/100 vs avg)": -15.4,
      "Adj. offense (pts/100 vs avg)": -6.0,
      "Adj. defense (pts/100 vs avg)": -9.4,
-     "Tempo (possessions)": 67.0,
+     "Tempo (possessions)": 66.9,
      "Last 5": "2-3"
     }
    },
@@ -1644,7 +1644,7 @@
     "injuries": [],
     "stats": {
      "Conference": "MEAC",
-     "Model rank": 314,
+     "Model rank": 315,
      "Overall rating (pts/100 vs avg)": -11.6,
      "Adj. offense (pts/100 vs avg)": -7.6,
      "Adj. defense (pts/100 vs avg)": -4.0,
@@ -1677,10 +1677,10 @@
     "spread_open": -18.5,
     "total": 138.5,
     "total_open": 137.5,
-    "home_ml": null,
-    "away_ml": null,
-    "home_ml_open": null,
-    "away_ml_open": null
+    "home_ml": -2200.0,
+    "away_ml": 1280.0,
+    "home_ml_open": -2200.0,
+    "away_ml_open": 1280.0
    },
    "model": {
     "spread": -13.3,
@@ -1711,7 +1711,7 @@
      "Conference": "SEC",
      "Model rank": 24,
      "Overall rating (pts/100 vs avg)": 21.9,
-     "Adj. offense (pts/100 vs avg)": 6.2,
+     "Adj. offense (pts/100 vs avg)": 6.1,
      "Adj. defense (pts/100 vs avg)": 15.8,
      "Tempo (possessions)": 69.5,
      "Last 5": "3-2"
@@ -1732,7 +1732,7 @@
      "Overall rating (pts/100 vs avg)": 18.2,
      "Adj. offense (pts/100 vs avg)": 11.5,
      "Adj. defense (pts/100 vs avg)": 6.8,
-     "Tempo (possessions)": 62.0,
+     "Tempo (possessions)": 61.9,
      "Last 5": "1-4"
     }
    },
@@ -1740,10 +1740,10 @@
     "book": "DraftKings",
     "spread": 2.5,
     "spread_open": 1.5,
-    "total": 136.5,
+    "total": 137.5,
     "total_open": 137.5,
-    "home_ml": 123.0,
-    "away_ml": -149.0,
+    "home_ml": 133.0,
+    "away_ml": -161.0,
     "home_ml_open": 100.0,
     "away_ml_open": -120.0
    },
@@ -1777,7 +1777,7 @@
      "Model rank": 74,
      "Overall rating (pts/100 vs avg)": 11.7,
      "Adj. offense (pts/100 vs avg)": 5.8,
-     "Adj. defense (pts/100 vs avg)": 5.9,
+     "Adj. defense (pts/100 vs avg)": 6.0,
      "Tempo (possessions)": 69.9,
      "Last 5": "4-1"
     }
@@ -1807,14 +1807,14 @@
     "spread_open": -2.5,
     "total": 160.5,
     "total_open": 159.5,
-    "home_ml": -132.0,
-    "away_ml": 109.0,
+    "home_ml": -136.0,
+    "away_ml": 112.0,
     "home_ml_open": -155.0,
     "away_ml_open": 128.0
    },
    "model": {
     "spread": -2.8,
-    "total": 157.4,
+    "total": 157.5,
     "home_win_prob": 0.599
    },
    "notes": [
@@ -1839,10 +1839,10 @@
     "injuries": [],
     "stats": {
      "Conference": "Mountain West",
-     "Model rank": 83,
-     "Overall rating (pts/100 vs avg)": 10.4,
+     "Model rank": 82,
+     "Overall rating (pts/100 vs avg)": 10.5,
      "Adj. offense (pts/100 vs avg)": 6.2,
-     "Adj. defense (pts/100 vs avg)": 4.2,
+     "Adj. defense (pts/100 vs avg)": 4.3,
      "Tempo (possessions)": 64.5,
      "Last 5": "4-1"
     }
@@ -1872,8 +1872,8 @@
     "spread_open": -1.5,
     "total": 149.5,
     "total_open": 147.5,
-    "home_ml": -105.0,
-    "away_ml": -115.0,
+    "home_ml": -103.0,
+    "away_ml": -117.0,
     "home_ml_open": -120.0,
     "away_ml_open": -101.0
    },
@@ -1935,16 +1935,16 @@
     "book": "DraftKings",
     "spread": 6.5,
     "spread_open": 7.5,
-    "total": 155.5,
+    "total": 154.5,
     "total_open": 155.5,
-    "home_ml": 245.0,
-    "away_ml": -304.0,
+    "home_ml": 227.0,
+    "away_ml": -280.0,
     "home_ml_open": 264.0,
     "away_ml_open": -330.0
    },
    "model": {
     "spread": 7.6,
-    "total": 155.4,
+    "total": 155.3,
     "home_win_prob": 0.244
    },
    "notes": [
@@ -1989,7 +1989,7 @@
     "injuries": [],
     "stats": {
      "Conference": "WCC",
-     "Model rank": 174,
+     "Model rank": 173,
      "Overall rating (pts/100 vs avg)": -0.7,
      "Adj. offense (pts/100 vs avg)": 1.2,
      "Adj. defense (pts/100 vs avg)": -1.9,
@@ -2001,12 +2001,12 @@
     "book": "DraftKings",
     "spread": -18.5,
     "spread_open": -16.5,
-    "total": 137.5,
+    "total": 136.5,
     "total_open": 142.5,
-    "home_ml": null,
-    "away_ml": null,
-    "home_ml_open": null,
-    "away_ml_open": null
+    "home_ml": -3200.0,
+    "away_ml": 1660.0,
+    "home_ml_open": -2900.0,
+    "away_ml_open": 1540.0
    },
    "model": {
     "spread": -14.5,
@@ -2064,19 +2064,19 @@
    },
    "lines": {
     "book": "DraftKings",
-    "spread": -13.5,
+    "spread": -14.5,
     "spread_open": -13.5,
-    "total": 165.5,
+    "total": 167.5,
     "total_open": 168.5,
-    "home_ml": null,
-    "away_ml": null,
-    "home_ml_open": null,
-    "away_ml_open": null
+    "home_ml": -1360.0,
+    "away_ml": 890.0,
+    "home_ml_open": -1140.0,
+    "away_ml_open": 780.0
    },
    "model": {
-    "spread": -13.0,
+    "spread": -13.1,
     "total": 161.0,
-    "home_win_prob": 0.882
+    "home_win_prob": 0.883
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
@@ -2129,19 +2129,19 @@
    },
    "lines": {
     "book": "DraftKings",
-    "spread": -14.5,
+    "spread": -13.5,
     "spread_open": -13.5,
     "total": 146.5,
     "total_open": 146.5,
-    "home_ml": -1280.0,
-    "away_ml": 850.0,
+    "home_ml": -1180.0,
+    "away_ml": 800.0,
     "home_ml_open": -1200.0,
     "away_ml_open": 810.0
    },
    "model": {
-    "spread": -12.4,
+    "spread": -12.3,
     "total": 148.1,
-    "home_win_prob": 0.87
+    "home_win_prob": 0.869
    },
    "notes": [
     "Early season: model line is 33% the market's view of these teams"
@@ -2169,7 +2169,7 @@
      "Overall rating (pts/100 vs avg)": -1.7,
      "Adj. offense (pts/100 vs avg)": 0.5,
      "Adj. defense (pts/100 vs avg)": -2.2,
-     "Tempo (possessions)": 65.0,
+     "Tempo (possessions)": 64.9,
      "Last 5": "2-3"
     }
    },
@@ -2196,10 +2196,10 @@
     "book": "DraftKings",
     "spread": -11.5,
     "spread_open": -11.5,
-    "total": 146.5,
+    "total": 147.5,
     "total_open": 145.5,
-    "home_ml": -690.0,
-    "away_ml": 515.0,
+    "home_ml": -700.0,
+    "away_ml": 519.0,
     "home_ml_open": -690.0,
     "away_ml_open": 515.0
    },
@@ -2257,11 +2257,21 @@
      "Last 5": "3-2"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -1.5,
+    "spread_open": -1.5,
+    "total": 156.5,
+    "total_open": 157.5,
+    "home_ml": -135.0,
+    "away_ml": 112.0,
+    "home_ml_open": -124.0,
+    "away_ml_open": 103.0
+   },
    "model": {
-    "spread": -0.4,
-    "total": 157.2,
-    "home_win_prob": 0.515
+    "spread": -0.5,
+    "total": 157.3,
+    "home_win_prob": 0.517
    },
    "notes": [
     "Early season: model line is 33% the market's view of these teams"
@@ -2307,16 +2317,26 @@
      "Model rank": 98,
      "Overall rating (pts/100 vs avg)": 8.0,
      "Adj. offense (pts/100 vs avg)": 1.7,
-     "Adj. defense (pts/100 vs avg)": 6.3,
+     "Adj. defense (pts/100 vs avg)": 6.4,
      "Tempo (possessions)": 63.6,
      "Last 5": "3-2"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -1.5,
+    "spread_open": -1.5,
+    "total": 139.5,
+    "total_open": 139.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
     "spread": -1.4,
     "total": 140.8,
-    "home_win_prob": 0.55
+    "home_win_prob": 0.552
    },
    "notes": [
     "Early season: model line is 28% the market's view of these teams"
@@ -2367,11 +2387,21 @@
      "Last 5": "5-0"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -13.5,
+    "spread_open": -13.5,
+    "total": 156.5,
+    "total_open": 156.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
-    "spread": -12.7,
-    "total": 157.9,
-    "home_win_prob": 0.876
+    "spread": -12.8,
+    "total": 158.0,
+    "home_win_prob": 0.879
    },
    "notes": [
     "Bad Boy Mowers Series",
@@ -2423,10 +2453,20 @@
      "Last 5": "3-2"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -23.5,
+    "spread_open": -23.5,
+    "total": 155.5,
+    "total_open": 159.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": -5700.0,
+    "away_ml_open": 2300.0
+   },
    "model": {
-    "spread": -22.5,
-    "total": 157.8,
+    "spread": -22.7,
+    "total": 157.7,
     "home_win_prob": 0.98
    },
    "notes": [
@@ -2475,15 +2515,25 @@
      "Overall rating (pts/100 vs avg)": 14.2,
      "Adj. offense (pts/100 vs avg)": 6.1,
      "Adj. defense (pts/100 vs avg)": 8.1,
-     "Tempo (possessions)": 70.9,
+     "Tempo (possessions)": 71.0,
      "Last 5": "2-3"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": 1.5,
+    "spread_open": -1.5,
+    "total": 143.5,
+    "total_open": 143.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
-    "spread": -0.2,
-    "total": 146.5,
-    "home_win_prob": 0.508
+    "spread": -0.1,
+    "total": 146.4,
+    "home_win_prob": 0.504
    },
    "notes": [
     "Neutral site",
@@ -2535,11 +2585,21 @@
      "Last 5": "4-1"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -10.5,
+    "spread_open": -10.5,
+    "total": 129.5,
+    "total_open": 129.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
-    "spread": -11.2,
-    "total": 134.7,
-    "home_win_prob": 0.845
+    "spread": -11.0,
+    "total": 134.4,
+    "home_win_prob": 0.841
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
@@ -2619,9 +2679,9 @@
     "injuries": [],
     "stats": {
      "Conference": "CAA",
-     "Model rank": 173,
+     "Model rank": 174,
      "Overall rating (pts/100 vs avg)": -0.7,
-     "Adj. offense (pts/100 vs avg)": 3.1,
+     "Adj. offense (pts/100 vs avg)": 3.0,
      "Adj. defense (pts/100 vs avg)": -3.8,
      "Tempo (possessions)": 68.0,
      "Last 5": "3-2"
@@ -2649,7 +2709,7 @@
    "lines": null,
    "model": {
     "spread": 7.8,
-    "total": 151.7,
+    "total": 151.6,
     "home_win_prob": 0.238
    },
    "notes": [
@@ -2839,7 +2899,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Patriot",
-     "Model rank": 214,
+     "Model rank": 215,
      "Overall rating (pts/100 vs avg)": -4.0,
      "Adj. offense (pts/100 vs avg)": 3.0,
      "Adj. defense (pts/100 vs avg)": -6.9,
@@ -2858,7 +2918,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Am. East",
-     "Model rank": 332,
+     "Model rank": 331,
      "Overall rating (pts/100 vs avg)": -13.4,
      "Adj. offense (pts/100 vs avg)": -7.7,
      "Adj. defense (pts/100 vs avg)": -5.7,
@@ -2869,7 +2929,7 @@
    "lines": null,
    "model": {
     "spread": 2.9,
-    "total": 142.9,
+    "total": 142.8,
     "home_win_prob": 0.396
    },
    "notes": [
@@ -2946,7 +3006,7 @@
     "injuries": [],
     "stats": {
      "Conference": "CUSA",
-     "Model rank": 315,
+     "Model rank": 314,
      "Overall rating (pts/100 vs avg)": -11.6,
      "Adj. offense (pts/100 vs avg)": -7.6,
      "Adj. defense (pts/100 vs avg)": -4.0,
@@ -2973,11 +3033,21 @@
      "Last 5": "3-2"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -7.5,
+    "spread_open": -8.5,
+    "total": 139.5,
+    "total_open": 139.5,
+    "home_ml": -393.0,
+    "away_ml": 311.0,
+    "home_ml_open": -393.0,
+    "away_ml_open": 311.0
+   },
    "model": {
-    "spread": -4.9,
-    "total": 140.4,
-    "home_win_prob": 0.673
+    "spread": -5.3,
+    "total": 140.2,
+    "home_win_prob": 0.686
    },
    "notes": [
     "Early season: model line is 33% the market's view of these teams"
@@ -3028,11 +3098,21 @@
      "Last 5": "3-2"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": 2.5,
+    "spread_open": 2.5,
+    "total": 146.5,
+    "total_open": 145.5,
+    "home_ml": 120.0,
+    "away_ml": -146.0,
+    "home_ml_open": 120.0,
+    "away_ml_open": -146.0
+   },
    "model": {
-    "spread": 1.1,
+    "spread": 1.2,
     "total": 148.2,
-    "home_win_prob": 0.461
+    "home_win_prob": 0.458
    },
    "notes": [
     "Neutral site",
@@ -3084,11 +3164,21 @@
      "Last 5": "2-3"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -6.5,
+    "spread_open": -6.5,
+    "total": 146.5,
+    "total_open": 146.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
-    "spread": -7.4,
-    "total": 150.5,
-    "home_win_prob": 0.75
+    "spread": -7.5,
+    "total": 150.4,
+    "home_win_prob": 0.752
    },
    "notes": [
     "Early season: model line is 33% the market's view of these teams"
@@ -3114,7 +3204,7 @@
      "Conference": "MAC",
      "Model rank": 255,
      "Overall rating (pts/100 vs avg)": -7.2,
-     "Adj. offense (pts/100 vs avg)": -1.0,
+     "Adj. offense (pts/100 vs avg)": -1.1,
      "Adj. defense (pts/100 vs avg)": -6.2,
      "Tempo (possessions)": 69.9,
      "Last 5": "0-5"
@@ -3134,16 +3224,26 @@
      "Model rank": 212,
      "Overall rating (pts/100 vs avg)": -3.7,
      "Adj. offense (pts/100 vs avg)": -0.3,
-     "Adj. defense (pts/100 vs avg)": -3.4,
+     "Adj. defense (pts/100 vs avg)": -3.3,
      "Tempo (possessions)": 63.4,
      "Last 5": "2-3"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -6.5,
+    "spread_open": -6.5,
+    "total": 144.5,
+    "total_open": 144.5,
+    "home_ml": -247.0,
+    "away_ml": 201.0,
+    "home_ml_open": -296.0,
+    "away_ml_open": 238.0
+   },
    "model": {
     "spread": -6.9,
-    "total": 148.8,
-    "home_win_prob": 0.735
+    "total": 148.7,
+    "home_win_prob": 0.736
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
@@ -3194,10 +3294,20 @@
      "Last 5": "3-2"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -3.5,
+    "spread_open": -3.5,
+    "total": 150.5,
+    "total_open": 150.5,
+    "home_ml": -166.0,
+    "away_ml": 137.0,
+    "home_ml_open": -155.0,
+    "away_ml_open": 128.0
+   },
    "model": {
     "spread": -4.8,
-    "total": 148.8,
+    "total": 148.7,
     "home_win_prob": 0.669
    },
    "notes": [
@@ -3304,10 +3414,20 @@
      "Last 5": "4-1"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -30.5,
+    "spread_open": -31.5,
+    "total": 150.5,
+    "total_open": 150.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
     "spread": -30.2,
-    "total": 152.3,
+    "total": 152.2,
     "home_win_prob": 0.997
    },
    "notes": [
@@ -3360,11 +3480,21 @@
      "Last 5": "3-2"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": 4.5,
+    "spread_open": 4.5,
+    "total": 145.5,
+    "total_open": 145.5,
+    "home_ml": 186.0,
+    "away_ml": -227.0,
+    "home_ml_open": 186.0,
+    "away_ml_open": -227.0
+   },
    "model": {
     "spread": 3.4,
     "total": 147.8,
-    "home_win_prob": 0.379
+    "home_win_prob": 0.378
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
@@ -3470,11 +3600,21 @@
      "Last 5": "2-3"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -6.5,
+    "spread_open": -7.5,
+    "total": 149.5,
+    "total_open": 150.5,
+    "home_ml": -306.0,
+    "away_ml": 246.0,
+    "home_ml_open": -282.0,
+    "away_ml_open": 228.0
+   },
    "model": {
-    "spread": -6.0,
-    "total": 152.2,
-    "home_win_prob": 0.708
+    "spread": -5.9,
+    "total": 152.1,
+    "home_win_prob": 0.704
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
@@ -3517,7 +3657,7 @@
     "injuries": [],
     "stats": {
      "Conference": "OVC",
-     "Model rank": 217,
+     "Model rank": 218,
      "Overall rating (pts/100 vs avg)": -4.3,
      "Adj. offense (pts/100 vs avg)": -4.4,
      "Adj. defense (pts/100 vs avg)": 0.1,
@@ -3525,11 +3665,21 @@
      "Last 5": "2-3"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": 5.5,
+    "spread_open": 5.5,
+    "total": 143.5,
+    "total_open": 143.5,
+    "home_ml": 186.0,
+    "away_ml": -227.0,
+    "home_ml_open": 186.0,
+    "away_ml_open": -227.0
+   },
    "model": {
-    "spread": -0.2,
-    "total": 149.6,
-    "home_win_prob": 0.508
+    "spread": -0.1,
+    "total": 149.5,
+    "home_win_prob": 0.504
    },
    "notes": [
     "Early season: model line is 28% the market's view of these teams"
@@ -3638,7 +3788,7 @@
    "lines": null,
    "model": {
     "spread": 5.7,
-    "total": 148.7,
+    "total": 148.6,
     "home_win_prob": 0.303
    },
    "notes": [
@@ -3686,14 +3836,14 @@
      "Overall rating (pts/100 vs avg)": -8.1,
      "Adj. offense (pts/100 vs avg)": -1.6,
      "Adj. defense (pts/100 vs avg)": -6.5,
-     "Tempo (possessions)": 66.6,
+     "Tempo (possessions)": 66.5,
      "Last 5": "3-2"
     }
    },
    "lines": null,
    "model": {
     "spread": -9.2,
-    "total": 158.2,
+    "total": 158.1,
     "home_win_prob": 0.798
    },
    "notes": [
@@ -3742,7 +3892,7 @@
    "lines": null,
    "model": {
     "spread": -37.8,
-    "total": 154.7,
+    "total": 154.8,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -3792,10 +3942,20 @@
      "Last 5": "5-0"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -27.5,
+    "spread_open": -27.5,
+    "total": 133.5,
+    "total_open": 131.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
-    "spread": -24.6,
-    "total": 136.6,
+    "spread": -24.5,
+    "total": 136.5,
     "home_win_prob": 0.987
    },
    "notes": [
@@ -3847,11 +4007,21 @@
      "Last 5": "1-4"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": 2.5,
+    "spread_open": 2.5,
+    "total": 133.5,
+    "total_open": 133.5,
+    "home_ml": 120.0,
+    "away_ml": -146.0,
+    "home_ml_open": 120.0,
+    "away_ml_open": -146.0
+   },
    "model": {
-    "spread": 0.3,
-    "total": 140.1,
-    "home_win_prob": 0.491
+    "spread": 0.4,
+    "total": 140.0,
+    "home_win_prob": 0.485
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
@@ -4013,11 +4183,21 @@
      "Last 5": "2-3"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": 7.5,
+    "spread_open": 7.5,
+    "total": 151.5,
+    "total_open": 149.5,
+    "home_ml": 228.0,
+    "away_ml": -282.0,
+    "home_ml_open": 228.0,
+    "away_ml_open": -282.0
+   },
    "model": {
-    "spread": 6.0,
-    "total": 153.5,
-    "home_win_prob": 0.293
+    "spread": 6.3,
+    "total": 153.3,
+    "home_win_prob": 0.283
    },
    "notes": [
     "Neutral site",
@@ -4045,7 +4225,7 @@
      "Model rank": 127,
      "Overall rating (pts/100 vs avg)": 2.9,
      "Adj. offense (pts/100 vs avg)": 3.7,
-     "Adj. defense (pts/100 vs avg)": -0.9,
+     "Adj. defense (pts/100 vs avg)": -0.8,
      "Tempo (possessions)": 77.9,
      "Last 5": "5-0"
     }
@@ -4072,7 +4252,7 @@
    "lines": null,
    "model": {
     "spread": -24.1,
-    "total": 167.2,
+    "total": 167.1,
     "home_win_prob": 0.986
    },
    "notes": [
@@ -4124,11 +4304,21 @@
      "Last 5": "3-2"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -1.5,
+    "spread_open": 1.5,
+    "total": 151.5,
+    "total_open": 151.5,
+    "home_ml": -120.0,
+    "away_ml": -101.0,
+    "home_ml_open": -107.0,
+    "away_ml_open": -113.0
+   },
    "model": {
-    "spread": -0.2,
+    "spread": -0.5,
     "total": 153.5,
-    "home_win_prob": 0.508
+    "home_win_prob": 0.518
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
@@ -4290,11 +4480,21 @@
      "Last 5": "4-1"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -3.5,
+    "spread_open": -3.5,
+    "total": 170.5,
+    "total_open": 170.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
-    "spread": -5.1,
+    "spread": -5.0,
     "total": 169.3,
-    "home_win_prob": 0.678
+    "home_win_prob": 0.676
    },
    "notes": [
     "Neutral site: Houston Hoopfest",
@@ -4319,11 +4519,11 @@
     "injuries": [],
     "stats": {
      "Conference": "Big West",
-     "Model rank": 240,
+     "Model rank": 238,
      "Overall rating (pts/100 vs avg)": -5.6,
      "Adj. offense (pts/100 vs avg)": -6.2,
-     "Adj. defense (pts/100 vs avg)": 0.5,
-     "Tempo (possessions)": 72.5,
+     "Adj. defense (pts/100 vs avg)": 0.6,
+     "Tempo (possessions)": 72.6,
      "Last 5": "1-4"
     }
    },
@@ -4348,8 +4548,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -15.0,
-    "total": 149.3,
+    "spread": -14.9,
+    "total": 149.2,
     "home_win_prob": 0.913
    },
    "notes": [
@@ -4378,7 +4578,7 @@
      "Overall rating (pts/100 vs avg)": -13.8,
      "Adj. offense (pts/100 vs avg)": -7.4,
      "Adj. defense (pts/100 vs avg)": -6.4,
-     "Tempo (possessions)": 64.1,
+     "Tempo (possessions)": 64.0,
      "Last 5": "2-3"
     }
    },
@@ -4404,7 +4604,7 @@
    "lines": null,
    "model": {
     "spread": -16.6,
-    "total": 143.6,
+    "total": 143.5,
     "home_win_prob": 0.934
    },
    "notes": [
@@ -4456,11 +4656,21 @@
      "Last 5": "2-3"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -1.5,
+    "spread_open": -1.5,
+    "total": 165.5,
+    "total_open": 165.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
     "spread": -5.1,
     "total": 168.6,
-    "home_win_prob": 0.68
+    "home_win_prob": 0.678
    },
    "notes": [
     "Early season: model line is 28% the market's view of these teams"
@@ -4533,8 +4743,8 @@
      "Conference": "SWAC",
      "Model rank": 363,
      "Overall rating (pts/100 vs avg)": -26.2,
-     "Adj. offense (pts/100 vs avg)": -16.2,
-     "Adj. defense (pts/100 vs avg)": -10.0,
+     "Adj. offense (pts/100 vs avg)": -16.3,
+     "Adj. defense (pts/100 vs avg)": -9.9,
      "Tempo (possessions)": 68.6,
      "Last 5": "0-5"
     }
@@ -4561,7 +4771,7 @@
    "lines": null,
    "model": {
     "spread": -32.2,
-    "total": 144.7,
+    "total": 144.6,
     "home_win_prob": 0.998
    },
    "notes": [
@@ -4668,11 +4878,21 @@
      "Last 5": "0-5"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": 5.5,
+    "spread_open": 5.5,
+    "total": 143.5,
+    "total_open": 143.5,
+    "home_ml": 186.0,
+    "away_ml": -227.0,
+    "home_ml_open": 224.0,
+    "away_ml_open": -277.0
+   },
    "model": {
-    "spread": 4.6,
-    "total": 147.5,
-    "home_win_prob": 0.338
+    "spread": 4.4,
+    "total": 147.4,
+    "home_win_prob": 0.345
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
@@ -4723,11 +4943,21 @@
      "Last 5": "3-2"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -5.5,
+    "spread_open": -5.5,
+    "total": 134.5,
+    "total_open": 134.5,
+    "home_ml": -213.0,
+    "away_ml": 174.0,
+    "home_ml_open": -213.0,
+    "away_ml_open": 174.0
+   },
    "model": {
-    "spread": -6.3,
-    "total": 132.7,
-    "home_win_prob": 0.716
+    "spread": -6.5,
+    "total": 132.5,
+    "home_win_prob": 0.721
    },
    "notes": [
     "Early season: model line is 33% the market's view of these teams"
@@ -4839,8 +5069,8 @@
     "spread_open": 5.5,
     "total": 172.5,
     "total_open": 172.5,
-    "home_ml": 177.0,
-    "away_ml": -216.0,
+    "home_ml": 156.0,
+    "away_ml": -189.0,
     "home_ml_open": 204.0,
     "away_ml_open": -251.0
    },
@@ -4899,11 +5129,21 @@
      "Last 5": "3-2"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -5.5,
+    "spread_open": -5.5,
+    "total": 155.5,
+    "total_open": 155.5,
+    "home_ml": -227.0,
+    "away_ml": 186.0,
+    "home_ml_open": -227.0,
+    "away_ml_open": 186.0
+   },
    "model": {
-    "spread": -5.1,
+    "spread": -5.2,
     "total": 157.0,
-    "home_win_prob": 0.678
+    "home_win_prob": 0.681
    },
    "notes": [
     "Neutral site: Jack Jones Classic",
@@ -4961,14 +5201,14 @@
     "spread_open": 1.5,
     "total": 154.5,
     "total_open": 154.5,
-    "home_ml": 107.0,
-    "away_ml": -129.0,
+    "home_ml": 103.0,
+    "away_ml": -124.0,
     "home_ml_open": 107.0,
     "away_ml_open": -129.0
    },
    "model": {
     "spread": -0.1,
-    "total": 156.8,
+    "total": 156.7,
     "home_win_prob": 0.505
    },
    "notes": [
@@ -5020,10 +5260,20 @@
      "Last 5": "4-1"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -17.5,
+    "spread_open": -17.5,
+    "total": 142.5,
+    "total_open": 142.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
     "spread": -17.9,
-    "total": 143.8,
+    "total": 143.7,
     "home_win_prob": 0.948
    },
    "notes": [
@@ -5069,17 +5319,27 @@
      "Conference": "SoCon",
      "Model rank": 130,
      "Overall rating (pts/100 vs avg)": 2.7,
-     "Adj. offense (pts/100 vs avg)": 2.9,
+     "Adj. offense (pts/100 vs avg)": 2.8,
      "Adj. defense (pts/100 vs avg)": -0.1,
      "Tempo (possessions)": 69.8,
      "Last 5": "4-1"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -10.5,
+    "spread_open": -10.5,
+    "total": 146.5,
+    "total_open": 146.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
-    "spread": -13.2,
-    "total": 149.4,
-    "home_win_prob": 0.886
+    "spread": -13.1,
+    "total": 149.3,
+    "home_win_prob": 0.883
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
@@ -5133,7 +5393,7 @@
    "lines": null,
    "model": {
     "spread": -20.9,
-    "total": 138.8,
+    "total": 138.7,
     "home_win_prob": 0.971
    },
    "notes": [
@@ -5244,7 +5504,7 @@
    "model": {
     "spread": -6.9,
     "total": 135.2,
-    "home_win_prob": 0.735
+    "home_win_prob": 0.734
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
@@ -5287,7 +5547,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Big Ten",
-     "Model rank": 91,
+     "Model rank": 90,
      "Overall rating (pts/100 vs avg)": 9.6,
      "Adj. offense (pts/100 vs avg)": 7.2,
      "Adj. defense (pts/100 vs avg)": 2.4,
@@ -5295,11 +5555,21 @@
      "Last 5": "2-3"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -19.5,
+    "spread_open": -19.5,
+    "total": 146.5,
+    "total_open": 145.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
     "spread": -14.4,
-    "total": 148.4,
-    "home_win_prob": 0.904
+    "total": 148.3,
+    "home_win_prob": 0.905
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
@@ -5350,11 +5620,21 @@
      "Last 5": "4-1"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -11.5,
+    "spread_open": -11.5,
+    "total": 145.5,
+    "total_open": 144.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
-    "spread": -11.2,
-    "total": 147.6,
-    "home_win_prob": 0.845
+    "spread": -11.4,
+    "total": 147.5,
+    "home_win_prob": 0.85
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
@@ -5405,11 +5685,21 @@
      "Last 5": "3-2"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -21.5,
+    "spread_open": -21.5,
+    "total": 171.5,
+    "total_open": 171.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
-    "spread": -23.8,
-    "total": 168.9,
-    "home_win_prob": 0.985
+    "spread": -23.5,
+    "total": 169.0,
+    "home_win_prob": 0.984
    },
    "notes": [
     "Early season: model line is 33% the market's view of these teams"
@@ -5434,7 +5724,7 @@
     "stats": {
      "Conference": "Big East",
      "Model rank": 45,
-     "Overall rating (pts/100 vs avg)": 15.7,
+     "Overall rating (pts/100 vs avg)": 15.8,
      "Adj. offense (pts/100 vs avg)": 3.9,
      "Adj. defense (pts/100 vs avg)": 11.8,
      "Tempo (possessions)": 62.4,
@@ -5455,16 +5745,26 @@
      "Model rank": 66,
      "Overall rating (pts/100 vs avg)": 12.8,
      "Adj. offense (pts/100 vs avg)": 8.2,
-     "Adj. defense (pts/100 vs avg)": 4.5,
+     "Adj. defense (pts/100 vs avg)": 4.6,
      "Tempo (possessions)": 71.0,
      "Last 5": "3-2"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -2.5,
+    "spread_open": -2.5,
+    "total": 140.5,
+    "total_open": 139.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
     "spread": -2.0,
     "total": 141.9,
-    "home_win_prob": 0.571
+    "home_win_prob": 0.573
    },
    "notes": [
     "Garden State Hardwood Classic",
@@ -5516,11 +5816,21 @@
      "Last 5": "1-4"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -1.5,
+    "spread_open": -1.5,
+    "total": 150.5,
+    "total_open": 150.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
-    "spread": -5.2,
+    "spread": -5.0,
     "total": 152.4,
-    "home_win_prob": 0.681
+    "home_win_prob": 0.676
    },
    "notes": [
     "Early season: model line is 26% the market's view of these teams"
@@ -5620,17 +5930,27 @@
      "Conference": "Big Ten",
      "Model rank": 23,
      "Overall rating (pts/100 vs avg)": 22.0,
-     "Adj. offense (pts/100 vs avg)": 11.7,
+     "Adj. offense (pts/100 vs avg)": 11.6,
      "Adj. defense (pts/100 vs avg)": 10.3,
      "Tempo (possessions)": 76.2,
      "Last 5": "3-2"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -16.5,
+    "spread_open": -16.5,
+    "total": 151.5,
+    "total_open": 151.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": -1440.0,
+    "away_ml_open": 940.0
+   },
    "model": {
     "spread": -16.0,
     "total": 150.6,
-    "home_win_prob": 0.927
+    "home_win_prob": 0.928
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
@@ -5667,7 +5987,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Sun Belt",
-     "Model rank": 215,
+     "Model rank": 216,
      "Overall rating (pts/100 vs avg)": -4.0,
      "Adj. offense (pts/100 vs avg)": -0.9,
      "Adj. defense (pts/100 vs avg)": -3.1,
@@ -5731,7 +6051,7 @@
    "lines": null,
    "model": {
     "spread": -22.9,
-    "total": 142.5,
+    "total": 142.4,
     "home_win_prob": 0.981
    },
    "notes": [
@@ -5778,16 +6098,26 @@
      "Model rank": 126,
      "Overall rating (pts/100 vs avg)": 3.1,
      "Adj. offense (pts/100 vs avg)": -0.7,
-     "Adj. defense (pts/100 vs avg)": 3.8,
+     "Adj. defense (pts/100 vs avg)": 3.7,
      "Tempo (possessions)": 63.8,
      "Last 5": "2-3"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -3.5,
+    "spread_open": -3.5,
+    "total": 139.5,
+    "total_open": 140.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
-    "spread": -4.9,
-    "total": 142.9,
-    "home_win_prob": 0.671
+    "spread": -5.0,
+    "total": 142.8,
+    "home_win_prob": 0.674
    },
    "notes": [
     "Early season: model line is 33% the market's view of these teams"
@@ -5838,11 +6168,21 @@
      "Last 5": "2-3"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": 8.5,
+    "spread_open": 8.5,
+    "total": 160.5,
+    "total_open": 160.5,
+    "home_ml": 303.0,
+    "away_ml": -383.0,
+    "home_ml_open": 303.0,
+    "away_ml_open": -383.0
+   },
    "model": {
     "spread": 5.3,
     "total": 162.8,
-    "home_win_prob": 0.314
+    "home_win_prob": 0.315
    },
    "notes": [
     "Early season: model line is 28% the market's view of these teams"
@@ -5890,7 +6230,7 @@
    "lines": null,
    "model": {
     "spread": -51.7,
-    "total": 156.3,
+    "total": 156.4,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -5940,11 +6280,21 @@
      "Last 5": "2-3"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": 1.5,
+    "spread_open": 1.5,
+    "total": 133.5,
+    "total_open": 133.5,
+    "home_ml": -101.0,
+    "away_ml": -120.0,
+    "home_ml_open": -101.0,
+    "away_ml_open": -120.0
+   },
    "model": {
-    "spread": -1.0,
-    "total": 142.4,
-    "home_win_prob": 0.536
+    "spread": -0.9,
+    "total": 142.3,
+    "home_win_prob": 0.533
    },
    "notes": [
     "Early season: model line is 28% the market's view of these teams"
@@ -5999,10 +6349,10 @@
     "book": "DraftKings",
     "spread": -1.5,
     "spread_open": 1.5,
-    "total": 153.5,
+    "total": 154.5,
     "total_open": 153.5,
-    "home_ml": -133.0,
-    "away_ml": 110.0,
+    "home_ml": -114.0,
+    "away_ml": -106.0,
     "home_ml_open": 116.0,
     "away_ml_open": -140.0
    },
@@ -6061,10 +6411,20 @@
      "Last 5": "2-3"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -3.5,
+    "spread_open": -4.5,
+    "total": 153.5,
+    "total_open": 153.5,
+    "home_ml": -175.0,
+    "away_ml": 144.0,
+    "home_ml_open": -175.0,
+    "away_ml_open": 144.0
+   },
    "model": {
-    "spread": -3.7,
-    "total": 152.6,
+    "spread": -3.6,
+    "total": 152.4,
     "home_win_prob": 0.63
    },
    "notes": [
@@ -6229,7 +6589,7 @@
    "lines": null,
    "model": {
     "spread": -9.1,
-    "total": 151.8,
+    "total": 151.7,
     "home_win_prob": 0.795
    },
    "notes": [
@@ -6328,10 +6688,20 @@
      "Last 5": "3-2"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -9.5,
+    "spread_open": -9.5,
+    "total": 142.5,
+    "total_open": 142.5,
+    "home_ml": -412.0,
+    "away_ml": 324.0,
+    "home_ml_open": -412.0,
+    "away_ml_open": 324.0
+   },
    "model": {
     "spread": -10.6,
-    "total": 145.5,
+    "total": 145.4,
     "home_win_prob": 0.832
    },
    "notes": [
@@ -6386,7 +6756,7 @@
    "lines": null,
    "model": {
     "spread": -4.6,
-    "total": 148.3,
+    "total": 148.2,
     "home_win_prob": 0.661
    },
    "notes": [
@@ -6489,15 +6859,25 @@
      "Overall rating (pts/100 vs avg)": 1.8,
      "Adj. offense (pts/100 vs avg)": 1.0,
      "Adj. defense (pts/100 vs avg)": 0.8,
-     "Tempo (possessions)": 69.3,
+     "Tempo (possessions)": 69.2,
      "Last 5": "5-0"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -6.5,
+    "spread_open": -5.5,
+    "total": 147.5,
+    "total_open": 143.5,
+    "home_ml": -247.0,
+    "away_ml": 201.0,
+    "home_ml_open": -227.0,
+    "away_ml_open": 186.0
+   },
    "model": {
-    "spread": -6.6,
-    "total": 146.6,
-    "home_win_prob": 0.726
+    "spread": -6.8,
+    "total": 146.5,
+    "home_win_prob": 0.731
    },
    "notes": [
     "Early season: model line is 33% the market's view of these teams"
@@ -6559,62 +6939,6 @@
    ]
   },
   {
-   "id": "ncaab-401917570",
-   "date": "2026-12-12",
-   "start": "2026-12-13T00:00Z",
-   "status": "pre",
-   "status_text": null,
-   "neutral": true,
-   "away": {
-    "name": "Santa Clara",
-    "short": "Santa Clara",
-    "abbr": "SCU",
-    "record": "8-3",
-    "score": null,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "WCC",
-     "Model rank": 80,
-     "Overall rating (pts/100 vs avg)": 11.0,
-     "Adj. offense (pts/100 vs avg)": 8.5,
-     "Adj. defense (pts/100 vs avg)": 2.5,
-     "Tempo (possessions)": 73.8,
-     "Last 5": "3-2"
-    }
-   },
-   "home": {
-    "name": "Murray State",
-    "short": "Murray State",
-    "abbr": "MUR",
-    "record": "10-1",
-    "score": null,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "MVC",
-     "Model rank": 82,
-     "Overall rating (pts/100 vs avg)": 10.5,
-     "Adj. offense (pts/100 vs avg)": 7.0,
-     "Adj. defense (pts/100 vs avg)": 3.5,
-     "Tempo (possessions)": 73.0,
-     "Last 5": "5-0"
-    }
-   },
-   "lines": null,
-   "model": {
-    "spread": -0.4,
-    "total": 163.5,
-    "home_win_prob": 0.516
-   },
-   "notes": [
-    "Neutral site: Jack Jones Classic",
-    "Early season: model line is 28% the market's view of these teams"
-   ]
-  },
-  {
    "id": "ncaab-401919025",
    "date": "2026-12-12",
    "start": "2026-12-13T00:00Z",
@@ -6655,15 +6979,25 @@
      "Overall rating (pts/100 vs avg)": 1.6,
      "Adj. offense (pts/100 vs avg)": -0.4,
      "Adj. defense (pts/100 vs avg)": 2.0,
-     "Tempo (possessions)": 71.0,
+     "Tempo (possessions)": 70.9,
      "Last 5": "3-2"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -7.5,
+    "spread_open": -7.5,
+    "total": 157.5,
+    "total_open": 157.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
-    "spread": -7.7,
-    "total": 153.2,
-    "home_win_prob": 0.758
+    "spread": -7.8,
+    "total": 153.1,
+    "home_win_prob": 0.761
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
@@ -6714,11 +7048,21 @@
      "Last 5": "3-2"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": 2.5,
+    "spread_open": 2.5,
+    "total": 130.5,
+    "total_open": 128.5,
+    "home_ml": 115.0,
+    "away_ml": -139.0,
+    "home_ml_open": 109.0,
+    "away_ml_open": -132.0
+   },
    "model": {
-    "spread": 0.9,
-    "total": 138.9,
-    "home_win_prob": 0.469
+    "spread": 1.0,
+    "total": 138.7,
+    "home_win_prob": 0.463
    },
    "notes": [
     "Early season: model line is 28% the market's view of these teams"
@@ -6779,6 +7123,25 @@
    "status_text": null,
    "neutral": true,
    "away": {
+    "name": "Missouri",
+    "short": "Missouri",
+    "abbr": "MIZ",
+    "record": "7-3",
+    "score": null,
+    "rest_days": 6,
+    "b2b": false,
+    "injuries": [],
+    "stats": {
+     "Conference": "SEC",
+     "Model rank": 41,
+     "Overall rating (pts/100 vs avg)": 16.7,
+     "Adj. offense (pts/100 vs avg)": 11.9,
+     "Adj. defense (pts/100 vs avg)": 4.8,
+     "Tempo (possessions)": 67.8,
+     "Last 5": "3-2"
+    }
+   },
+   "home": {
     "name": "Nebraska",
     "short": "Nebraska",
     "abbr": "NEB",
@@ -6797,30 +7160,11 @@
      "Last 5": "4-1"
     }
    },
-   "home": {
-    "name": "Missouri",
-    "short": "Missouri",
-    "abbr": "MIZ",
-    "record": "7-3",
-    "score": null,
-    "rest_days": 6,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "SEC",
-     "Model rank": 41,
-     "Overall rating (pts/100 vs avg)": 16.7,
-     "Adj. offense (pts/100 vs avg)": 11.9,
-     "Adj. defense (pts/100 vs avg)": 4.8,
-     "Tempo (possessions)": 67.9,
-     "Last 5": "3-2"
-    }
-   },
    "lines": null,
    "model": {
-    "spread": 4.6,
-    "total": 152.1,
-    "home_win_prob": 0.338
+    "spread": -4.6,
+    "total": 152.0,
+    "home_win_prob": 0.662
    },
    "notes": [
     "Neutral site: Bad Boy Mowers Series",
@@ -6875,7 +7219,7 @@
    "lines": null,
    "model": {
     "spread": 8.8,
-    "total": 160.2,
+    "total": 160.1,
     "home_win_prob": 0.211
    },
    "notes": [
@@ -7027,11 +7371,21 @@
      "Last 5": "2-3"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -20.5,
+    "spread_open": -20.5,
+    "total": 136.5,
+    "total_open": 136.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
-    "spread": -17.9,
-    "total": 138.5,
-    "home_win_prob": 0.948
+    "spread": -18.0,
+    "total": 138.4,
+    "home_win_prob": 0.949
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
@@ -7056,10 +7410,10 @@
     "stats": {
      "Conference": "Big 12",
      "Model rank": 8,
-     "Overall rating (pts/100 vs avg)": 26.3,
+     "Overall rating (pts/100 vs avg)": 26.4,
      "Adj. offense (pts/100 vs avg)": 9.5,
-     "Adj. defense (pts/100 vs avg)": 16.8,
-     "Tempo (possessions)": 75.3,
+     "Adj. defense (pts/100 vs avg)": 16.9,
+     "Tempo (possessions)": 75.4,
      "Last 5": "4-1"
     }
    },
@@ -7084,19 +7438,19 @@
    },
    "lines": {
     "book": "DraftKings",
-    "spread": 1.5,
+    "spread": -2.5,
     "spread_open": 1.5,
-    "total": 149.5,
+    "total": 148.5,
     "total_open": 149.5,
-    "home_ml": -104.0,
-    "away_ml": -117.0,
+    "home_ml": -146.0,
+    "away_ml": 120.0,
     "home_ml_open": -101.0,
     "away_ml_open": -120.0
    },
    "model": {
-    "spread": -2.7,
+    "spread": -2.9,
     "total": 147.2,
-    "home_win_prob": 0.597
+    "home_win_prob": 0.604
    },
    "notes": [
     "Early season: model line is 33% the market's view of these teams"
@@ -7133,8 +7487,8 @@
      "Conference": "WCC",
      "Model rank": 97,
      "Overall rating (pts/100 vs avg)": 8.5,
-     "Adj. offense (pts/100 vs avg)": 1.6,
-     "Adj. defense (pts/100 vs avg)": 6.9,
+     "Adj. offense (pts/100 vs avg)": 1.5,
+     "Adj. defense (pts/100 vs avg)": 7.0,
      "Tempo (possessions)": 66.5,
      "Last 5": "4-1"
     }
@@ -7192,11 +7546,21 @@
      "Last 5": "2-3"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": 3.5,
+    "spread_open": 3.5,
+    "total": 153.5,
+    "total_open": 153.5,
+    "home_ml": 137.0,
+    "away_ml": -166.0,
+    "home_ml_open": 137.0,
+    "away_ml_open": -166.0
+   },
    "model": {
-    "spread": 4.1,
+    "spread": 4.2,
     "total": 149.3,
-    "home_win_prob": 0.354
+    "home_win_prob": 0.352
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
@@ -7247,11 +7611,21 @@
      "Last 5": "3-2"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -14.5,
+    "spread_open": -12.5,
+    "total": 151.5,
+    "total_open": 149.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
-    "spread": -12.5,
-    "total": 151.7,
-    "home_win_prob": 0.871
+    "spread": -12.6,
+    "total": 151.6,
+    "home_win_prob": 0.873
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
@@ -7302,11 +7676,21 @@
      "Last 5": "4-1"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -7.5,
+    "spread_open": -8.5,
+    "total": 132.5,
+    "total_open": 133.5,
+    "home_ml": -352.0,
+    "away_ml": 281.0,
+    "home_ml_open": -412.0,
+    "away_ml_open": 324.0
+   },
    "model": {
-    "spread": -5.5,
-    "total": 139.7,
-    "home_win_prob": 0.692
+    "spread": -5.6,
+    "total": 139.3,
+    "home_win_prob": 0.696
    },
    "notes": [
     "Neutral site: Jack Jones Classic",
@@ -7358,11 +7742,21 @@
      "Last 5": "3-2"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -11.5,
+    "spread_open": -11.5,
+    "total": 147.5,
+    "total_open": 147.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
-    "spread": -11.0,
-    "total": 150.6,
-    "home_win_prob": 0.84
+    "spread": -10.8,
+    "total": 150.5,
+    "home_win_prob": 0.837
    },
    "notes": [
     "Early season: model line is 33% the market's view of these teams"
@@ -7407,17 +7801,27 @@
      "Conference": "Mountain West",
      "Model rank": 193,
      "Overall rating (pts/100 vs avg)": -2.4,
-     "Adj. offense (pts/100 vs avg)": 5.8,
+     "Adj. offense (pts/100 vs avg)": 5.7,
      "Adj. defense (pts/100 vs avg)": -8.2,
      "Tempo (possessions)": 64.3,
      "Last 5": "3-2"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -15.5,
+    "spread_open": -15.5,
+    "total": 152.5,
+    "total_open": 152.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
-    "spread": -9.2,
-    "total": 157.0,
-    "home_win_prob": 0.798
+    "spread": -9.5,
+    "total": 156.9,
+    "home_win_prob": 0.805
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
@@ -7512,7 +7916,7 @@
    "lines": null,
    "model": {
     "spread": -42.5,
-    "total": 156.1,
+    "total": 156.2,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -7601,10 +8005,10 @@
     "stats": {
      "Conference": "CUSA",
      "Model rank": 138,
-     "Overall rating (pts/100 vs avg)": 2.0,
+     "Overall rating (pts/100 vs avg)": 2.1,
      "Adj. offense (pts/100 vs avg)": 0.9,
      "Adj. defense (pts/100 vs avg)": 1.2,
-     "Tempo (possessions)": 72.1,
+     "Tempo (possessions)": 72.2,
      "Last 5": "3-2"
     }
    },
@@ -7627,11 +8031,21 @@
      "Last 5": "5-0"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -13.5,
+    "spread_open": -13.5,
+    "total": 153.5,
+    "total_open": 153.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
-    "spread": -11.8,
+    "spread": -11.7,
     "total": 150.6,
-    "home_win_prob": 0.858
+    "home_win_prob": 0.856
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
@@ -7682,11 +8096,21 @@
      "Last 5": "3-2"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -9.5,
+    "spread_open": -9.5,
+    "total": 164.5,
+    "total_open": 164.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
     "spread": -9.5,
-    "total": 164.4,
-    "home_win_prob": 0.805
+    "total": 164.5,
+    "home_win_prob": 0.806
    },
    "notes": [
     "Early season: model line is 33% the market's view of these teams"
@@ -7748,6 +8172,62 @@
    ]
   },
   {
+   "id": "ncaab-401917570",
+   "date": "2026-12-12",
+   "start": "2026-12-13T04:59Z",
+   "status": "pre",
+   "status_text": null,
+   "neutral": true,
+   "away": {
+    "name": "Santa Clara",
+    "short": "Santa Clara",
+    "abbr": "SCU",
+    "record": "8-3",
+    "score": null,
+    "rest_days": 7,
+    "b2b": false,
+    "injuries": [],
+    "stats": {
+     "Conference": "WCC",
+     "Model rank": 80,
+     "Overall rating (pts/100 vs avg)": 11.0,
+     "Adj. offense (pts/100 vs avg)": 8.5,
+     "Adj. defense (pts/100 vs avg)": 2.5,
+     "Tempo (possessions)": 73.8,
+     "Last 5": "3-2"
+    }
+   },
+   "home": {
+    "name": "Murray State",
+    "short": "Murray State",
+    "abbr": "MUR",
+    "record": "10-1",
+    "score": null,
+    "rest_days": 3,
+    "b2b": false,
+    "injuries": [],
+    "stats": {
+     "Conference": "MVC",
+     "Model rank": 83,
+     "Overall rating (pts/100 vs avg)": 10.5,
+     "Adj. offense (pts/100 vs avg)": 7.0,
+     "Adj. defense (pts/100 vs avg)": 3.5,
+     "Tempo (possessions)": 73.0,
+     "Last 5": "5-0"
+    }
+   },
+   "lines": null,
+   "model": {
+    "spread": -0.4,
+    "total": 163.5,
+    "home_win_prob": 0.516
+   },
+   "notes": [
+    "Neutral site: Jack Jones Classic",
+    "Early season: model line is 28% the market's view of these teams"
+   ]
+  },
+  {
    "id": "ncaab-401929007",
    "date": "2026-12-12",
    "start": "2026-12-13T04:59Z",
@@ -7795,7 +8275,7 @@
    "lines": null,
    "model": {
     "spread": -11.1,
-    "total": 141.6,
+    "total": 141.5,
     "home_win_prob": 0.843
    },
    "notes": [
@@ -7894,7 +8374,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Atlantic Sun",
-     "Model rank": 207,
+     "Model rank": 206,
      "Overall rating (pts/100 vs avg)": -3.3,
      "Adj. offense (pts/100 vs avg)": -0.0,
      "Adj. defense (pts/100 vs avg)": -3.3,
@@ -7905,7 +8385,7 @@
    "lines": null,
    "model": {
     "spread": -21.8,
-    "total": 151.9,
+    "total": 151.8,
     "home_win_prob": 0.976
    },
    "notes": [
@@ -7960,7 +8440,7 @@
    "lines": null,
    "model": {
     "spread": -9.1,
-    "total": 139.1,
+    "total": 139.0,
     "home_win_prob": 0.796
    },
    "notes": [
@@ -8070,7 +8550,7 @@
    "lines": null,
    "model": {
     "spread": -8.2,
-    "total": 138.1,
+    "total": 138.0,
     "home_win_prob": 0.771
    },
    "notes": [
@@ -8150,7 +8630,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Patriot",
-     "Model rank": 216,
+     "Model rank": 217,
      "Overall rating (pts/100 vs avg)": -4.2,
      "Adj. offense (pts/100 vs avg)": 0.1,
      "Adj. defense (pts/100 vs avg)": -4.3,
@@ -8235,7 +8715,7 @@
    "lines": null,
    "model": {
     "spread": -3.4,
-    "total": 143.9,
+    "total": 143.8,
     "home_win_prob": 0.623
    },
    "notes": [
@@ -8429,7 +8909,7 @@
    },
    "lines": null,
    "model": {
-    "spread": -52.5,
+    "spread": -52.6,
     "total": 153.7,
     "home_win_prob": 1.0
    },
@@ -8483,7 +8963,7 @@
    "lines": null,
    "model": {
     "spread": -11.7,
-    "total": 143.4,
+    "total": 143.3,
     "home_win_prob": 0.856
    },
    "notes": [
@@ -8538,7 +9018,7 @@
    "lines": null,
    "model": {
     "spread": -31.9,
-    "total": 135.4,
+    "total": 135.3,
     "home_win_prob": 0.998
    },
    "notes": [
@@ -8563,7 +9043,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Southland",
-     "Model rank": 329,
+     "Model rank": 328,
      "Overall rating (pts/100 vs avg)": -13.0,
      "Adj. offense (pts/100 vs avg)": -5.6,
      "Adj. defense (pts/100 vs avg)": -7.4,
@@ -8642,7 +9122,7 @@
    "lines": null,
    "model": {
     "spread": -50.5,
-    "total": 152.8,
+    "total": 152.9,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -8823,7 +9303,7 @@
     "injuries": [],
     "stats": {
      "Conference": "CAA",
-     "Model rank": 239,
+     "Model rank": 240,
      "Overall rating (pts/100 vs avg)": -5.6,
      "Adj. offense (pts/100 vs avg)": 1.6,
      "Adj. defense (pts/100 vs avg)": -7.3,
@@ -8853,7 +9333,7 @@
    "lines": null,
    "model": {
     "spread": -3.3,
-    "total": 152.5,
+    "total": 152.4,
     "home_win_prob": 0.619
    },
    "notes": [
@@ -8908,7 +9388,7 @@
    "lines": null,
    "model": {
     "spread": -3.1,
-    "total": 156.9,
+    "total": 156.8,
     "home_win_prob": 0.611
    },
    "notes": [
@@ -8963,7 +9443,7 @@
    "lines": null,
    "model": {
     "spread": -35.6,
-    "total": 147.7,
+    "total": 147.6,
     "home_win_prob": 0.999
    },
    "notes": [
@@ -9056,15 +9536,15 @@
      "Conference": "OVC",
      "Model rank": 267,
      "Overall rating (pts/100 vs avg)": -7.9,
-     "Adj. offense (pts/100 vs avg)": -7.7,
-     "Adj. defense (pts/100 vs avg)": -0.2,
-     "Tempo (possessions)": 62.1,
+     "Adj. offense (pts/100 vs avg)": -7.8,
+     "Adj. defense (pts/100 vs avg)": -0.1,
+     "Tempo (possessions)": 62.2,
      "Last 5": "3-2"
     }
    },
    "lines": null,
    "model": {
-    "spread": -38.8,
+    "spread": -38.9,
     "total": 142.3,
     "home_win_prob": 1.0
    },
@@ -9099,7 +9579,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Horizon",
-     "Model rank": 331,
+     "Model rank": 330,
      "Overall rating (pts/100 vs avg)": -13.3,
      "Adj. offense (pts/100 vs avg)": -8.6,
      "Adj. defense (pts/100 vs avg)": -4.7,
@@ -9178,11 +9658,11 @@
     "injuries": [],
     "stats": {
      "Conference": "Pac-12",
-     "Model rank": 90,
+     "Model rank": 91,
      "Overall rating (pts/100 vs avg)": 9.6,
-     "Adj. offense (pts/100 vs avg)": 6.7,
-     "Adj. defense (pts/100 vs avg)": 2.9,
-     "Tempo (possessions)": 64.9,
+     "Adj. offense (pts/100 vs avg)": 6.6,
+     "Adj. defense (pts/100 vs avg)": 3.0,
+     "Tempo (possessions)": 65.0,
      "Last 5": "4-1"
     }
    },
@@ -9209,7 +9689,7 @@
    "model": {
     "spread": 4.7,
     "total": 139.5,
-    "home_win_prob": 0.333
+    "home_win_prob": 0.334
    },
    "notes": [
     "Neutral site: USLBM Coast to Coast Challenge",
@@ -9238,7 +9718,7 @@
      "Overall rating (pts/100 vs avg)": -12.7,
      "Adj. offense (pts/100 vs avg)": -7.9,
      "Adj. defense (pts/100 vs avg)": -4.7,
-     "Tempo (possessions)": 67.6,
+     "Tempo (possessions)": 67.5,
      "Last 5": "1-4"
     }
    },
@@ -9264,7 +9744,7 @@
    "lines": null,
    "model": {
     "spread": -8.7,
-    "total": 140.6,
+    "total": 140.5,
     "home_win_prob": 0.786
    },
    "notes": [
@@ -9429,7 +9909,7 @@
    "lines": null,
    "model": {
     "spread": -14.3,
-    "total": 151.3,
+    "total": 151.2,
     "home_win_prob": 0.903
    },
    "notes": [
@@ -9509,7 +9989,7 @@
     "injuries": [],
     "stats": {
      "Conference": "MEAC",
-     "Model rank": 314,
+     "Model rank": 315,
      "Overall rating (pts/100 vs avg)": -11.6,
      "Adj. offense (pts/100 vs avg)": -7.6,
      "Adj. defense (pts/100 vs avg)": -4.0,
@@ -9649,7 +10129,7 @@
    "lines": null,
    "model": {
     "spread": -2.1,
-    "total": 148.0,
+    "total": 147.9,
     "home_win_prob": 0.575
    },
    "notes": [
@@ -9730,7 +10210,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Atlantic Sun",
-     "Model rank": 213,
+     "Model rank": 214,
      "Overall rating (pts/100 vs avg)": -3.9,
      "Adj. offense (pts/100 vs avg)": 5.5,
      "Adj. defense (pts/100 vs avg)": -9.4,
@@ -9854,7 +10334,7 @@
    "lines": null,
    "model": {
     "spread": -37.6,
-    "total": 152.7,
+    "total": 152.8,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -9907,7 +10387,7 @@
    "lines": null,
    "model": {
     "spread": -28.2,
-    "total": 147.5,
+    "total": 147.4,
     "home_win_prob": 0.995
    },
    "notes": [
@@ -9932,11 +10412,11 @@
     "injuries": [],
     "stats": {
      "Conference": "Southland",
-     "Model rank": 238,
+     "Model rank": 239,
      "Overall rating (pts/100 vs avg)": -5.6,
      "Adj. offense (pts/100 vs avg)": -3.7,
      "Adj. defense (pts/100 vs avg)": -1.9,
-     "Tempo (possessions)": 63.3,
+     "Tempo (possessions)": 63.2,
      "Last 5": "3-2"
     }
    },
@@ -9962,7 +10442,7 @@
    "lines": null,
    "model": {
     "spread": -10.7,
-    "total": 140.2,
+    "total": 140.1,
     "home_win_prob": 0.834
    },
    "notes": [
@@ -10017,7 +10497,7 @@
    "lines": null,
    "model": {
     "spread": -1.1,
-    "total": 139.1,
+    "total": 139.0,
     "home_win_prob": 0.54
    },
    "notes": [
@@ -10065,8 +10545,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -60.2,
-    "total": 157.1,
+    "spread": -60.3,
+    "total": 157.2,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -10253,17 +10733,17 @@
     "injuries": [],
     "stats": {
      "Conference": "Mountain West",
-     "Model rank": 83,
-     "Overall rating (pts/100 vs avg)": 10.4,
+     "Model rank": 82,
+     "Overall rating (pts/100 vs avg)": 10.5,
      "Adj. offense (pts/100 vs avg)": 6.2,
-     "Adj. defense (pts/100 vs avg)": 4.2,
+     "Adj. defense (pts/100 vs avg)": 4.3,
      "Tempo (possessions)": 64.5,
      "Last 5": "4-1"
     }
    },
    "lines": null,
    "model": {
-    "spread": -18.7,
+    "spread": -18.8,
     "total": 159.3,
     "home_win_prob": 0.956
    },
@@ -10374,7 +10854,7 @@
    "lines": null,
    "model": {
     "spread": 5.9,
-    "total": 158.4,
+    "total": 158.3,
     "home_win_prob": 0.294
    },
    "notes": [
@@ -10393,19 +10873,19 @@
     "name": "Denver",
     "short": "Denver",
     "abbr": "DEN",
-    "record": "3-8",
+    "record": "4-8",
     "score": null,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "WCC",
-     "Model rank": 218,
-     "Overall rating (pts/100 vs avg)": -4.4,
-     "Adj. offense (pts/100 vs avg)": 0.3,
-     "Adj. defense (pts/100 vs avg)": -4.6,
-     "Tempo (possessions)": 64.9,
-     "Last 5": "2-3"
+     "Model rank": 213,
+     "Overall rating (pts/100 vs avg)": -3.8,
+     "Adj. offense (pts/100 vs avg)": 1.3,
+     "Adj. defense (pts/100 vs avg)": -5.1,
+     "Tempo (possessions)": 64.2,
+     "Last 5": "3-2"
     }
    },
    "home": {
@@ -10429,9 +10909,9 @@
    },
    "lines": null,
    "model": {
-    "spread": -3.2,
-    "total": 152.0,
-    "home_win_prob": 0.614
+    "spread": -2.9,
+    "total": 152.3,
+    "home_win_prob": 0.603
    },
    "notes": [
     "Early season: model line is 28% the market's view of these teams"
@@ -10485,7 +10965,7 @@
    "lines": null,
    "model": {
     "spread": -18.4,
-    "total": 142.8,
+    "total": 142.7,
     "home_win_prob": 0.953
    },
    "notes": [
@@ -10541,7 +11021,7 @@
    "model": {
     "spread": -1.2,
     "total": 152.9,
-    "home_win_prob": 0.542
+    "home_win_prob": 0.543
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
