@@ -2,7 +2,7 @@
  "sport": "NBA",
  "app": "NBA Model",
  "format": 1,
- "generated_at": "2026-12-15T16:12Z",
+ "generated_at": "2026-12-16T01:55Z",
  "plays": [
   {
    "id": "nba-401909088-4351852-reb",
@@ -130340,88 +130340,6 @@
    "beat_close": null
   },
   {
-   "id": "nba-401910116-3112335-ast",
-   "sport": "NBA",
-   "date": "2026-12-15",
-   "start": "2026-12-16T04:00Z",
-   "event": "Nuggets @ Blazers",
-   "market": "prop",
-   "selection": "Nikola Jokic under 8.5 assists",
-   "player": "Nikola Jokic",
-   "line": 8.5,
-   "price": 110.0,
-   "model_prob": 0.638,
-   "market_prob": 0.446,
-   "edge_prob": 0.192,
-   "ev": 0.34,
-   "edge_display": "19%",
-   "tier": "2U",
-   "units": 2,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Jamal Murray in, DeMar DeRozan in tonight; 21 of his past games match that, where his assists ran 6% lower",
-    "Went over 8.5 in 6 of his last 10 games",
-    "Blazers allow 10% less assists than average",
-    "Model says 64%; book says 45%; realistic \u2248 51% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 7.6,
-   "open_line": 9.5,
-   "recent": [
-    {
-     "date": "2026-11-20",
-     "opp": "Houston Rockets",
-     "val": 11
-    },
-    {
-     "date": "2026-11-22",
-     "opp": "Chicago Bulls",
-     "val": 11
-    },
-    {
-     "date": "2026-11-24",
-     "opp": "Dallas Mavericks",
-     "val": 5
-    },
-    {
-     "date": "2026-11-27",
-     "opp": "Utah Jazz",
-     "val": 15
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "Toronto Raptors",
-     "val": 4
-    },
-    {
-     "date": "2026-11-30",
-     "opp": "Detroit Pistons",
-     "val": 5
-    },
-    {
-     "date": "2026-12-02",
-     "opp": "Philadelphia 76ers",
-     "val": 11
-    },
-    {
-     "date": "2026-12-06",
-     "opp": "Sacramento Kings",
-     "val": 10
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Golden State Warriors",
-     "val": 7
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Utah Jazz",
-     "val": 10
-    }
-   ]
-  },
-  {
    "id": "nba-401910116-3112335-fg3m",
    "sport": "NBA",
    "date": "2026-12-15",
@@ -130431,12 +130349,12 @@
    "selection": "Nikola Jokic under 1.5 threes",
    "player": "Nikola Jokic",
    "line": 1.5,
-   "price": -101.0,
-   "model_prob": 0.663,
-   "market_prob": 0.47,
-   "edge_prob": 0.193,
-   "ev": 0.319,
-   "edge_display": "19%",
+   "price": -109.0,
+   "model_prob": 0.664,
+   "market_prob": 0.488,
+   "edge_prob": 0.176,
+   "ev": 0.273,
+   "edge_display": "18%",
    "tier": "2U",
    "units": 2,
    "status": "pending",
@@ -130444,7 +130362,7 @@
    "why": [
     "Role: Jamal Murray in, DeMar DeRozan in tonight; 21 of his past games match that, where his 3-pointers ran 7% lower",
     "Went over 1.5 in 5 of his last 10 games",
-    "Model says 66%; book says 47%; realistic \u2248 52% (the model runs overconfident)"
+    "Model says 66%; book says 49%; realistic \u2248 52% (the model runs overconfident)"
    ],
    "flags": [],
    "proj": 1.2,
@@ -130503,6 +130421,110 @@
    ]
   },
   {
+   "id": "nba-401910116-3112335-ast",
+   "sport": "NBA",
+   "date": "2026-12-15",
+   "start": "2026-12-16T04:00Z",
+   "event": "Nuggets @ Blazers",
+   "market": "prop",
+   "selection": "Nikola Jokic under 8.5 assists",
+   "player": "Nikola Jokic",
+   "line": 8.5,
+   "price": -104.0,
+   "model_prob": 0.639,
+   "market_prob": 0.477,
+   "edge_prob": 0.162,
+   "ev": 0.254,
+   "edge_display": "16%",
+   "tier": "2U",
+   "units": 2,
+   "status": "pending",
+   "result_units": null,
+   "why": [
+    "Role: Jamal Murray in, DeMar DeRozan in tonight; 21 of his past games match that, where his assists ran 6% lower",
+    "Went over 8.5 in 6 of his last 10 games",
+    "Blazers allow 10% less assists than average",
+    "Model says 64%; book says 48%; realistic \u2248 51% (the model runs overconfident)"
+   ],
+   "flags": [],
+   "proj": 7.6,
+   "open_line": 9.5,
+   "recent": [
+    {
+     "date": "2026-11-20",
+     "opp": "Houston Rockets",
+     "val": 11
+    },
+    {
+     "date": "2026-11-22",
+     "opp": "Chicago Bulls",
+     "val": 11
+    },
+    {
+     "date": "2026-11-24",
+     "opp": "Dallas Mavericks",
+     "val": 5
+    },
+    {
+     "date": "2026-11-27",
+     "opp": "Utah Jazz",
+     "val": 15
+    },
+    {
+     "date": "2026-11-29",
+     "opp": "Toronto Raptors",
+     "val": 4
+    },
+    {
+     "date": "2026-11-30",
+     "opp": "Detroit Pistons",
+     "val": 5
+    },
+    {
+     "date": "2026-12-02",
+     "opp": "Philadelphia 76ers",
+     "val": 11
+    },
+    {
+     "date": "2026-12-06",
+     "opp": "Sacramento Kings",
+     "val": 10
+    },
+    {
+     "date": "2026-12-10",
+     "opp": "Golden State Warriors",
+     "val": 7
+    },
+    {
+     "date": "2026-12-12",
+     "opp": "Utah Jazz",
+     "val": 10
+    }
+   ]
+  },
+  {
+   "id": "nba-401910115-3992-ast",
+   "sport": "NBA",
+   "date": "2026-12-15",
+   "start": null,
+   "event": "Cavaliers vs Spurs",
+   "market": "prop",
+   "selection": "James Harden under 6.5 assists",
+   "player": "James Harden",
+   "line": 6.5,
+   "price": -125.0,
+   "model_prob": 0.683,
+   "market_prob": 0.52,
+   "edge_prob": 0.163,
+   "ev": 0.229,
+   "edge_display": "16%",
+   "tier": "2U",
+   "units": 2,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": null
+  },
+  {
    "id": "nba-401910116-3112335-reb",
    "sport": "NBA",
    "date": "2026-12-15",
@@ -130512,12 +130534,12 @@
    "selection": "Nikola Jokic under 11.5 rebounds",
    "player": "Nikola Jokic",
    "line": 11.5,
-   "price": -125.0,
+   "price": -128.0,
    "model_prob": 0.689,
-   "market_prob": 0.52,
-   "edge_prob": 0.169,
-   "ev": 0.24,
-   "edge_display": "17%",
+   "market_prob": 0.525,
+   "edge_prob": 0.164,
+   "ev": 0.228,
+   "edge_display": "16%",
    "tier": "2U",
    "units": 2,
    "status": "pending",
@@ -130525,7 +130547,7 @@
    "why": [
     "Role: Jamal Murray in, DeMar DeRozan in tonight; 21 of his past games match that, where his rebounds ran 12% lower",
     "Went over 11.5 in 4 of his last 10 games",
-    "Model says 69%; book says 52%; realistic \u2248 52% (the model runs overconfident)"
+    "Model says 69%; book says 53%; realistic \u2248 52% (the model runs overconfident)"
    ],
    "flags": [],
    "proj": 9.9,
@@ -130584,91 +130606,10 @@
    ]
   },
   {
-   "id": "nba-401910115-3992-ast",
-   "sport": "NBA",
-   "date": "2026-12-15",
-   "start": "2026-12-16T01:00Z",
-   "event": "Cavaliers vs Spurs",
-   "market": "prop",
-   "selection": "James Harden under 6.5 assists",
-   "player": "James Harden",
-   "line": 6.5,
-   "price": -125.0,
-   "model_prob": 0.683,
-   "market_prob": 0.52,
-   "edge_prob": 0.163,
-   "ev": 0.229,
-   "edge_display": "16%",
-   "tier": "2U",
-   "units": 2,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Donovan Mitchell in, Evan Mobley in tonight; 49 of his past games match that, where his assists ran 6% lower",
-    "Went over 6.5 in 5 of his last 10 games",
-    "Model says 68%; book says 52%; realistic \u2248 52% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 5.5,
-   "open_line": 6.5,
-   "recent": [
-    {
-     "date": "2026-11-16",
-     "opp": "Chicago Bulls",
-     "val": 10
-    },
-    {
-     "date": "2026-11-18",
-     "opp": "Memphis Grizzlies",
-     "val": 9
-    },
-    {
-     "date": "2026-11-20",
-     "opp": "Indiana Pacers",
-     "val": 6
-    },
-    {
-     "date": "2026-11-23",
-     "opp": "Chicago Bulls",
-     "val": 5
-    },
-    {
-     "date": "2026-11-25",
-     "opp": "New York Knicks",
-     "val": 5
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "Miami Heat",
-     "val": 9
-    },
-    {
-     "date": "2026-12-03",
-     "opp": "Chicago Bulls",
-     "val": 9
-    },
-    {
-     "date": "2026-12-06",
-     "opp": "Orlando Magic",
-     "val": 5
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Miami Heat",
-     "val": 4
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Golden State Warriors",
-     "val": 9
-    }
-   ]
-  },
-  {
    "id": "nba-401910115-4432158-reb",
    "sport": "NBA",
    "date": "2026-12-15",
-   "start": "2026-12-16T01:00Z",
+   "start": null,
    "event": "Cavaliers vs Spurs",
    "market": "prop",
    "selection": "Evan Mobley under 7.5 rebounds",
@@ -130684,67 +130625,7 @@
    "units": 2,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Donovan Mitchell in, James Harden in tonight; 49 of his past games match that",
-    "Went over 7.5 in 3 of his last 10 games",
-    "Early season: 12% weighted to the book's expected number",
-    "Model says 59%; book says 46%; realistic \u2248 50% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 7.1,
-   "open_line": 7.5,
-   "recent": [
-    {
-     "date": "2026-10-29",
-     "opp": "Atlanta Hawks",
-     "val": 4
-    },
-    {
-     "date": "2026-10-31",
-     "opp": "Milwaukee Bucks",
-     "val": 5
-    },
-    {
-     "date": "2026-11-02",
-     "opp": "Oklahoma City Thunder",
-     "val": 7
-    },
-    {
-     "date": "2026-11-04",
-     "opp": "Oklahoma City Thunder",
-     "val": 10
-    },
-    {
-     "date": "2026-11-06",
-     "opp": "Philadelphia 76ers",
-     "val": 6
-    },
-    {
-     "date": "2026-11-07",
-     "opp": "New York Knicks",
-     "val": 9
-    },
-    {
-     "date": "2026-11-09",
-     "opp": "Charlotte Hornets",
-     "val": 2
-    },
-    {
-     "date": "2026-11-11",
-     "opp": "New York Knicks",
-     "val": 5
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Miami Heat",
-     "val": 6
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Golden State Warriors",
-     "val": 10
-    }
-   ]
+   "beat_close": null
   },
   {
    "id": "nba-401910116-3936299-ast",
@@ -130753,24 +130634,24 @@
    "start": "2026-12-16T04:00Z",
    "event": "Nuggets @ Blazers",
    "market": "prop",
-   "selection": "Jamal Murray under 5.5 assists",
+   "selection": "Jamal Murray under 4.5 assists",
    "player": "Jamal Murray",
-   "line": 5.5,
-   "price": -142.0,
-   "model_prob": 0.697,
-   "market_prob": 0.55,
-   "edge_prob": 0.148,
-   "ev": 0.188,
-   "edge_display": "15%",
-   "tier": "2U",
-   "units": 2,
+   "line": 4.5,
+   "price": 109.0,
+   "model_prob": 0.551,
+   "market_prob": 0.448,
+   "edge_prob": 0.103,
+   "ev": 0.152,
+   "edge_display": "10%",
+   "tier": "1U",
+   "units": 1,
    "status": "pending",
    "result_units": null,
    "why": [
     "Role: Nikola Jokic in, DeMar DeRozan in tonight; 21 of his past games match that, where his assists ran 13% lower",
-    "Went over 5.5 in 4 of his last 10 games",
+    "Went over 4.5 in 4 of his last 10 games",
     "Blazers allow 10% less assists than average",
-    "Model says 70%; book says 55%; realistic \u2248 52% (the model runs overconfident)"
+    "Model says 55%; book says 45%; realistic \u2248 49% (the model runs overconfident)"
    ],
    "flags": [],
    "proj": 4.5,
@@ -130838,12 +130719,12 @@
    "selection": "Aaron Gordon under 0.5 threes",
    "player": "Aaron Gordon",
    "line": 0.5,
-   "price": 166.0,
+   "price": 162.0,
    "model_prob": 0.431,
-   "market_prob": 0.353,
-   "edge_prob": 0.078,
-   "ev": 0.146,
-   "edge_display": "8%",
+   "market_prob": 0.358,
+   "edge_prob": 0.073,
+   "ev": 0.13,
+   "edge_display": "7%",
    "tier": "Lean",
    "units": 0,
    "status": "pending",
@@ -130851,7 +130732,7 @@
    "why": [
     "Role: Nikola Jokic in, Jamal Murray in tonight; 120 of his past games match that",
     "Went over 0.5 in 6 of his last 10 games",
-    "Model says 43%; book says 35%; realistic \u2248 47% (the model runs overconfident)"
+    "Model says 43%; book says 36%; realistic \u2248 47% (the model runs overconfident)"
    ],
    "flags": [],
    "proj": 0.9,
@@ -130919,11 +130800,11 @@
    "selection": "Jamal Murray under 2.5 threes",
    "player": "Jamal Murray",
    "line": 2.5,
-   "price": 106.0,
+   "price": 107.0,
    "model_prob": 0.54,
-   "market_prob": 0.454,
-   "edge_prob": 0.086,
-   "ev": 0.113,
+   "market_prob": 0.452,
+   "edge_prob": 0.088,
+   "ev": 0.118,
    "edge_display": "9%",
    "tier": "Lean",
    "units": 0,
@@ -130994,7 +130875,7 @@
    "id": "nba-401910115-3908809-ast",
    "sport": "NBA",
    "date": "2026-12-15",
-   "start": "2026-12-16T01:00Z",
+   "start": null,
    "event": "Cavaliers vs Spurs",
    "market": "prop",
    "selection": "Donovan Mitchell under 4.5 assists",
@@ -131010,10 +130891,240 @@
    "units": 1,
    "status": "pending",
    "result_units": null,
+   "beat_close": null
+  },
+  {
+   "id": "nba-401910116-3138196-fg3m",
+   "sport": "NBA",
+   "date": "2026-12-15",
+   "start": "2026-12-16T04:00Z",
+   "event": "Nuggets @ Blazers",
+   "market": "prop",
+   "selection": "Cameron Johnson under 1.5 threes",
+   "player": "Cameron Johnson",
+   "line": 1.5,
+   "price": 117.0,
+   "model_prob": 0.5,
+   "market_prob": 0.432,
+   "edge_prob": 0.068,
+   "ev": 0.085,
+   "edge_display": "7%",
+   "tier": "Lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
    "why": [
-    "Role: James Harden in, Evan Mobley in tonight; 49 of his past games match that, where his assists ran 10% lower",
-    "Went over 4.5 in 3 of his last 10 games",
-    "Model says 61%; book says 52%; realistic \u2248 51% (the model runs overconfident)"
+    "Role: Nikola Jokic in, Jamal Murray in tonight; 78 of his past games match that",
+    "Went over 1.5 in 8 of his last 10 games",
+    "Early season: 6% weighted to the book's expected number",
+    "Model says 50%; book says 43%; realistic \u2248 48% (the model runs overconfident)"
+   ],
+   "flags": [],
+   "proj": 1.7,
+   "open_line": 1.5,
+   "recent": [
+    {
+     "date": "2026-11-20",
+     "opp": "Houston Rockets",
+     "val": 2
+    },
+    {
+     "date": "2026-11-22",
+     "opp": "Chicago Bulls",
+     "val": 4
+    },
+    {
+     "date": "2026-11-24",
+     "opp": "Dallas Mavericks",
+     "val": 4
+    },
+    {
+     "date": "2026-11-27",
+     "opp": "Utah Jazz",
+     "val": 2
+    },
+    {
+     "date": "2026-11-29",
+     "opp": "Toronto Raptors",
+     "val": 2
+    },
+    {
+     "date": "2026-11-30",
+     "opp": "Detroit Pistons",
+     "val": 1
+    },
+    {
+     "date": "2026-12-02",
+     "opp": "Philadelphia 76ers",
+     "val": 3
+    },
+    {
+     "date": "2026-12-06",
+     "opp": "Sacramento Kings",
+     "val": 1
+    },
+    {
+     "date": "2026-12-10",
+     "opp": "Golden State Warriors",
+     "val": 3
+    },
+    {
+     "date": "2026-12-12",
+     "opp": "Utah Jazz",
+     "val": 2
+    }
+   ]
+  },
+  {
+   "id": "nba-401910115-4845367-fg3m",
+   "sport": "NBA",
+   "date": "2026-12-15",
+   "start": null,
+   "event": "Spurs vs Cavaliers",
+   "market": "prop",
+   "selection": "Stephon Castle over 1.5 threes",
+   "player": "Stephon Castle",
+   "line": 1.5,
+   "price": -172.0,
+   "model_prob": 0.679,
+   "market_prob": 0.593,
+   "edge_prob": 0.086,
+   "ev": 0.074,
+   "edge_display": "9%",
+   "tier": "Lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": null
+  },
+  {
+   "id": "nba-401910115-3992-reb",
+   "sport": "NBA",
+   "date": "2026-12-15",
+   "start": null,
+   "event": "Cavaliers vs Spurs",
+   "market": "prop",
+   "selection": "James Harden under 4.5 rebounds",
+   "player": "James Harden",
+   "line": 4.5,
+   "price": -121.0,
+   "model_prob": 0.586,
+   "market_prob": 0.512,
+   "edge_prob": 0.074,
+   "ev": 0.07,
+   "edge_display": "7%",
+   "tier": "Lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": null
+  },
+  {
+   "id": "nba-401910116-4432181-ast",
+   "sport": "NBA",
+   "date": "2026-12-15",
+   "start": "2026-12-16T04:00Z",
+   "event": "Nuggets @ Blazers",
+   "market": "prop",
+   "selection": "Julian Strawther under 1.5 assists",
+   "player": "Julian Strawther",
+   "line": 1.5,
+   "price": -148.0,
+   "model_prob": 0.636,
+   "market_prob": 0.558,
+   "edge_prob": 0.078,
+   "ev": 0.067,
+   "edge_display": "8%",
+   "tier": "Lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "why": [
+    "Role: Nikola Jokic in, Jamal Murray in tonight; 118 of his past games match that, where his assists ran 14% lower",
+    "Went over 1.5 in 6 of his last 10 games",
+    "Early season: 29% weighted to the book's expected number",
+    "Blazers allow 10% less assists than average"
+   ],
+   "flags": [],
+   "proj": 1.3,
+   "open_line": 1.5,
+   "recent": [
+    {
+     "date": "2026-04-12",
+     "opp": "San Antonio Spurs",
+     "val": 3
+    },
+    {
+     "date": "2026-04-23",
+     "opp": "Minnesota Timberwolves",
+     "val": 0
+    },
+    {
+     "date": "2026-04-27",
+     "opp": "Minnesota Timberwolves",
+     "val": 0
+    },
+    {
+     "date": "2026-11-27",
+     "opp": "Utah Jazz",
+     "val": 2
+    },
+    {
+     "date": "2026-11-29",
+     "opp": "Toronto Raptors",
+     "val": 2
+    },
+    {
+     "date": "2026-11-30",
+     "opp": "Detroit Pistons",
+     "val": 4
+    },
+    {
+     "date": "2026-12-02",
+     "opp": "Philadelphia 76ers",
+     "val": 1
+    },
+    {
+     "date": "2026-12-06",
+     "opp": "Sacramento Kings",
+     "val": 2
+    },
+    {
+     "date": "2026-12-10",
+     "opp": "Golden State Warriors",
+     "val": 2
+    },
+    {
+     "date": "2026-12-12",
+     "opp": "Utah Jazz",
+     "val": 1
+    }
+   ]
+  },
+  {
+   "id": "nba-401910116-4431767-reb",
+   "sport": "NBA",
+   "date": "2026-12-15",
+   "start": "2026-12-16T04:00Z",
+   "event": "Nuggets @ Blazers",
+   "market": "prop",
+   "selection": "Christian Braun under 4.5 rebounds",
+   "player": "Christian Braun",
+   "line": 4.5,
+   "price": -135.0,
+   "model_prob": 0.612,
+   "market_prob": 0.538,
+   "edge_prob": 0.073,
+   "ev": 0.065,
+   "edge_display": "7%",
+   "tier": "Lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "why": [
+    "Role: Nikola Jokic in, Jamal Murray in tonight; 130 of his past games match that",
+    "Went over 4.5 in 6 of his last 10 games",
+    "Model says 61%; book says 54%; realistic \u2248 51% (the model runs overconfident)"
    ],
    "flags": [],
    "proj": 4.1,
@@ -131021,55 +131132,181 @@
    "recent": [
     {
      "date": "2026-11-18",
+     "opp": "Boston Celtics",
+     "val": 5
+    },
+    {
+     "date": "2026-11-20",
+     "opp": "Houston Rockets",
+     "val": 5
+    },
+    {
+     "date": "2026-11-22",
+     "opp": "Chicago Bulls",
+     "val": 8
+    },
+    {
+     "date": "2026-11-24",
+     "opp": "Dallas Mavericks",
+     "val": 2
+    },
+    {
+     "date": "2026-11-27",
+     "opp": "Utah Jazz",
+     "val": 8
+    },
+    {
+     "date": "2026-11-29",
+     "opp": "Toronto Raptors",
+     "val": 5
+    },
+    {
+     "date": "2026-12-02",
+     "opp": "Philadelphia 76ers",
+     "val": 5
+    },
+    {
+     "date": "2026-12-06",
+     "opp": "Sacramento Kings",
+     "val": 2
+    },
+    {
+     "date": "2026-12-10",
+     "opp": "Golden State Warriors",
+     "val": 4
+    },
+    {
+     "date": "2026-12-12",
+     "opp": "Utah Jazz",
+     "val": 2
+    }
+   ]
+  },
+  {
+   "id": "nba-401910115-4066328-reb",
+   "sport": "NBA",
+   "date": "2026-12-15",
+   "start": null,
+   "event": "Cavaliers vs Spurs",
+   "market": "prop",
+   "selection": "Jarrett Allen under 7.5 rebounds",
+   "player": "Jarrett Allen",
+   "line": 7.5,
+   "price": -110.0,
+   "model_prob": 0.556,
+   "market_prob": 0.49,
+   "edge_prob": 0.067,
+   "ev": 0.062,
+   "edge_display": "7%",
+   "tier": "Lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": null
+  },
+  {
+   "id": "nba-401910116-4279888-ast",
+   "sport": "NBA",
+   "date": "2026-12-15",
+   "start": "2026-12-16T04:00Z",
+   "event": "Blazers vs Nuggets",
+   "market": "prop",
+   "selection": "Ja Morant over 6.5 assists",
+   "player": "Ja Morant",
+   "line": 6.5,
+   "price": -101.0,
+   "model_prob": 0.534,
+   "market_prob": 0.471,
+   "edge_prob": 0.063,
+   "ev": 0.062,
+   "edge_display": "6%",
+   "tier": "Lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "why": [
+    "Role: Deni Avdija in, Damian Lillard out tonight; 6 of his past games match that, where his assists ran 5% lower",
+    "Went over 6.5 in 4 of his last 10 games",
+    "Early season: 20% weighted to the book's expected number",
+    "Nuggets allow 14% more assists than average"
+   ],
+   "flags": [],
+   "proj": 7.0,
+   "open_line": 6.5,
+   "recent": [
+    {
+     "date": "2026-10-21",
+     "opp": "Phoenix Suns",
+     "val": 8
+    },
+    {
+     "date": "2026-10-23",
+     "opp": "Sacramento Kings",
+     "val": 7
+    },
+    {
+     "date": "2026-10-27",
+     "opp": "Los Angeles Lakers",
+     "val": 4
+    },
+    {
+     "date": "2026-10-29",
      "opp": "Memphis Grizzlies",
      "val": 3
     },
     {
-     "date": "2026-11-20",
-     "opp": "Indiana Pacers",
-     "val": 3
-    },
-    {
-     "date": "2026-11-23",
-     "opp": "Chicago Bulls",
-     "val": 5
-    },
-    {
-     "date": "2026-11-25",
-     "opp": "New York Knicks",
-     "val": 4
-    },
-    {
      "date": "2026-11-29",
-     "opp": "Miami Heat",
-     "val": 9
+     "opp": "New Orleans Pelicans",
+     "val": 10
     },
     {
      "date": "2026-12-01",
-     "opp": "Indiana Pacers",
+     "opp": "Minnesota Timberwolves",
      "val": 3
     },
     {
      "date": "2026-12-03",
-     "opp": "Chicago Bulls",
+     "opp": "Utah Jazz",
      "val": 4
     },
     {
-     "date": "2026-12-06",
-     "opp": "Orlando Magic",
-     "val": 8
+     "date": "2026-12-05",
+     "opp": "Memphis Grizzlies",
+     "val": 1
     },
     {
      "date": "2026-12-10",
-     "opp": "Miami Heat",
-     "val": 3
+     "opp": "Dallas Mavericks",
+     "val": 0
     },
     {
      "date": "2026-12-12",
-     "opp": "Golden State Warriors",
-     "val": 4
+     "opp": "Atlanta Hawks",
+     "val": 7
     }
    ]
+  },
+  {
+   "id": "nba-401910116-5081727-reb",
+   "sport": "NBA",
+   "date": "2026-12-15",
+   "start": null,
+   "event": "Blazers vs Nuggets",
+   "market": "prop",
+   "selection": "Sidy Cissoko over 3.5 rebounds",
+   "player": "Sidy Cissoko",
+   "line": 3.5,
+   "price": 108.0,
+   "model_prob": 0.508,
+   "market_prob": 0.45,
+   "edge_prob": 0.059,
+   "ev": 0.058,
+   "edge_display": "6%",
+   "tier": "Light lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": true
   },
   {
    "id": "nba-401910116-4279888-fg3m",
@@ -131081,13 +131318,13 @@
    "selection": "Ja Morant under 1.5 threes",
    "player": "Ja Morant",
    "line": 1.5,
-   "price": 120.0,
-   "model_prob": 0.497,
-   "market_prob": 0.426,
-   "edge_prob": 0.071,
-   "ev": 0.094,
-   "edge_display": "7%",
-   "tier": "Lean",
+   "price": 111.0,
+   "model_prob": 0.501,
+   "market_prob": 0.444,
+   "edge_prob": 0.057,
+   "ev": 0.057,
+   "edge_display": "6%",
+   "tier": "Light lean",
    "units": 0,
    "status": "pending",
    "result_units": null,
@@ -131098,7 +131335,7 @@
     "About 81 minutes of teammates out tonight"
    ],
    "flags": [],
-   "proj": 1.8,
+   "proj": 1.7,
    "open_line": 1.5,
    "recent": [
     {
@@ -131154,826 +131391,10 @@
    ]
   },
   {
-   "id": "nba-401910116-3064290-ast",
-   "sport": "NBA",
-   "date": "2026-12-15",
-   "start": "2026-12-16T04:00Z",
-   "event": "Nuggets @ Blazers",
-   "market": "prop",
-   "selection": "Aaron Gordon under 2.5 assists",
-   "player": "Aaron Gordon",
-   "line": 2.5,
-   "price": -144.0,
-   "model_prob": 0.642,
-   "market_prob": 0.553,
-   "edge_prob": 0.088,
-   "ev": 0.088,
-   "edge_display": "9%",
-   "tier": "Lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Nikola Jokic in, Jamal Murray in tonight; 120 of his past games match that, where his assists ran 9% lower",
-    "Went over 2.5 in 6 of his last 10 games",
-    "Blazers allow 10% less assists than average",
-    "Model says 64%; book says 55%; realistic \u2248 51% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 2.2,
-   "open_line": 2.5,
-   "recent": [
-    {
-     "date": "2026-11-18",
-     "opp": "Boston Celtics",
-     "val": 2
-    },
-    {
-     "date": "2026-11-20",
-     "opp": "Houston Rockets",
-     "val": 2
-    },
-    {
-     "date": "2026-11-22",
-     "opp": "Chicago Bulls",
-     "val": 5
-    },
-    {
-     "date": "2026-11-24",
-     "opp": "Dallas Mavericks",
-     "val": 3
-    },
-    {
-     "date": "2026-11-27",
-     "opp": "Utah Jazz",
-     "val": 4
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "Toronto Raptors",
-     "val": 0
-    },
-    {
-     "date": "2026-12-02",
-     "opp": "Philadelphia 76ers",
-     "val": 2
-    },
-    {
-     "date": "2026-12-06",
-     "opp": "Sacramento Kings",
-     "val": 4
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Golden State Warriors",
-     "val": 5
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Utah Jazz",
-     "val": 3
-    }
-   ]
-  },
-  {
-   "id": "nba-401910116-4431767-reb",
-   "sport": "NBA",
-   "date": "2026-12-15",
-   "start": "2026-12-16T04:00Z",
-   "event": "Nuggets @ Blazers",
-   "market": "prop",
-   "selection": "Christian Braun under 4.5 rebounds",
-   "player": "Christian Braun",
-   "line": 4.5,
-   "price": -131.0,
-   "model_prob": 0.611,
-   "market_prob": 0.531,
-   "edge_prob": 0.08,
-   "ev": 0.078,
-   "edge_display": "8%",
-   "tier": "Lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Nikola Jokic in, Jamal Murray in tonight; 130 of his past games match that",
-    "Went over 4.5 in 6 of his last 10 games",
-    "Model says 61%; book says 53%; realistic \u2248 51% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 4.1,
-   "open_line": 4.5,
-   "recent": [
-    {
-     "date": "2026-11-18",
-     "opp": "Boston Celtics",
-     "val": 5
-    },
-    {
-     "date": "2026-11-20",
-     "opp": "Houston Rockets",
-     "val": 5
-    },
-    {
-     "date": "2026-11-22",
-     "opp": "Chicago Bulls",
-     "val": 8
-    },
-    {
-     "date": "2026-11-24",
-     "opp": "Dallas Mavericks",
-     "val": 2
-    },
-    {
-     "date": "2026-11-27",
-     "opp": "Utah Jazz",
-     "val": 8
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "Toronto Raptors",
-     "val": 5
-    },
-    {
-     "date": "2026-12-02",
-     "opp": "Philadelphia 76ers",
-     "val": 5
-    },
-    {
-     "date": "2026-12-06",
-     "opp": "Sacramento Kings",
-     "val": 2
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Golden State Warriors",
-     "val": 4
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Utah Jazz",
-     "val": 2
-    }
-   ]
-  },
-  {
-   "id": "nba-401910115-4845367-fg3m",
-   "sport": "NBA",
-   "date": "2026-12-15",
-   "start": "2026-12-16T01:00Z",
-   "event": "Spurs @ Cavaliers",
-   "market": "prop",
-   "selection": "Stephon Castle over 1.5 threes",
-   "player": "Stephon Castle",
-   "line": 1.5,
-   "price": -172.0,
-   "model_prob": 0.679,
-   "market_prob": 0.593,
-   "edge_prob": 0.086,
-   "ev": 0.074,
-   "edge_display": "9%",
-   "tier": "Lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Victor Wembanyama in, Dylan Harper in tonight; 94 of his past games match that, where his 3-pointers ran 7% lower",
-    "Went over 1.5 in 9 of his last 10 games",
-    "Cavaliers allow 10% more 3-pointers than average",
-    "About 77 minutes of teammates out tonight"
-   ],
-   "flags": [],
-   "proj": 2.5,
-   "open_line": 1.5,
-   "recent": [
-    {
-     "date": "2026-11-21",
-     "opp": "New Orleans Pelicans",
-     "val": 5
-    },
-    {
-     "date": "2026-11-23",
-     "opp": "Sacramento Kings",
-     "val": 4
-    },
-    {
-     "date": "2026-11-25",
-     "opp": "Portland Trail Blazers",
-     "val": 2
-    },
-    {
-     "date": "2026-11-27",
-     "opp": "Los Angeles Lakers",
-     "val": 4
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "Boston Celtics",
-     "val": 3
-    },
-    {
-     "date": "2026-11-30",
-     "opp": "Milwaukee Bucks",
-     "val": 5
-    },
-    {
-     "date": "2026-12-04",
-     "opp": "Dallas Mavericks",
-     "val": 3
-    },
-    {
-     "date": "2026-12-08",
-     "opp": "Memphis Grizzlies",
-     "val": 2
-    },
-    {
-     "date": "2026-12-11",
-     "opp": "Boston Celtics",
-     "val": 3
-    },
-    {
-     "date": "2026-12-13",
-     "opp": "Los Angeles Clippers",
-     "val": 1
-    }
-   ]
-  },
-  {
-   "id": "nba-401910115-3992-reb",
-   "sport": "NBA",
-   "date": "2026-12-15",
-   "start": "2026-12-16T01:00Z",
-   "event": "Cavaliers vs Spurs",
-   "market": "prop",
-   "selection": "James Harden under 4.5 rebounds",
-   "player": "James Harden",
-   "line": 4.5,
-   "price": -121.0,
-   "model_prob": 0.586,
-   "market_prob": 0.512,
-   "edge_prob": 0.074,
-   "ev": 0.07,
-   "edge_display": "7%",
-   "tier": "Lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Donovan Mitchell in, Evan Mobley in tonight; 49 of his past games match that",
-    "Went over 4.5 in 6 of his last 10 games",
-    "Model says 59%; book says 51%; realistic \u2248 50% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 4.3,
-   "open_line": 4.5,
-   "recent": [
-    {
-     "date": "2026-11-16",
-     "opp": "Chicago Bulls",
-     "val": 4
-    },
-    {
-     "date": "2026-11-18",
-     "opp": "Memphis Grizzlies",
-     "val": 6
-    },
-    {
-     "date": "2026-11-20",
-     "opp": "Indiana Pacers",
-     "val": 6
-    },
-    {
-     "date": "2026-11-23",
-     "opp": "Chicago Bulls",
-     "val": 6
-    },
-    {
-     "date": "2026-11-25",
-     "opp": "New York Knicks",
-     "val": 1
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "Miami Heat",
-     "val": 4
-    },
-    {
-     "date": "2026-12-03",
-     "opp": "Chicago Bulls",
-     "val": 5
-    },
-    {
-     "date": "2026-12-06",
-     "opp": "Orlando Magic",
-     "val": 5
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Miami Heat",
-     "val": 5
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Golden State Warriors",
-     "val": 3
-    }
-   ]
-  },
-  {
-   "id": "nba-401910116-5081727-fg3m",
-   "sport": "NBA",
-   "date": "2026-12-15",
-   "start": "2026-12-16T04:00Z",
-   "event": "Blazers vs Nuggets",
-   "market": "prop",
-   "selection": "Sidy Cissoko under 1.5 threes",
-   "player": "Sidy Cissoko",
-   "line": 1.5,
-   "price": -138.0,
-   "model_prob": 0.617,
-   "market_prob": 0.543,
-   "edge_prob": 0.073,
-   "ev": 0.063,
-   "edge_display": "7%",
-   "tier": "Lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Deni Avdija in, Damian Lillard out tonight; 71 of his past games match that, where his 3-pointers ran 27% lower",
-    "Went over 1.5 in 4 of his last 10 games",
-    "About 81 minutes of teammates out tonight",
-    "Model says 62%; book says 54%; realistic \u2248 51% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 1.4,
-   "open_line": 1.5,
-   "recent": [
-    {
-     "date": "2026-11-21",
-     "opp": "New York Knicks",
-     "val": 3
-    },
-    {
-     "date": "2026-11-23",
-     "opp": "Philadelphia 76ers",
-     "val": 1
-    },
-    {
-     "date": "2026-11-25",
-     "opp": "San Antonio Spurs",
-     "val": 4
-    },
-    {
-     "date": "2026-11-27",
-     "opp": "Golden State Warriors",
-     "val": 0
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "New Orleans Pelicans",
-     "val": 2
-    },
-    {
-     "date": "2026-12-01",
-     "opp": "Minnesota Timberwolves",
-     "val": 0
-    },
-    {
-     "date": "2026-12-03",
-     "opp": "Utah Jazz",
-     "val": 0
-    },
-    {
-     "date": "2026-12-05",
-     "opp": "Memphis Grizzlies",
-     "val": 0
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Dallas Mavericks",
-     "val": 4
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Atlanta Hawks",
-     "val": 0
-    }
-   ]
-  },
-  {
-   "id": "nba-401910115-4066328-reb",
-   "sport": "NBA",
-   "date": "2026-12-15",
-   "start": "2026-12-16T01:00Z",
-   "event": "Cavaliers vs Spurs",
-   "market": "prop",
-   "selection": "Jarrett Allen under 7.5 rebounds",
-   "player": "Jarrett Allen",
-   "line": 7.5,
-   "price": -110.0,
-   "model_prob": 0.556,
-   "market_prob": 0.49,
-   "edge_prob": 0.067,
-   "ev": 0.062,
-   "edge_display": "7%",
-   "tier": "Lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Donovan Mitchell in, James Harden in tonight; 50 of his past games match that",
-    "Went over 7.5 in 6 of his last 10 games",
-    "Model says 56%; book says 49%; realistic \u2248 50% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 7.4,
-   "open_line": 7.5,
-   "recent": [
-    {
-     "date": "2026-11-18",
-     "opp": "Memphis Grizzlies",
-     "val": 9
-    },
-    {
-     "date": "2026-11-20",
-     "opp": "Indiana Pacers",
-     "val": 8
-    },
-    {
-     "date": "2026-11-23",
-     "opp": "Chicago Bulls",
-     "val": 4
-    },
-    {
-     "date": "2026-11-25",
-     "opp": "New York Knicks",
-     "val": 5
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "Miami Heat",
-     "val": 11
-    },
-    {
-     "date": "2026-12-01",
-     "opp": "Indiana Pacers",
-     "val": 12
-    },
-    {
-     "date": "2026-12-03",
-     "opp": "Chicago Bulls",
-     "val": 12
-    },
-    {
-     "date": "2026-12-06",
-     "opp": "Orlando Magic",
-     "val": 9
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Miami Heat",
-     "val": 4
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Golden State Warriors",
-     "val": 3
-    }
-   ]
-  },
-  {
-   "id": "nba-401910116-3936299-reb",
-   "sport": "NBA",
-   "date": "2026-12-15",
-   "start": "2026-12-16T04:00Z",
-   "event": "Nuggets @ Blazers",
-   "market": "prop",
-   "selection": "Jamal Murray under 4.5 rebounds",
-   "player": "Jamal Murray",
-   "line": 4.5,
-   "price": -149.0,
-   "model_prob": 0.633,
-   "market_prob": 0.56,
-   "edge_prob": 0.073,
-   "ev": 0.058,
-   "edge_display": "7%",
-   "tier": "Lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Nikola Jokic in, DeMar DeRozan in tonight; 21 of his past games match that",
-    "Went over 4.5 in 4 of his last 10 games",
-    "Model says 63%; book says 56%; realistic \u2248 51% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 4.0,
-   "open_line": 4.5,
-   "recent": [
-    {
-     "date": "2026-11-18",
-     "opp": "Boston Celtics",
-     "val": 7
-    },
-    {
-     "date": "2026-11-20",
-     "opp": "Houston Rockets",
-     "val": 2
-    },
-    {
-     "date": "2026-11-22",
-     "opp": "Chicago Bulls",
-     "val": 5
-    },
-    {
-     "date": "2026-11-24",
-     "opp": "Dallas Mavericks",
-     "val": 2
-    },
-    {
-     "date": "2026-11-27",
-     "opp": "Utah Jazz",
-     "val": 5
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "Toronto Raptors",
-     "val": 3
-    },
-    {
-     "date": "2026-12-02",
-     "opp": "Philadelphia 76ers",
-     "val": 3
-    },
-    {
-     "date": "2026-12-06",
-     "opp": "Sacramento Kings",
-     "val": 3
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Golden State Warriors",
-     "val": 2
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Utah Jazz",
-     "val": 5
-    }
-   ]
-  },
-  {
-   "id": "nba-401910116-5081727-reb",
-   "sport": "NBA",
-   "date": "2026-12-15",
-   "start": "2026-12-16T04:00Z",
-   "event": "Blazers vs Nuggets",
-   "market": "prop",
-   "selection": "Sidy Cissoko over 3.5 rebounds",
-   "player": "Sidy Cissoko",
-   "line": 3.5,
-   "price": 108.0,
-   "model_prob": 0.508,
-   "market_prob": 0.45,
-   "edge_prob": 0.059,
-   "ev": 0.057,
-   "edge_display": "6%",
-   "tier": "Light lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Deni Avdija in, Damian Lillard out tonight; 71 of his past games match that, where his rebounds ran 16% lower",
-    "Went over 3.5 in 6 of his last 10 games",
-    "About 81 minutes of teammates out tonight",
-    "Model says 51%; book says 45%; realistic \u2248 49% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 3.9,
-   "open_line": 3.5,
-   "recent": [
-    {
-     "date": "2026-11-21",
-     "opp": "New York Knicks",
-     "val": 2
-    },
-    {
-     "date": "2026-11-23",
-     "opp": "Philadelphia 76ers",
-     "val": 4
-    },
-    {
-     "date": "2026-11-25",
-     "opp": "San Antonio Spurs",
-     "val": 4
-    },
-    {
-     "date": "2026-11-27",
-     "opp": "Golden State Warriors",
-     "val": 3
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "New Orleans Pelicans",
-     "val": 6
-    },
-    {
-     "date": "2026-12-01",
-     "opp": "Minnesota Timberwolves",
-     "val": 3
-    },
-    {
-     "date": "2026-12-03",
-     "opp": "Utah Jazz",
-     "val": 4
-    },
-    {
-     "date": "2026-12-05",
-     "opp": "Memphis Grizzlies",
-     "val": 4
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Dallas Mavericks",
-     "val": 2
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Atlanta Hawks",
-     "val": 7
-    }
-   ]
-  },
-  {
-   "id": "nba-401910116-4432181-reb",
-   "sport": "NBA",
-   "date": "2026-12-15",
-   "start": "2026-12-16T04:00Z",
-   "event": "Nuggets @ Blazers",
-   "market": "prop",
-   "selection": "Julian Strawther under 2.5 rebounds",
-   "player": "Julian Strawther",
-   "line": 2.5,
-   "price": -101.0,
-   "model_prob": 0.531,
-   "market_prob": 0.47,
-   "edge_prob": 0.061,
-   "ev": 0.057,
-   "edge_display": "6%",
-   "tier": "Lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Nikola Jokic in, Jamal Murray in tonight; 118 of his past games match that",
-    "Went over 2.5 in 7 of his last 10 games",
-    "Early season: 29% weighted to the book's expected number",
-    "Model says 53%; book says 47%; realistic \u2248 49% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 2.7,
-   "open_line": 3.5,
-   "recent": [
-    {
-     "date": "2026-04-12",
-     "opp": "San Antonio Spurs",
-     "val": 6
-    },
-    {
-     "date": "2026-04-23",
-     "opp": "Minnesota Timberwolves",
-     "val": 3
-    },
-    {
-     "date": "2026-04-27",
-     "opp": "Minnesota Timberwolves",
-     "val": 0
-    },
-    {
-     "date": "2026-11-27",
-     "opp": "Utah Jazz",
-     "val": 3
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "Toronto Raptors",
-     "val": 1
-    },
-    {
-     "date": "2026-11-30",
-     "opp": "Detroit Pistons",
-     "val": 1
-    },
-    {
-     "date": "2026-12-02",
-     "opp": "Philadelphia 76ers",
-     "val": 4
-    },
-    {
-     "date": "2026-12-06",
-     "opp": "Sacramento Kings",
-     "val": 6
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Golden State Warriors",
-     "val": 5
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Utah Jazz",
-     "val": 5
-    }
-   ]
-  },
-  {
-   "id": "nba-401910116-3138196-fg3m",
-   "sport": "NBA",
-   "date": "2026-12-15",
-   "start": "2026-12-16T04:00Z",
-   "event": "Nuggets @ Blazers",
-   "market": "prop",
-   "selection": "Cameron Johnson under 1.5 threes",
-   "player": "Cameron Johnson",
-   "line": 1.5,
-   "price": 111.0,
-   "model_prob": 0.501,
-   "market_prob": 0.443,
-   "edge_prob": 0.057,
-   "ev": 0.056,
-   "edge_display": "6%",
-   "tier": "Light lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Nikola Jokic in, Jamal Murray in tonight; 78 of his past games match that",
-    "Went over 1.5 in 8 of his last 10 games",
-    "Early season: 6% weighted to the book's expected number",
-    "Model says 50%; book says 44%; realistic \u2248 49% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 1.7,
-   "open_line": 1.5,
-   "recent": [
-    {
-     "date": "2026-11-20",
-     "opp": "Houston Rockets",
-     "val": 2
-    },
-    {
-     "date": "2026-11-22",
-     "opp": "Chicago Bulls",
-     "val": 4
-    },
-    {
-     "date": "2026-11-24",
-     "opp": "Dallas Mavericks",
-     "val": 4
-    },
-    {
-     "date": "2026-11-27",
-     "opp": "Utah Jazz",
-     "val": 2
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "Toronto Raptors",
-     "val": 2
-    },
-    {
-     "date": "2026-11-30",
-     "opp": "Detroit Pistons",
-     "val": 1
-    },
-    {
-     "date": "2026-12-02",
-     "opp": "Philadelphia 76ers",
-     "val": 3
-    },
-    {
-     "date": "2026-12-06",
-     "opp": "Sacramento Kings",
-     "val": 1
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Golden State Warriors",
-     "val": 3
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Utah Jazz",
-     "val": 2
-    }
-   ]
-  },
-  {
    "id": "nba-401910115-5041951-fg3m",
    "sport": "NBA",
    "date": "2026-12-15",
-   "start": "2026-12-16T01:00Z",
+   "start": null,
    "event": "Cavaliers vs Spurs",
    "market": "prop",
    "selection": "Meleek Thomas over 1.5 threes",
@@ -131989,73 +131410,13 @@
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Donovan Mitchell in, James Harden in tonight; 18 of his past games match that",
-    "Went over 1.5 in 5 of his last 10 games",
-    "Early season: 6% weighted to the book's expected number",
-    "Model says 49%; book says 43%; realistic \u2248 48% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 1.7,
-   "open_line": 1.5,
-   "recent": [
-    {
-     "date": "2026-11-14",
-     "opp": "Dallas Mavericks",
-     "val": 3
-    },
-    {
-     "date": "2026-11-16",
-     "opp": "Chicago Bulls",
-     "val": 1
-    },
-    {
-     "date": "2026-11-18",
-     "opp": "Memphis Grizzlies",
-     "val": 4
-    },
-    {
-     "date": "2026-11-20",
-     "opp": "Indiana Pacers",
-     "val": 0
-    },
-    {
-     "date": "2026-11-23",
-     "opp": "Chicago Bulls",
-     "val": 1
-    },
-    {
-     "date": "2026-11-25",
-     "opp": "New York Knicks",
-     "val": 2
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "Miami Heat",
-     "val": 3
-    },
-    {
-     "date": "2026-12-01",
-     "opp": "Indiana Pacers",
-     "val": 3
-    },
-    {
-     "date": "2026-12-03",
-     "opp": "Chicago Bulls",
-     "val": 1
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Golden State Warriors",
-     "val": 0
-    }
-   ]
+   "beat_close": null
   },
   {
    "id": "nba-401910115-3908809-reb",
    "sport": "NBA",
    "date": "2026-12-15",
-   "start": "2026-12-16T01:00Z",
+   "start": null,
    "event": "Cavaliers vs Spurs",
    "market": "prop",
    "selection": "Donovan Mitchell under 4.5 rebounds",
@@ -132071,64 +131432,87 @@
    "units": 0,
    "status": "pending",
    "result_units": null,
+   "beat_close": null
+  },
+  {
+   "id": "nba-401910116-3138196-reb",
+   "sport": "NBA",
+   "date": "2026-12-15",
+   "start": "2026-12-16T04:00Z",
+   "event": "Nuggets @ Blazers",
+   "market": "prop",
+   "selection": "Cameron Johnson under 2.5 rebounds",
+   "player": "Cameron Johnson",
+   "line": 2.5,
+   "price": 126.0,
+   "model_prob": 0.461,
+   "market_prob": 0.414,
+   "edge_prob": 0.047,
+   "ev": 0.042,
+   "edge_display": "5%",
+   "tier": "Light lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
    "why": [
-    "Role: James Harden in, Evan Mobley in tonight; 49 of his past games match that",
-    "Went over 4.5 in 3 of his last 10 games",
-    "Model says 59%; book says 53%; realistic \u2248 50% (the model runs overconfident)"
+    "Role: Nikola Jokic in, Jamal Murray in tonight; 78 of his past games match that",
+    "Went over 2.5 in 7 of his last 10 games",
+    "Early season: 6% weighted to the book's expected number",
+    "Model says 46%; book says 41%; realistic \u2248 48% (the model runs overconfident)"
    ],
    "flags": [],
-   "proj": 4.3,
-   "open_line": 4.5,
+   "proj": 3.0,
+   "open_line": 3.5,
    "recent": [
     {
-     "date": "2026-11-18",
-     "opp": "Memphis Grizzlies",
-     "val": 4
-    },
-    {
      "date": "2026-11-20",
-     "opp": "Indiana Pacers",
+     "opp": "Houston Rockets",
      "val": 3
     },
     {
-     "date": "2026-11-23",
+     "date": "2026-11-22",
      "opp": "Chicago Bulls",
-     "val": 3
+     "val": 2
     },
     {
-     "date": "2026-11-25",
-     "opp": "New York Knicks",
-     "val": 4
+     "date": "2026-11-24",
+     "opp": "Dallas Mavericks",
+     "val": 5
+    },
+    {
+     "date": "2026-11-27",
+     "opp": "Utah Jazz",
+     "val": 2
     },
     {
      "date": "2026-11-29",
-     "opp": "Miami Heat",
-     "val": 4
+     "opp": "Toronto Raptors",
+     "val": 3
     },
     {
-     "date": "2026-12-01",
-     "opp": "Indiana Pacers",
-     "val": 1
+     "date": "2026-11-30",
+     "opp": "Detroit Pistons",
+     "val": 3
     },
     {
-     "date": "2026-12-03",
-     "opp": "Chicago Bulls",
-     "val": 6
+     "date": "2026-12-02",
+     "opp": "Philadelphia 76ers",
+     "val": 3
     },
     {
      "date": "2026-12-06",
-     "opp": "Orlando Magic",
-     "val": 5
+     "opp": "Sacramento Kings",
+     "val": 3
     },
     {
      "date": "2026-12-10",
-     "opp": "Miami Heat",
-     "val": 5
+     "opp": "Golden State Warriors",
+     "val": 1
     },
     {
      "date": "2026-12-12",
-     "opp": "Golden State Warriors",
-     "val": 4
+     "opp": "Utah Jazz",
+     "val": 5
     }
    ]
   },
@@ -132214,74 +131598,74 @@
    ]
   },
   {
-   "id": "nba-401910116-4279888-ast",
+   "id": "nba-401910116-5105565-fg3m",
    "sport": "NBA",
    "date": "2026-12-15",
    "start": "2026-12-16T04:00Z",
    "event": "Blazers vs Nuggets",
    "market": "prop",
-   "selection": "Ja Morant over 6.5 assists",
-   "player": "Ja Morant",
-   "line": 6.5,
-   "price": -108.0,
-   "model_prob": 0.537,
-   "market_prob": 0.487,
-   "edge_prob": 0.05,
-   "ev": 0.034,
-   "edge_display": "5%",
-   "tier": "Light lean",
+   "selection": "Donovan Clingan under 1.5 threes",
+   "player": "Donovan Clingan",
+   "line": 1.5,
+   "price": -225.0,
+   "model_prob": 0.71,
+   "market_prob": 0.65,
+   "edge_prob": 0.06,
+   "ev": 0.025,
+   "edge_display": "6%",
+   "tier": "Lean",
    "units": 0,
    "status": "pending",
    "result_units": null,
    "why": [
-    "Role: Deni Avdija in, Damian Lillard out tonight; 6 of his past games match that, where his assists ran 5% lower",
-    "Went over 6.5 in 4 of his last 10 games",
-    "Early season: 20% weighted to the book's expected number",
-    "Nuggets allow 14% more assists than average"
+    "Role: Deni Avdija in, Damian Lillard out tonight; 109 of his past games match that",
+    "Went over 1.5 in 3 of his last 10 games",
+    "About 81 minutes of teammates out tonight",
+    "Model says 71%; book says 65%; realistic \u2248 53% (the model runs overconfident)"
    ],
    "flags": [],
-   "proj": 7.0,
-   "open_line": 6.5,
+   "proj": 1.1,
+   "open_line": 0.5,
    "recent": [
     {
-     "date": "2026-10-21",
-     "opp": "Phoenix Suns",
-     "val": 8
-    },
-    {
-     "date": "2026-10-23",
-     "opp": "Sacramento Kings",
-     "val": 7
-    },
-    {
-     "date": "2026-10-27",
-     "opp": "Los Angeles Lakers",
-     "val": 4
-    },
-    {
-     "date": "2026-10-29",
-     "opp": "Memphis Grizzlies",
+     "date": "2026-11-21",
+     "opp": "New York Knicks",
      "val": 3
+    },
+    {
+     "date": "2026-11-23",
+     "opp": "Philadelphia 76ers",
+     "val": 1
+    },
+    {
+     "date": "2026-11-25",
+     "opp": "San Antonio Spurs",
+     "val": 0
+    },
+    {
+     "date": "2026-11-27",
+     "opp": "Golden State Warriors",
+     "val": 1
     },
     {
      "date": "2026-11-29",
      "opp": "New Orleans Pelicans",
-     "val": 10
+     "val": 2
     },
     {
      "date": "2026-12-01",
      "opp": "Minnesota Timberwolves",
-     "val": 3
+     "val": 0
     },
     {
      "date": "2026-12-03",
      "opp": "Utah Jazz",
-     "val": 4
+     "val": 0
     },
     {
      "date": "2026-12-05",
      "opp": "Memphis Grizzlies",
-     "val": 1
+     "val": 2
     },
     {
      "date": "2026-12-10",
@@ -132291,251 +131675,89 @@
     {
      "date": "2026-12-12",
      "opp": "Atlanta Hawks",
-     "val": 7
+     "val": 0
     }
    ]
   },
   {
-   "id": "nba-401910115-3992-fg3m",
-   "sport": "NBA",
-   "date": "2026-12-15",
-   "start": "2026-12-16T01:00Z",
-   "event": "Cavaliers vs Spurs",
-   "market": "prop",
-   "selection": "James Harden under 2.5 threes",
-   "player": "James Harden",
-   "line": 2.5,
-   "price": -146.0,
-   "model_prob": 0.602,
-   "market_prob": 0.556,
-   "edge_prob": 0.046,
-   "ev": 0.015,
-   "edge_display": "5%",
-   "tier": "Light lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Donovan Mitchell in, Evan Mobley in tonight; 49 of his past games match that, where his 3-pointers ran 7% lower",
-    "Went over 2.5 in 6 of his last 10 games",
-    "Model says 60%; book says 56%; realistic \u2248 50% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 2.3,
-   "open_line": 2.5,
-   "recent": [
-    {
-     "date": "2026-11-16",
-     "opp": "Chicago Bulls",
-     "val": 2
-    },
-    {
-     "date": "2026-11-18",
-     "opp": "Memphis Grizzlies",
-     "val": 3
-    },
-    {
-     "date": "2026-11-20",
-     "opp": "Indiana Pacers",
-     "val": 7
-    },
-    {
-     "date": "2026-11-23",
-     "opp": "Chicago Bulls",
-     "val": 3
-    },
-    {
-     "date": "2026-11-25",
-     "opp": "New York Knicks",
-     "val": 1
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "Miami Heat",
-     "val": 2
-    },
-    {
-     "date": "2026-12-03",
-     "opp": "Chicago Bulls",
-     "val": 4
-    },
-    {
-     "date": "2026-12-06",
-     "opp": "Orlando Magic",
-     "val": 4
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Miami Heat",
-     "val": 2
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Golden State Warriors",
-     "val": 3
-    }
-   ]
-  },
-  {
-   "id": "nba-401910115-3908809-fg3m",
-   "sport": "NBA",
-   "date": "2026-12-15",
-   "start": "2026-12-16T01:00Z",
-   "event": "Cavaliers vs Spurs",
-   "market": "prop",
-   "selection": "Donovan Mitchell under 2.5 threes",
-   "player": "Donovan Mitchell",
-   "line": 2.5,
-   "price": -145.0,
-   "model_prob": 0.599,
-   "market_prob": 0.554,
-   "edge_prob": 0.045,
-   "ev": 0.013,
-   "edge_display": "5%",
-   "tier": "Light lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: James Harden in, Evan Mobley in tonight; 49 of his past games match that",
-    "Went over 2.5 in 2 of his last 10 games",
-    "Model says 60%; book says 55%; realistic \u2248 50% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 2.3,
-   "open_line": 2.5,
-   "recent": [
-    {
-     "date": "2026-11-18",
-     "opp": "Memphis Grizzlies",
-     "val": 2
-    },
-    {
-     "date": "2026-11-20",
-     "opp": "Indiana Pacers",
-     "val": 2
-    },
-    {
-     "date": "2026-11-23",
-     "opp": "Chicago Bulls",
-     "val": 1
-    },
-    {
-     "date": "2026-11-25",
-     "opp": "New York Knicks",
-     "val": 1
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "Miami Heat",
-     "val": 2
-    },
-    {
-     "date": "2026-12-01",
-     "opp": "Indiana Pacers",
-     "val": 1
-    },
-    {
-     "date": "2026-12-03",
-     "opp": "Chicago Bulls",
-     "val": 2
-    },
-    {
-     "date": "2026-12-06",
-     "opp": "Orlando Magic",
-     "val": 4
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Miami Heat",
-     "val": 2
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Golden State Warriors",
-     "val": 6
-    }
-   ]
-  },
-  {
-   "id": "nba-401910116-3138196-reb",
+   "id": "nba-401910116-3064290-ast",
    "sport": "NBA",
    "date": "2026-12-15",
    "start": "2026-12-16T04:00Z",
    "event": "Nuggets @ Blazers",
    "market": "prop",
-   "selection": "Cameron Johnson under 3.5 rebounds",
-   "player": "Cameron Johnson",
-   "line": 3.5,
-   "price": -177.0,
+   "selection": "Aaron Gordon under 2.5 assists",
+   "player": "Aaron Gordon",
+   "line": 2.5,
+   "price": -169.0,
    "model_prob": 0.644,
-   "market_prob": 0.599,
-   "edge_prob": 0.045,
-   "ev": 0.008,
-   "edge_display": "4%",
+   "market_prob": 0.589,
+   "edge_prob": 0.055,
+   "ev": 0.024,
+   "edge_display": "5%",
    "tier": "Light lean",
    "units": 0,
    "status": "pending",
    "result_units": null,
    "why": [
-    "Role: Nikola Jokic in, Jamal Murray in tonight; 78 of his past games match that",
-    "Went over 3.5 in 2 of his last 10 games",
-    "Early season: 6% weighted to the book's expected number",
-    "Model says 64%; book says 60%; realistic \u2248 51% (the model runs overconfident)"
+    "Role: Nikola Jokic in, Jamal Murray in tonight; 120 of his past games match that, where his assists ran 9% lower",
+    "Went over 2.5 in 6 of his last 10 games",
+    "Blazers allow 10% less assists than average",
+    "Model says 64%; book says 59%; realistic \u2248 51% (the model runs overconfident)"
    ],
    "flags": [],
-   "proj": 3.0,
-   "open_line": 3.5,
+   "proj": 2.1,
+   "open_line": 2.5,
    "recent": [
+    {
+     "date": "2026-11-18",
+     "opp": "Boston Celtics",
+     "val": 2
+    },
     {
      "date": "2026-11-20",
      "opp": "Houston Rockets",
-     "val": 3
+     "val": 2
     },
     {
      "date": "2026-11-22",
      "opp": "Chicago Bulls",
-     "val": 2
+     "val": 5
     },
     {
      "date": "2026-11-24",
      "opp": "Dallas Mavericks",
-     "val": 5
+     "val": 3
     },
     {
      "date": "2026-11-27",
      "opp": "Utah Jazz",
-     "val": 2
+     "val": 4
     },
     {
      "date": "2026-11-29",
      "opp": "Toronto Raptors",
-     "val": 3
-    },
-    {
-     "date": "2026-11-30",
-     "opp": "Detroit Pistons",
-     "val": 3
+     "val": 0
     },
     {
      "date": "2026-12-02",
      "opp": "Philadelphia 76ers",
-     "val": 3
+     "val": 2
     },
     {
      "date": "2026-12-06",
      "opp": "Sacramento Kings",
-     "val": 3
+     "val": 4
     },
     {
      "date": "2026-12-10",
      "opp": "Golden State Warriors",
-     "val": 1
+     "val": 5
     },
     {
      "date": "2026-12-12",
      "opp": "Utah Jazz",
-     "val": 5
+     "val": 3
     }
    ]
   },
@@ -132549,12 +131771,12 @@
    "selection": "Christian Braun under 2.5 assists",
    "player": "Christian Braun",
    "line": 2.5,
-   "price": -149.0,
-   "model_prob": 0.603,
-   "market_prob": 0.56,
-   "edge_prob": 0.042,
-   "ev": 0.007,
-   "edge_display": "4%",
+   "price": -144.0,
+   "model_prob": 0.602,
+   "market_prob": 0.552,
+   "edge_prob": 0.05,
+   "ev": 0.021,
+   "edge_display": "5%",
    "tier": "Light lean",
    "units": 0,
    "status": "pending",
@@ -132563,7 +131785,7 @@
     "Role: Nikola Jokic in, Jamal Murray in tonight; 130 of his past games match that",
     "Went over 2.5 in 7 of his last 10 games",
     "Blazers allow 10% less assists than average",
-    "Model says 60%; book says 56%; realistic \u2248 50% (the model runs overconfident)"
+    "Model says 60%; book says 55%; realistic \u2248 50% (the model runs overconfident)"
    ],
    "flags": [],
    "proj": 2.3,
@@ -132622,10 +131844,217 @@
    ]
   },
   {
+   "id": "nba-401910116-3936299-reb",
+   "sport": "NBA",
+   "date": "2026-12-15",
+   "start": "2026-12-16T04:00Z",
+   "event": "Nuggets @ Blazers",
+   "market": "prop",
+   "selection": "Jamal Murray under 4.5 rebounds",
+   "player": "Jamal Murray",
+   "line": 4.5,
+   "price": -164.0,
+   "model_prob": 0.634,
+   "market_prob": 0.582,
+   "edge_prob": 0.052,
+   "ev": 0.02,
+   "edge_display": "5%",
+   "tier": "Light lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "why": [
+    "Role: Nikola Jokic in, DeMar DeRozan in tonight; 21 of his past games match that",
+    "Went over 4.5 in 4 of his last 10 games",
+    "Model says 63%; book says 58%; realistic \u2248 51% (the model runs overconfident)"
+   ],
+   "flags": [],
+   "proj": 4.0,
+   "open_line": 4.5,
+   "recent": [
+    {
+     "date": "2026-11-18",
+     "opp": "Boston Celtics",
+     "val": 7
+    },
+    {
+     "date": "2026-11-20",
+     "opp": "Houston Rockets",
+     "val": 2
+    },
+    {
+     "date": "2026-11-22",
+     "opp": "Chicago Bulls",
+     "val": 5
+    },
+    {
+     "date": "2026-11-24",
+     "opp": "Dallas Mavericks",
+     "val": 2
+    },
+    {
+     "date": "2026-11-27",
+     "opp": "Utah Jazz",
+     "val": 5
+    },
+    {
+     "date": "2026-11-29",
+     "opp": "Toronto Raptors",
+     "val": 3
+    },
+    {
+     "date": "2026-12-02",
+     "opp": "Philadelphia 76ers",
+     "val": 3
+    },
+    {
+     "date": "2026-12-06",
+     "opp": "Sacramento Kings",
+     "val": 3
+    },
+    {
+     "date": "2026-12-10",
+     "opp": "Golden State Warriors",
+     "val": 2
+    },
+    {
+     "date": "2026-12-12",
+     "opp": "Utah Jazz",
+     "val": 5
+    }
+   ]
+  },
+  {
+   "id": "nba-401910116-4432181-reb",
+   "sport": "NBA",
+   "date": "2026-12-15",
+   "start": "2026-12-16T04:00Z",
+   "event": "Nuggets @ Blazers",
+   "market": "prop",
+   "selection": "Julian Strawther under 2.5 rebounds",
+   "player": "Julian Strawther",
+   "line": 2.5,
+   "price": -113.0,
+   "model_prob": 0.54,
+   "market_prob": 0.497,
+   "edge_prob": 0.043,
+   "ev": 0.017,
+   "edge_display": "4%",
+   "tier": "Light lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "why": [
+    "Role: Nikola Jokic in, Jamal Murray in tonight; 118 of his past games match that",
+    "Went over 2.5 in 7 of his last 10 games",
+    "Early season: 29% weighted to the book's expected number",
+    "Model says 54%; book says 50%; realistic \u2248 49% (the model runs overconfident)"
+   ],
+   "flags": [],
+   "proj": 2.6,
+   "open_line": 3.5,
+   "recent": [
+    {
+     "date": "2026-04-12",
+     "opp": "San Antonio Spurs",
+     "val": 6
+    },
+    {
+     "date": "2026-04-23",
+     "opp": "Minnesota Timberwolves",
+     "val": 3
+    },
+    {
+     "date": "2026-04-27",
+     "opp": "Minnesota Timberwolves",
+     "val": 0
+    },
+    {
+     "date": "2026-11-27",
+     "opp": "Utah Jazz",
+     "val": 3
+    },
+    {
+     "date": "2026-11-29",
+     "opp": "Toronto Raptors",
+     "val": 1
+    },
+    {
+     "date": "2026-11-30",
+     "opp": "Detroit Pistons",
+     "val": 1
+    },
+    {
+     "date": "2026-12-02",
+     "opp": "Philadelphia 76ers",
+     "val": 4
+    },
+    {
+     "date": "2026-12-06",
+     "opp": "Sacramento Kings",
+     "val": 6
+    },
+    {
+     "date": "2026-12-10",
+     "opp": "Golden State Warriors",
+     "val": 5
+    },
+    {
+     "date": "2026-12-12",
+     "opp": "Utah Jazz",
+     "val": 5
+    }
+   ]
+  },
+  {
+   "id": "nba-401910115-3992-fg3m",
+   "sport": "NBA",
+   "date": "2026-12-15",
+   "start": null,
+   "event": "Cavaliers vs Spurs",
+   "market": "prop",
+   "selection": "James Harden under 2.5 threes",
+   "player": "James Harden",
+   "line": 2.5,
+   "price": -146.0,
+   "model_prob": 0.602,
+   "market_prob": 0.556,
+   "edge_prob": 0.046,
+   "ev": 0.015,
+   "edge_display": "5%",
+   "tier": "Light lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": null
+  },
+  {
+   "id": "nba-401910115-3908809-fg3m",
+   "sport": "NBA",
+   "date": "2026-12-15",
+   "start": null,
+   "event": "Cavaliers vs Spurs",
+   "market": "prop",
+   "selection": "Donovan Mitchell under 2.5 threes",
+   "player": "Donovan Mitchell",
+   "line": 2.5,
+   "price": -145.0,
+   "model_prob": 0.599,
+   "market_prob": 0.554,
+   "edge_prob": 0.045,
+   "ev": 0.013,
+   "edge_display": "5%",
+   "tier": "Light lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": null
+  },
+  {
    "id": "nba-401910115-4432158-fg3m",
    "sport": "NBA",
    "date": "2026-12-15",
-   "start": "2026-12-16T01:00Z",
+   "start": null,
    "event": "Cavaliers vs Spurs",
    "market": "prop",
    "selection": "Evan Mobley under 1.5 threes",
@@ -132641,73 +132070,13 @@
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Donovan Mitchell in, James Harden in tonight; 49 of his past games match that",
-    "Went over 1.5 in 3 of his last 10 games",
-    "Early season: 12% weighted to the book's expected number",
-    "Model says 67%; book says 62%; realistic \u2248 52% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 1.2,
-   "open_line": 1.5,
-   "recent": [
-    {
-     "date": "2026-10-29",
-     "opp": "Atlanta Hawks",
-     "val": 0
-    },
-    {
-     "date": "2026-10-31",
-     "opp": "Milwaukee Bucks",
-     "val": 3
-    },
-    {
-     "date": "2026-11-02",
-     "opp": "Oklahoma City Thunder",
-     "val": 1
-    },
-    {
-     "date": "2026-11-04",
-     "opp": "Oklahoma City Thunder",
-     "val": 1
-    },
-    {
-     "date": "2026-11-06",
-     "opp": "Philadelphia 76ers",
-     "val": 3
-    },
-    {
-     "date": "2026-11-07",
-     "opp": "New York Knicks",
-     "val": 1
-    },
-    {
-     "date": "2026-11-09",
-     "opp": "Charlotte Hornets",
-     "val": 2
-    },
-    {
-     "date": "2026-11-11",
-     "opp": "New York Knicks",
-     "val": 0
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Miami Heat",
-     "val": 0
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Golden State Warriors",
-     "val": 1
-    }
-   ]
+   "beat_close": null
   },
   {
    "id": "nba-401910115-4432158-ast",
    "sport": "NBA",
    "date": "2026-12-15",
-   "start": "2026-12-16T01:00Z",
+   "start": null,
    "event": "Cavaliers vs Spurs",
    "market": "prop",
    "selection": "Evan Mobley under 3.5 assists",
@@ -132723,65 +132092,87 @@
    "units": 0,
    "status": "pending",
    "result_units": null,
+   "beat_close": null
+  },
+  {
+   "id": "nba-401910116-5081727-fg3m",
+   "sport": "NBA",
+   "date": "2026-12-15",
+   "start": "2026-12-16T04:00Z",
+   "event": "Blazers vs Nuggets",
+   "market": "prop",
+   "selection": "Sidy Cissoko under 1.5 threes",
+   "player": "Sidy Cissoko",
+   "line": 1.5,
+   "price": -160.0,
+   "model_prob": 0.618,
+   "market_prob": 0.576,
+   "edge_prob": 0.041,
+   "ev": 0.004,
+   "edge_display": "4%",
+   "tier": "Light lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
    "why": [
-    "Role: Donovan Mitchell in, James Harden in tonight; 49 of his past games match that",
-    "Went over 3.5 in 5 of his last 10 games",
-    "Early season: 12% weighted to the book's expected number",
-    "Model says 63%; book says 59%; realistic \u2248 51% (the model runs overconfident)"
+    "Role: Deni Avdija in, Damian Lillard out tonight; 71 of his past games match that, where his 3-pointers ran 27% lower",
+    "Went over 1.5 in 4 of his last 10 games",
+    "About 81 minutes of teammates out tonight",
+    "Model says 62%; book says 58%; realistic \u2248 51% (the model runs overconfident)"
    ],
    "flags": [],
-   "proj": 3.1,
-   "open_line": 3.5,
+   "proj": 1.4,
+   "open_line": 1.5,
    "recent": [
     {
-     "date": "2026-10-29",
-     "opp": "Atlanta Hawks",
-     "val": 7
-    },
-    {
-     "date": "2026-10-31",
-     "opp": "Milwaukee Bucks",
+     "date": "2026-11-21",
+     "opp": "New York Knicks",
      "val": 3
     },
     {
-     "date": "2026-11-02",
-     "opp": "Oklahoma City Thunder",
-     "val": 4
-    },
-    {
-     "date": "2026-11-04",
-     "opp": "Oklahoma City Thunder",
-     "val": 3
-    },
-    {
-     "date": "2026-11-06",
+     "date": "2026-11-23",
      "opp": "Philadelphia 76ers",
-     "val": 4
-    },
-    {
-     "date": "2026-11-07",
-     "opp": "New York Knicks",
-     "val": 5
-    },
-    {
-     "date": "2026-11-09",
-     "opp": "Charlotte Hornets",
-     "val": 3
-    },
-    {
-     "date": "2026-11-11",
-     "opp": "New York Knicks",
-     "val": 3
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Miami Heat",
      "val": 1
     },
     {
-     "date": "2026-12-12",
-     "opp": "Golden State Warriors",
+     "date": "2026-11-25",
+     "opp": "San Antonio Spurs",
      "val": 4
+    },
+    {
+     "date": "2026-11-27",
+     "opp": "Golden State Warriors",
+     "val": 0
+    },
+    {
+     "date": "2026-11-29",
+     "opp": "New Orleans Pelicans",
+     "val": 2
+    },
+    {
+     "date": "2026-12-01",
+     "opp": "Minnesota Timberwolves",
+     "val": 0
+    },
+    {
+     "date": "2026-12-03",
+     "opp": "Utah Jazz",
+     "val": 0
+    },
+    {
+     "date": "2026-12-05",
+     "opp": "Memphis Grizzlies",
+     "val": 0
+    },
+    {
+     "date": "2026-12-10",
+     "opp": "Dallas Mavericks",
+     "val": 4
+    },
+    {
+     "date": "2026-12-12",
+     "opp": "Atlanta Hawks",
+     "val": 0
     }
    ]
   },
@@ -132789,7 +132180,7 @@
    "id": "nba-401910115-4576087-fg3m",
    "sport": "NBA",
    "date": "2026-12-15",
-   "start": "2026-12-16T01:00Z",
+   "start": null,
    "event": "Cavaliers vs Spurs",
    "market": "prop",
    "selection": "Peyton Watson under 1.5 threes",
@@ -132799,73 +132190,13 @@
    "model_prob": 0.64,
    "market_prob": 0.6,
    "edge_prob": 0.041,
-   "ev": -0.0,
+   "ev": 0.0,
    "edge_display": "4%",
    "tier": "Light lean",
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Donovan Mitchell in, James Harden in tonight; 20 of his past games match that",
-    "Went over 1.5 in 5 of his last 10 games",
-    "Early season: 5% weighted to the book's expected number",
-    "Model says 64%; book says 60%; realistic \u2248 51% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 1.3,
-   "open_line": 1.5,
-   "recent": [
-    {
-     "date": "2026-11-16",
-     "opp": "Chicago Bulls",
-     "val": 2
-    },
-    {
-     "date": "2026-11-20",
-     "opp": "Indiana Pacers",
-     "val": 3
-    },
-    {
-     "date": "2026-11-23",
-     "opp": "Chicago Bulls",
-     "val": 1
-    },
-    {
-     "date": "2026-11-25",
-     "opp": "New York Knicks",
-     "val": 2
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "Miami Heat",
-     "val": 2
-    },
-    {
-     "date": "2026-12-01",
-     "opp": "Indiana Pacers",
-     "val": 1
-    },
-    {
-     "date": "2026-12-03",
-     "opp": "Chicago Bulls",
-     "val": 1
-    },
-    {
-     "date": "2026-12-06",
-     "opp": "Orlando Magic",
-     "val": 4
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Miami Heat",
-     "val": 0
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Golden State Warriors",
-     "val": 0
-    }
-   ]
+   "beat_close": null
   }
  ]
 }
