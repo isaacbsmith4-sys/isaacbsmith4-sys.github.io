@@ -2,7 +2,7 @@
  "sport": "NCAAB",
  "app": "College Basketball Model",
  "format": 1,
- "generated_at": "2026-12-17T02:36Z",
+ "generated_at": "2026-12-17T12:07Z",
  "plays": [
   {
    "id": "ncaab-401911333-total",
@@ -19846,8 +19846,8 @@
    "edge_display": "5.8 pts",
    "tier": "Lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null
+   "status": "win",
+   "result_units": 0.909
   },
   {
    "id": "ncaab-401911947-total",
@@ -19909,8 +19909,8 @@
    "edge_display": "5.6 pts",
    "tier": "Lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null
+   "status": "loss",
+   "result_units": -1.0
   },
   {
    "id": "ncaab-401928816-spread",
@@ -19951,8 +19951,8 @@
    "edge_display": "5.2 pts",
    "tier": "Lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null
+   "status": "win",
+   "result_units": 0.909
   },
   {
    "id": "ncaab-401920713-total",
@@ -19993,8 +19993,8 @@
    "edge_display": "4.8 pts",
    "tier": "Light lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null
+   "status": "loss",
+   "result_units": -1.0
   },
   {
    "id": "ncaab-401918953-spread",
@@ -20014,8 +20014,8 @@
    "edge_display": "4.5 pts",
    "tier": "Lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null
+   "status": "win",
+   "result_units": 0.909
   },
   {
    "id": "ncaab-401926075-spread",
@@ -20028,15 +20028,15 @@
    "player": null,
    "line": 26.5,
    "price": -110,
-   "model_prob": 0.656,
+   "model_prob": 0.657,
    "market_prob": 0.5,
-   "edge_prob": 0.156,
-   "ev": 0.252,
-   "edge_display": "4.4 pts",
+   "edge_prob": 0.157,
+   "ev": 0.255,
+   "edge_display": "4.5 pts",
    "tier": "Lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null
+   "status": "win",
+   "result_units": 0.909
   },
   {
    "id": "ncaab-401911945-total",
@@ -20119,8 +20119,8 @@
    "edge_display": "3.5 pts",
    "tier": "Light lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null
+   "status": "win",
+   "result_units": 0.909
   },
   {
    "id": "ncaab-401911054-spread",
@@ -20192,17 +20192,17 @@
    "start": "2026-12-18T00:00Z",
    "event": "Coppin State @ Liberty",
    "market": "total",
-   "selection": "Over 136.5",
+   "selection": "Over 134.5",
    "player": null,
-   "line": 136.5,
+   "line": 134.5,
    "price": -110,
-   "model_prob": 0.681,
+   "model_prob": 0.739,
    "market_prob": 0.5,
-   "edge_prob": 0.181,
-   "ev": 0.299,
-   "edge_display": "5.4 pts",
-   "tier": "Lean",
-   "units": 0,
+   "edge_prob": 0.239,
+   "ev": 0.41,
+   "edge_display": "7.3 pts",
+   "tier": "1U",
+   "units": 1,
    "status": "pending",
    "result_units": null
   },
@@ -20217,11 +20217,11 @@
    "player": null,
    "line": 161.5,
    "price": -110,
-   "model_prob": 0.677,
+   "model_prob": 0.675,
    "market_prob": 0.5,
-   "edge_prob": 0.177,
-   "ev": 0.293,
-   "edge_display": "5.3 pts",
+   "edge_prob": 0.175,
+   "ev": 0.288,
+   "edge_display": "5.2 pts",
    "tier": "Lean",
    "units": 0,
    "status": "pending",
@@ -20238,10 +20238,10 @@
    "player": null,
    "line": 140.5,
    "price": -110,
-   "model_prob": 0.645,
+   "model_prob": 0.646,
    "market_prob": 0.5,
-   "edge_prob": 0.145,
-   "ev": 0.231,
+   "edge_prob": 0.146,
+   "ev": 0.234,
    "edge_display": "4.3 pts",
    "tier": "Light lean",
    "units": 0,
@@ -20249,21 +20249,21 @@
    "result_units": null
   },
   {
-   "id": "ncaab-401920730-spread",
+   "id": "ncaab-401924782-spread",
    "sport": "NCAAB",
    "date": "2026-12-17",
-   "start": "2026-12-18T02:00Z",
-   "event": "Bethune-Cookman @ Iowa",
+   "start": "2026-12-18T00:00Z",
+   "event": "Manhattan @ Wagner",
    "market": "spread",
-   "selection": "Bethune-Cookman +27.5",
+   "selection": "Wagner -1.5",
    "player": null,
-   "line": 27.5,
+   "line": -1.5,
    "price": -110,
-   "model_prob": 0.615,
+   "model_prob": 0.638,
    "market_prob": 0.5,
-   "edge_prob": 0.115,
-   "ev": 0.173,
-   "edge_display": "3.2 pts",
+   "edge_prob": 0.138,
+   "ev": 0.218,
+   "edge_display": "3.9 pts",
    "tier": "Light lean",
    "units": 0,
    "status": "pending",
