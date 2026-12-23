@@ -1,3932 +1,8 @@
 {
  "sport": "NCAAB",
  "format": 1,
- "generated_at": "2026-12-23T02:40Z",
+ "generated_at": "2026-12-23T12:54Z",
  "games": [
-  {
-   "id": "ncaab-401911060",
-   "date": "2026-12-21",
-   "start": "2026-12-21T16:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "UMass Boston",
-    "short": "UMass Boston",
-    "abbr": "MBOS",
-    "record": "0-1",
-    "score": 51,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {}
-   },
-   "home": {
-    "name": "Massachusetts",
-    "short": "Massachusetts",
-    "abbr": "MASS",
-    "record": "7-5",
-    "score": 105,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "MAC",
-     "Model rank": 185,
-     "Overall rating (pts/100 vs avg)": -2.0,
-     "Adj. offense (pts/100 vs avg)": -5.9,
-     "Adj. defense (pts/100 vs avg)": 3.9,
-     "Tempo (possessions)": 74.5,
-     "Last 5": "2-3"
-    }
-   },
-   "lines": null,
-   "model": {
-    "spread": -47.8,
-    "total": 151.0,
-    "home_win_prob": 1.0
-   },
-   "notes": []
-  },
-  {
-   "id": "ncaab-401924996",
-   "date": "2026-12-21",
-   "start": "2026-12-21T17:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "LSU New Orleans",
-    "short": "LSU New Orleans",
-    "abbr": "NOLA",
-    "record": "3-10",
-    "score": 62,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Southland",
-     "Model rank": 331,
-     "Overall rating (pts/100 vs avg)": -13.7,
-     "Adj. offense (pts/100 vs avg)": -5.4,
-     "Adj. defense (pts/100 vs avg)": -8.4,
-     "Tempo (possessions)": 71.7,
-     "Last 5": "0-5"
-    }
-   },
-   "home": {
-    "name": "Incarnate Word",
-    "short": "Incarnate Word",
-    "abbr": "UIW",
-    "record": "2-12",
-    "score": 68,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Southland",
-     "Model rank": 323,
-     "Overall rating (pts/100 vs avg)": -12.6,
-     "Adj. offense (pts/100 vs avg)": -6.5,
-     "Adj. defense (pts/100 vs avg)": -6.0,
-     "Tempo (possessions)": 64.8,
-     "Last 5": "0-5"
-    }
-   },
-   "lines": {
-    "book": "Draft Kings",
-    "spread": -2.5,
-    "spread_open": -2.5,
-    "total": 144.5,
-    "total_open": 143.5,
-    "home_ml": -149.0,
-    "away_ml": 123.0,
-    "home_ml_open": -134.0,
-    "away_ml_open": 111.0
-   },
-   "model": {
-    "spread": -4.5,
-    "total": 150.5,
-    "home_win_prob": 0.659
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401925715",
-   "date": "2026-12-21",
-   "start": "2026-12-21T17:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Toccoa Falls",
-    "short": "Toccoa Falls",
-    "abbr": "TOCC",
-    "record": "0-5",
-    "score": 58,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Last 5": "0-4"
-    }
-   },
-   "home": {
-    "name": "Winthrop",
-    "short": "Winthrop",
-    "abbr": "WIN",
-    "record": "4-11",
-    "score": 105,
-    "rest_days": 5,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Big South",
-     "Model rank": 235,
-     "Overall rating (pts/100 vs avg)": -5.9,
-     "Adj. offense (pts/100 vs avg)": 1.4,
-     "Adj. defense (pts/100 vs avg)": -7.3,
-     "Tempo (possessions)": 77.0,
-     "Last 5": "1-4"
-    }
-   },
-   "lines": null,
-   "model": {
-    "spread": -46.2,
-    "total": 169.6,
-    "home_win_prob": 1.0
-   },
-   "notes": []
-  },
-  {
-   "id": "ncaab-401926185",
-   "date": "2026-12-21",
-   "start": "2026-12-21T17:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Carolina University",
-    "short": "Carolina University",
-    "abbr": "CU",
-    "record": "0-4",
-    "score": 61,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Last 5": "0-3"
-    }
-   },
-   "home": {
-    "name": "UNC Greensboro",
-    "short": "UNC Greensboro",
-    "abbr": "UNCG",
-    "record": "5-9",
-    "score": 97,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "SoCon",
-     "Model rank": 283,
-     "Overall rating (pts/100 vs avg)": -9.4,
-     "Adj. offense (pts/100 vs avg)": -2.5,
-     "Adj. defense (pts/100 vs avg)": -6.9,
-     "Tempo (possessions)": 68.0,
-     "Last 5": "0-5"
-    }
-   },
-   "lines": null,
-   "model": {
-    "spread": -39.4,
-    "total": 155.6,
-    "home_win_prob": 1.0
-   },
-   "notes": []
-  },
-  {
-   "id": "ncaab-401920970",
-   "date": "2026-12-21",
-   "start": "2026-12-21T18:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Kentucky Christian",
-    "short": "Kentucky Christian",
-    "abbr": "KCU",
-    "record": "0-5",
-    "score": 56,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Last 5": "0-4"
-    }
-   },
-   "home": {
-    "name": "Morehead State",
-    "short": "Morehead State",
-    "abbr": "MORE",
-    "record": "7-8",
-    "score": 119,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "OVC",
-     "Model rank": 250,
-     "Overall rating (pts/100 vs avg)": -7.1,
-     "Adj. offense (pts/100 vs avg)": -3.6,
-     "Adj. defense (pts/100 vs avg)": -3.5,
-     "Tempo (possessions)": 68.5,
-     "Last 5": "3-2"
-    }
-   },
-   "lines": null,
-   "model": {
-    "spread": -40.1,
-    "total": 152.8,
-    "home_win_prob": 1.0
-   },
-   "notes": []
-  },
-  {
-   "id": "ncaab-401921726",
-   "date": "2026-12-21",
-   "start": "2026-12-21T18:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "South Carolina Upstate",
-    "short": "South Carolina Upstate",
-    "abbr": "UPST",
-    "record": "5-10",
-    "score": 69,
-    "rest_days": 5,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Big South",
-     "Model rank": 330,
-     "Overall rating (pts/100 vs avg)": -13.5,
-     "Adj. offense (pts/100 vs avg)": -8.7,
-     "Adj. defense (pts/100 vs avg)": -4.7,
-     "Tempo (possessions)": 69.1,
-     "Last 5": "3-2"
-    }
-   },
-   "home": {
-    "name": "Miami",
-    "short": "Miami",
-    "abbr": "MIA",
-    "record": "11-3",
-    "score": 97,
-    "rest_days": 5,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "ACC",
-     "Model rank": 16,
-     "Overall rating (pts/100 vs avg)": 25.0,
-     "Adj. offense (pts/100 vs avg)": 13.4,
-     "Adj. defense (pts/100 vs avg)": 11.6,
-     "Tempo (possessions)": 71.0,
-     "Last 5": "4-1"
-    }
-   },
-   "lines": {
-    "book": "Draft Kings",
-    "spread": -41.5,
-    "spread_open": -41.5,
-    "total": 150.5,
-    "total_open": 149.5,
-    "home_ml": null,
-    "away_ml": null,
-    "home_ml_open": null,
-    "away_ml_open": null
-   },
-   "model": {
-    "spread": -36.5,
-    "total": 148.5,
-    "home_win_prob": 1.0
-   },
-   "notes": [
-    "Early season: model line is 24% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401929363",
-   "date": "2026-12-21",
-   "start": "2026-12-21T18:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Arlington Baptist",
-    "short": "Arlington Baptist",
-    "abbr": "ABU",
-    "record": "0-2",
-    "score": 63,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Last 5": "0-1"
-    }
-   },
-   "home": {
-    "name": "UT Arlington",
-    "short": "UT Arlington",
-    "abbr": "UTA",
-    "record": "8-6",
-    "score": 91,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "UAC",
-     "Model rank": 248,
-     "Overall rating (pts/100 vs avg)": -6.9,
-     "Adj. offense (pts/100 vs avg)": -5.6,
-     "Adj. defense (pts/100 vs avg)": -1.2,
-     "Tempo (possessions)": 74.1,
-     "Last 5": "1-4"
-    }
-   },
-   "lines": null,
-   "model": {
-    "spread": -44.3,
-    "total": 158.1,
-    "home_win_prob": 1.0
-   },
-   "notes": []
-  },
-  {
-   "id": "ncaab-401929439",
-   "date": "2026-12-21",
-   "start": "2026-12-21T18:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "William Carey",
-    "short": "William Carey",
-    "abbr": "WILC",
-    "record": "0-1",
-    "score": 67,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {}
-   },
-   "home": {
-    "name": "Troy",
-    "short": "Troy",
-    "abbr": "TROY",
-    "record": "6-8",
-    "score": 81,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Sun Belt",
-     "Model rank": 291,
-     "Overall rating (pts/100 vs avg)": -10.2,
-     "Adj. offense (pts/100 vs avg)": -3.4,
-     "Adj. defense (pts/100 vs avg)": -6.8,
-     "Tempo (possessions)": 66.1,
-     "Last 5": "2-3"
-    }
-   },
-   "lines": null,
-   "model": {
-    "spread": -38.4,
-    "total": 154.0,
-    "home_win_prob": 1.0
-   },
-   "notes": []
-  },
-  {
-   "id": "ncaab-401919791",
-   "date": "2026-12-21",
-   "start": "2026-12-21T19:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Le Moyne",
-    "short": "Le Moyne",
-    "abbr": "LEM",
-    "record": "5-10",
-    "score": 66,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "NEC",
-     "Model rank": 312,
-     "Overall rating (pts/100 vs avg)": -11.6,
-     "Adj. offense (pts/100 vs avg)": -7.6,
-     "Adj. defense (pts/100 vs avg)": -4.0,
-     "Tempo (possessions)": 68.0,
-     "Last 5": "1-4"
-    }
-   },
-   "home": {
-    "name": "Notre Dame",
-    "short": "Notre Dame",
-    "abbr": "ND",
-    "record": "11-3",
-    "score": 81,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "ACC",
-     "Model rank": 70,
-     "Overall rating (pts/100 vs avg)": 12.9,
-     "Adj. offense (pts/100 vs avg)": 11.3,
-     "Adj. defense (pts/100 vs avg)": 1.6,
-     "Tempo (possessions)": 66.2,
-     "Last 5": "3-2"
-    }
-   },
-   "lines": {
-    "book": "Draft Kings",
-    "spread": -26.5,
-    "spread_open": -27.5,
-    "total": 148.5,
-    "total_open": 146.5,
-    "home_ml": -10000.0,
-    "away_ml": 3200.0,
-    "home_ml_open": -10000.0,
-    "away_ml_open": 4000.0
-   },
-   "model": {
-    "spread": -24.8,
-    "total": 149.0,
-    "home_win_prob": 0.988
-   },
-   "notes": [
-    "Early season: model line is 24% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401920814",
-   "date": "2026-12-21",
-   "start": "2026-12-21T19:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "North Florida",
-    "short": "North Florida",
-    "abbr": "UNF",
-    "record": "9-6",
-    "score": 73,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Atlantic Sun",
-     "Model rank": 294,
-     "Overall rating (pts/100 vs avg)": -10.5,
-     "Adj. offense (pts/100 vs avg)": -5.3,
-     "Adj. defense (pts/100 vs avg)": -5.2,
-     "Tempo (possessions)": 79.5,
-     "Last 5": "4-1"
-    }
-   },
-   "home": {
-    "name": "Texas A&M",
-    "short": "Texas A&M",
-    "abbr": "TA&M",
-    "record": "12-1",
-    "score": 95,
-    "rest_days": 4,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "SEC",
-     "Model rank": 34,
-     "Overall rating (pts/100 vs avg)": 20.3,
-     "Adj. offense (pts/100 vs avg)": 11.2,
-     "Adj. defense (pts/100 vs avg)": 9.1,
-     "Tempo (possessions)": 78.9,
-     "Last 5": "5-0"
-    }
-   },
-   "lines": {
-    "book": "Draft Kings",
-    "spread": -31.5,
-    "spread_open": -32.5,
-    "total": 181.5,
-    "total_open": 179.5,
-    "home_ml": -9900.0,
-    "away_ml": 3000.0,
-    "home_ml_open": -10000.0,
-    "away_ml_open": 4100.0
-   },
-   "model": {
-    "spread": -34.0,
-    "total": 170.5,
-    "home_win_prob": 0.999
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401921112",
-   "date": "2026-12-21",
-   "start": "2026-12-21T19:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "IU Columbus",
-    "short": "IU Columbus",
-    "abbr": "IUC",
-    "record": "0-2",
-    "score": 49,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Last 5": "0-1"
-    }
-   },
-   "home": {
-    "name": "Bellarmine",
-    "short": "Bellarmine",
-    "abbr": "BELL",
-    "record": "9-7",
-    "score": 100,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Atlantic Sun",
-     "Model rank": 257,
-     "Overall rating (pts/100 vs avg)": -7.5,
-     "Adj. offense (pts/100 vs avg)": 2.1,
-     "Adj. defense (pts/100 vs avg)": -9.6,
-     "Tempo (possessions)": 59.2,
-     "Last 5": "4-1"
-    }
-   },
-   "lines": null,
-   "model": {
-    "spread": -37.7,
-    "total": 150.6,
-    "home_win_prob": 1.0
-   },
-   "notes": []
-  },
-  {
-   "id": "ncaab-401923310",
-   "date": "2026-12-21",
-   "start": "2026-12-21T19:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Merrimack",
-    "short": "Merrimack",
-    "abbr": "MRMK",
-    "record": "5-8",
-    "score": 72,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Metro",
-     "Model rank": 181,
-     "Overall rating (pts/100 vs avg)": -1.6,
-     "Adj. offense (pts/100 vs avg)": -1.3,
-     "Adj. defense (pts/100 vs avg)": -0.3,
-     "Tempo (possessions)": 58.3,
-     "Last 5": "1-4"
-    }
-   },
-   "home": {
-    "name": "Maine",
-    "short": "Maine",
-    "abbr": "ME",
-    "record": "5-10",
-    "score": 56,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Am. East",
-     "Model rank": 347,
-     "Overall rating (pts/100 vs avg)": -16.2,
-     "Adj. offense (pts/100 vs avg)": -9.6,
-     "Adj. defense (pts/100 vs avg)": -6.6,
-     "Tempo (possessions)": 62.8,
-     "Last 5": "1-4"
-    }
-   },
-   "lines": {
-    "book": "Draft Kings",
-    "spread": 6.5,
-    "spread_open": 6.5,
-    "total": 127.5,
-    "total_open": 129.5,
-    "home_ml": 232.0,
-    "away_ml": -287.0,
-    "home_ml_open": 232.0,
-    "away_ml_open": -287.0
-   },
-   "model": {
-    "spread": 4.3,
-    "total": 130.5,
-    "home_win_prob": 0.346
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401928392",
-   "date": "2026-12-21",
-   "start": "2026-12-21T19:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "App State",
-    "short": "App State",
-    "abbr": "APP",
-    "record": "9-5",
-    "score": 62,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Sun Belt",
-     "Model rank": 120,
-     "Overall rating (pts/100 vs avg)": 4.4,
-     "Adj. offense (pts/100 vs avg)": -2.8,
-     "Adj. defense (pts/100 vs avg)": 7.1,
-     "Tempo (possessions)": 64.9,
-     "Last 5": "4-1"
-    }
-   },
-   "home": {
-    "name": "Grambling",
-    "short": "Grambling",
-    "abbr": "GRAM",
-    "record": "7-6",
-    "score": 68,
-    "rest_days": 4,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "SWAC",
-     "Model rank": 267,
-     "Overall rating (pts/100 vs avg)": -8.3,
-     "Adj. offense (pts/100 vs avg)": -5.7,
-     "Adj. defense (pts/100 vs avg)": -2.6,
-     "Tempo (possessions)": 69.3,
-     "Last 5": "2-3"
-    }
-   },
-   "lines": {
-    "book": "Draft Kings",
-    "spread": 4.5,
-    "spread_open": 4.5,
-    "total": 137.5,
-    "total_open": 134.5,
-    "home_ml": 169.0,
-    "away_ml": -206.0,
-    "home_ml_open": 151.0,
-    "away_ml_open": -183.0
-   },
-   "model": {
-    "spread": 5.0,
-    "total": 138.5,
-    "home_win_prob": 0.325
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401932195",
-   "date": "2026-12-21",
-   "start": "2026-12-21T19:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Trinity College of Jacksonville",
-    "short": "Trinity College of Jacksonville",
-    "abbr": "TCJ",
-    "record": "0-4",
-    "score": 48,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Last 5": "0-3"
-    }
-   },
-   "home": {
-    "name": "Florida International",
-    "short": "Florida International",
-    "abbr": "FIU",
-    "record": "9-4",
-    "score": 123,
-    "rest_days": 1,
-    "b2b": true,
-    "injuries": [],
-    "stats": {
-     "Conference": "CUSA",
-     "Model rank": 151,
-     "Overall rating (pts/100 vs avg)": 1.0,
-     "Adj. offense (pts/100 vs avg)": 1.4,
-     "Adj. defense (pts/100 vs avg)": -0.4,
-     "Tempo (possessions)": 76.0,
-     "Last 5": "3-2"
-    }
-   },
-   "lines": null,
-   "model": {
-    "spread": -48.9,
-    "total": 162.0,
-    "home_win_prob": 1.0
-   },
-   "notes": []
-  },
-  {
-   "id": "ncaab-401909757",
-   "date": "2026-12-21",
-   "start": "2026-12-21T20:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Ozarks (MO)",
-    "short": "Ozarks (MO)",
-    "abbr": "COFO",
-    "record": "0-1",
-    "score": 49,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {}
-   },
-   "home": {
-    "name": "Baylor",
-    "short": "Baylor",
-    "abbr": "BAY",
-    "record": "9-3",
-    "score": 83,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Big 12",
-     "Model rank": 42,
-     "Overall rating (pts/100 vs avg)": 17.6,
-     "Adj. offense (pts/100 vs avg)": 9.0,
-     "Adj. defense (pts/100 vs avg)": 8.6,
-     "Tempo (possessions)": 68.1,
-     "Last 5": "3-2"
-    }
-   },
-   "lines": null,
-   "model": {
-    "spread": -63.2,
-    "total": 153.9,
-    "home_win_prob": 1.0
-   },
-   "notes": []
-  },
-  {
-   "id": "ncaab-401911343",
-   "date": "2026-12-21",
-   "start": "2026-12-21T20:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Eastern Kentucky",
-    "short": "Eastern Kentucky",
-    "abbr": "EKU",
-    "record": "6-8",
-    "score": 95,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "UAC",
-     "Model rank": 293,
-     "Overall rating (pts/100 vs avg)": -10.4,
-     "Adj. offense (pts/100 vs avg)": -4.2,
-     "Adj. defense (pts/100 vs avg)": -6.2,
-     "Tempo (possessions)": 74.7,
-     "Last 5": "1-4"
-    }
-   },
-   "home": {
-    "name": "Air Force",
-    "short": "Air Force",
-    "abbr": "AF",
-    "record": "8-5",
-    "score": 111,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Mountain West",
-     "Model rank": 300,
-     "Overall rating (pts/100 vs avg)": -11.0,
-     "Adj. offense (pts/100 vs avg)": -2.1,
-     "Adj. defense (pts/100 vs avg)": -8.8,
-     "Tempo (possessions)": 74.8,
-     "Last 5": "3-2"
-    }
-   },
-   "lines": {
-    "book": "Draft Kings",
-    "spread": -6.5,
-    "spread_open": -5.5,
-    "total": 171.5,
-    "total_open": 167.5,
-    "home_ml": -267.0,
-    "away_ml": 216.0,
-    "home_ml_open": -313.0,
-    "away_ml_open": 251.0
-   },
-   "model": {
-    "spread": -4.0,
-    "total": 164.1,
-    "home_win_prob": 0.642
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401919027",
-   "date": "2026-12-21",
-   "start": "2026-12-21T20:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "UNC Asheville",
-    "short": "UNC Asheville",
-    "abbr": "UNCA",
-    "record": "5-10",
-    "score": 55,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Big South",
-     "Model rank": 285,
-     "Overall rating (pts/100 vs avg)": -9.8,
-     "Adj. offense (pts/100 vs avg)": -3.2,
-     "Adj. defense (pts/100 vs avg)": -6.6,
-     "Tempo (possessions)": 65.5,
-     "Last 5": "2-3"
-    }
-   },
-   "home": {
-    "name": "UAB",
-    "short": "UAB",
-    "abbr": "UAB",
-    "record": "7-7",
-    "score": 65,
-    "rest_days": 4,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "American",
-     "Model rank": 206,
-     "Overall rating (pts/100 vs avg)": -3.3,
-     "Adj. offense (pts/100 vs avg)": -2.8,
-     "Adj. defense (pts/100 vs avg)": -0.5,
-     "Tempo (possessions)": 72.9,
-     "Last 5": "1-4"
-    }
-   },
-   "lines": {
-    "book": "Draft Kings",
-    "spread": -10.5,
-    "spread_open": -11.5,
-    "total": 148.5,
-    "total_open": 151.5,
-    "home_ml": -650.0,
-    "away_ml": 488.0,
-    "home_ml_open": -1020.0,
-    "away_ml_open": 720.0
-   },
-   "model": {
-    "spread": -10.6,
-    "total": 153.6,
-    "home_win_prob": 0.833
-   },
-   "notes": [
-    "Early season: model line is 24% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401921016",
-   "date": "2026-12-21",
-   "start": "2026-12-21T20:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "SIU Edwardsville",
-    "short": "SIU Edwardsville",
-    "abbr": "SIUE",
-    "record": "7-8",
-    "score": 60,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "OVC",
-     "Model rank": 237,
-     "Overall rating (pts/100 vs avg)": -6.0,
-     "Adj. offense (pts/100 vs avg)": -6.9,
-     "Adj. defense (pts/100 vs avg)": 0.9,
-     "Tempo (possessions)": 62.0,
-     "Last 5": "3-2"
-    }
-   },
-   "home": {
-    "name": "Kansas City",
-    "short": "Kansas City",
-    "abbr": "KC",
-    "record": "9-7",
-    "score": 64,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Summit",
-     "Model rank": 317,
-     "Overall rating (pts/100 vs avg)": -12.1,
-     "Adj. offense (pts/100 vs avg)": -3.8,
-     "Adj. defense (pts/100 vs avg)": -8.2,
-     "Tempo (possessions)": 66.6,
-     "Last 5": "3-2"
-    }
-   },
-   "lines": {
-    "book": "Draft Kings",
-    "spread": -3.5,
-    "spread_open": -2.5,
-    "total": 141.5,
-    "total_open": 138.5,
-    "home_ml": -170.0,
-    "away_ml": 140.0,
-    "home_ml_open": -157.0,
-    "away_ml_open": 130.0
-   },
-   "model": {
-    "spread": -0.6,
-    "total": 139.2,
-    "home_win_prob": 0.522
-   },
-   "notes": [
-    "Early season: model line is 22% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401928628",
-   "date": "2026-12-21",
-   "start": "2026-12-21T20:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "UIC",
-    "short": "UIC",
-    "abbr": "UIC",
-    "record": "10-4",
-    "score": 71,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "MVC",
-     "Model rank": 119,
-     "Overall rating (pts/100 vs avg)": 4.8,
-     "Adj. offense (pts/100 vs avg)": 1.7,
-     "Adj. defense (pts/100 vs avg)": 3.1,
-     "Tempo (possessions)": 64.7,
-     "Last 5": "4-1"
-    }
-   },
-   "home": {
-    "name": "Missouri State",
-    "short": "Missouri State",
-    "abbr": "MOST",
-    "record": "5-7",
-    "score": 49,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "CUSA",
-     "Model rank": 321,
-     "Overall rating (pts/100 vs avg)": -12.2,
-     "Adj. offense (pts/100 vs avg)": -9.9,
-     "Adj. defense (pts/100 vs avg)": -2.3,
-     "Tempo (possessions)": 66.2,
-     "Last 5": "0-5"
-    }
-   },
-   "lines": {
-    "book": "Draft Kings",
-    "spread": 9.5,
-    "spread_open": 9.5,
-    "total": 133.5,
-    "total_open": 133.5,
-    "home_ml": 352.0,
-    "away_ml": -451.0,
-    "home_ml_open": 321.0,
-    "away_ml_open": -407.0
-   },
-   "model": {
-    "spread": 7.1,
-    "total": 137.3,
-    "home_win_prob": 0.259
-   },
-   "notes": [
-    "Early season: model line is 28% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401917677",
-   "date": "2026-12-21",
-   "start": "2026-12-21T21:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": true,
-   "away": {
-    "name": "San Francisco",
-    "short": "San Francisco",
-    "abbr": "SF",
-    "record": "9-6",
-    "score": 48,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "WCC",
-     "Model rank": 137,
-     "Overall rating (pts/100 vs avg)": 2.5,
-     "Adj. offense (pts/100 vs avg)": -1.5,
-     "Adj. defense (pts/100 vs avg)": 3.9,
-     "Tempo (possessions)": 65.8,
-     "Last 5": "4-1"
-    }
-   },
-   "home": {
-    "name": "Tulsa",
-    "short": "Tulsa",
-    "abbr": "TLSA",
-    "record": "10-4",
-    "score": 77,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "American",
-     "Model rank": 76,
-     "Overall rating (pts/100 vs avg)": 12.0,
-     "Adj. offense (pts/100 vs avg)": 6.3,
-     "Adj. defense (pts/100 vs avg)": 5.7,
-     "Tempo (possessions)": 68.0,
-     "Last 5": "4-1"
-    }
-   },
-   "lines": {
-    "book": "Draft Kings",
-    "spread": -3.5,
-    "spread_open": -3.5,
-    "total": 138.5,
-    "total_open": 136.5,
-    "home_ml": -178.0,
-    "away_ml": 146.0,
-    "home_ml_open": -178.0,
-    "away_ml_open": 140.0
-   },
-   "model": {
-    "spread": -4.7,
-    "total": 142.3,
-    "home_win_prob": 0.666
-   },
-   "notes": [
-    "Neutral site: Texas Legends Classic",
-    "Early season: model line is 24% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401918985",
-   "date": "2026-12-21",
-   "start": "2026-12-21T21:00Z",
-   "status": "post",
-   "status_text": null,
-   "neutral": false,
-   "away": {
-    "name": "Virginia Lynchburg",
-    "short": "Virginia Lynchburg",
-    "abbr": "VUL",
-    "record": "0-12",
-    "score": null,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Model rank": 366,
-     "Overall rating (pts/100 vs avg)": -40.0,
-     "Adj. offense (pts/100 vs avg)": -22.0,
-     "Adj. defense (pts/100 vs avg)": -18.0,
-     "Tempo (possessions)": 84.0,
-     "Last 5": "0-5"
-    }
-   },
-   "home": {
-    "name": "East Carolina",
-    "short": "East Carolina",
-    "abbr": "ECU",
-    "record": "5-8",
-    "score": null,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "American",
-     "Model rank": 256,
-     "Overall rating (pts/100 vs avg)": -7.4,
-     "Adj. offense (pts/100 vs avg)": -4.0,
-     "Adj. defense (pts/100 vs avg)": -3.5,
-     "Tempo (possessions)": 69.9,
-     "Last 5": "1-4"
-    }
-   },
-   "lines": null,
-   "model": {
-    "spread": -39.9,
-    "total": 166.6,
-    "home_win_prob": 1.0
-   },
-   "notes": []
-  },
-  {
-   "id": "ncaab-401925735",
-   "date": "2026-12-21",
-   "start": "2026-12-21T21:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Detroit Mercy",
-    "short": "Detroit Mercy",
-    "abbr": "DETM",
-    "record": "2-9",
-    "score": 74,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Horizon",
-     "Model rank": 332,
-     "Overall rating (pts/100 vs avg)": -14.0,
-     "Adj. offense (pts/100 vs avg)": -9.1,
-     "Adj. defense (pts/100 vs avg)": -4.9,
-     "Tempo (possessions)": 73.2,
-     "Last 5": "2-3"
-    }
-   },
-   "home": {
-    "name": "Michigan",
-    "short": "Michigan",
-    "abbr": "MICH",
-    "record": "8-5",
-    "score": 106,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Big Ten",
-     "Model rank": 25,
-     "Overall rating (pts/100 vs avg)": 22.0,
-     "Adj. offense (pts/100 vs avg)": 11.8,
-     "Adj. defense (pts/100 vs avg)": 10.1,
-     "Tempo (possessions)": 77.6,
-     "Last 5": "4-1"
-    }
-   },
-   "lines": {
-    "book": "Draft Kings",
-    "spread": -34.5,
-    "spread_open": -37.5,
-    "total": 162.5,
-    "total_open": 162.5,
-    "home_ml": null,
-    "away_ml": null,
-    "home_ml_open": null,
-    "away_ml_open": null
-   },
-   "model": {
-    "spread": -35.1,
-    "total": 158.0,
-    "home_win_prob": 0.999
-   },
-   "notes": [
-    "Early season: model line is 30% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401921829",
-   "date": "2026-12-21",
-   "start": "2026-12-21T22:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Milwaukee",
-    "short": "Milwaukee",
-    "abbr": "MILW",
-    "record": "2-12",
-    "score": 62,
-    "rest_days": 6,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Horizon",
-     "Model rank": 254,
-     "Overall rating (pts/100 vs avg)": -7.2,
-     "Adj. offense (pts/100 vs avg)": -2.3,
-     "Adj. defense (pts/100 vs avg)": -4.9,
-     "Tempo (possessions)": 69.7,
-     "Last 5": "0-5"
-    }
-   },
-   "home": {
-    "name": "Vanderbilt",
-    "short": "Vanderbilt",
-    "abbr": "VAN",
-    "record": "13-0",
-    "score": 93,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "SEC",
-     "Model rank": 4,
-     "Overall rating (pts/100 vs avg)": 30.1,
-     "Adj. offense (pts/100 vs avg)": 15.7,
-     "Adj. defense (pts/100 vs avg)": 14.4,
-     "Tempo (possessions)": 72.3,
-     "Last 5": "5-0"
-    }
-   },
-   "lines": {
-    "book": "Draft Kings",
-    "spread": -32.5,
-    "spread_open": -32.5,
-    "total": 153.5,
-    "total_open": 155.5,
-    "home_ml": null,
-    "away_ml": null,
-    "home_ml_open": null,
-    "away_ml_open": null
-   },
-   "model": {
-    "spread": -33.6,
-    "total": 154.6,
-    "home_win_prob": 0.999
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401929051",
-   "date": "2026-12-21",
-   "start": "2026-12-21T22:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "East West",
-    "short": "East West",
-    "abbr": "EAWE",
-    "record": "0-4",
-    "score": 71,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Last 5": "0-2"
-    }
-   },
-   "home": {
-    "name": "Western Illinois",
-    "short": "Western Illinois",
-    "abbr": "WIU",
-    "record": "4-11",
-    "score": 112,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "OVC",
-     "Model rank": 352,
-     "Overall rating (pts/100 vs avg)": -17.2,
-     "Adj. offense (pts/100 vs avg)": -10.7,
-     "Adj. defense (pts/100 vs avg)": -6.5,
-     "Tempo (possessions)": 65.7,
-     "Last 5": "1-4"
-    }
-   },
-   "lines": null,
-   "model": {
-    "spread": -34.5,
-    "total": 146.2,
-    "home_win_prob": 0.999
-   },
-   "notes": []
-  },
-  {
-   "id": "ncaab-401917583",
-   "date": "2026-12-21",
-   "start": "2026-12-21T22:30Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": true,
-   "away": {
-    "name": "Boise State",
-    "short": "Boise State",
-    "abbr": "BOIS",
-    "record": "9-4",
-    "score": 75,
-    "rest_days": 5,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Pac-12",
-     "Model rank": 77,
-     "Overall rating (pts/100 vs avg)": 11.7,
-     "Adj. offense (pts/100 vs avg)": 9.7,
-     "Adj. defense (pts/100 vs avg)": 2.0,
-     "Tempo (possessions)": 71.5,
-     "Last 5": "4-1"
-    }
-   },
-   "home": {
-    "name": "Santa Clara",
-    "short": "Santa Clara",
-    "abbr": "SCU",
-    "record": "9-5",
-    "score": 83,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "WCC",
-     "Model rank": 85,
-     "Overall rating (pts/100 vs avg)": 10.0,
-     "Adj. offense (pts/100 vs avg)": 7.4,
-     "Adj. defense (pts/100 vs avg)": 2.6,
-     "Tempo (possessions)": 73.5,
-     "Last 5": "2-3"
-    }
-   },
-   "lines": {
-    "book": "Draft Kings",
-    "spread": 4.5,
-    "spread_open": 4.5,
-    "total": 168.5,
-    "total_open": 165.5,
-    "home_ml": 155.0,
-    "away_ml": -188.0,
-    "home_ml_open": 151.0,
-    "away_ml_open": -183.0
-   },
-   "model": {
-    "spread": 2.8,
-    "total": 165.3,
-    "home_win_prob": 0.4
-   },
-   "notes": [
-    "Neutral site",
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401909781",
-   "date": "2026-12-21",
-   "start": "2026-12-21T23:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Northern Arizona",
-    "short": "Northern Arizona",
-    "abbr": "NAU",
-    "record": "5-8",
-    "score": 52,
-    "rest_days": 5,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Big Sky",
-     "Model rank": 297,
-     "Overall rating (pts/100 vs avg)": -10.6,
-     "Adj. offense (pts/100 vs avg)": 1.1,
-     "Adj. defense (pts/100 vs avg)": -11.7,
-     "Tempo (possessions)": 59.2,
-     "Last 5": "3-2"
-    }
-   },
-   "home": {
-    "name": "Iowa State",
-    "short": "Iowa State",
-    "abbr": "ISU",
-    "record": "10-3",
-    "score": 75,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Big 12",
-     "Model rank": 9,
-     "Overall rating (pts/100 vs avg)": 27.2,
-     "Adj. offense (pts/100 vs avg)": 11.6,
-     "Adj. defense (pts/100 vs avg)": 15.6,
-     "Tempo (possessions)": 63.7,
-     "Last 5": "5-0"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -27.5,
-    "spread_open": -28.5,
-    "total": 137.5,
-    "total_open": 137.5,
-    "home_ml": null,
-    "away_ml": null,
-    "home_ml_open": null,
-    "away_ml_open": null
-   },
-   "model": {
-    "spread": -29.6,
-    "total": 140.2,
-    "home_win_prob": 0.996
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401920347",
-   "date": "2026-12-21",
-   "start": "2026-12-21T23:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "California Baptist",
-    "short": "California Baptist",
-    "abbr": "CBU",
-    "record": "5-7",
-    "score": 70,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Big West",
-     "Model rank": 251,
-     "Overall rating (pts/100 vs avg)": -7.1,
-     "Adj. offense (pts/100 vs avg)": -4.7,
-     "Adj. defense (pts/100 vs avg)": -2.4,
-     "Tempo (possessions)": 67.5,
-     "Last 5": "4-1"
-    }
-   },
-   "home": {
-    "name": "Purdue",
-    "short": "Purdue",
-    "abbr": "PUR",
-    "record": "8-6",
-    "score": 108,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Big Ten",
-     "Model rank": 26,
-     "Overall rating (pts/100 vs avg)": 21.8,
-     "Adj. offense (pts/100 vs avg)": 15.8,
-     "Adj. defense (pts/100 vs avg)": 6.0,
-     "Tempo (possessions)": 61.3,
-     "Last 5": "3-2"
-    }
-   },
-   "lines": {
-    "book": "Draft Kings",
-    "spread": -22.5,
-    "spread_open": -23.5,
-    "total": 137.5,
-    "total_open": 135.5,
-    "home_ml": -9000.0,
-    "away_ml": 2700.0,
-    "home_ml_open": -7700.0,
-    "away_ml_open": 2700.0
-   },
-   "model": {
-    "spread": -22.8,
-    "total": 140.6,
-    "home_win_prob": 0.981
-   },
-   "notes": [
-    "Early season: model line is 28% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401920408",
-   "date": "2026-12-21",
-   "start": "2026-12-21T23:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "VMI",
-    "short": "VMI",
-    "abbr": "VMI",
-    "record": "8-6",
-    "score": 54,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "SoCon",
-     "Model rank": 310,
-     "Overall rating (pts/100 vs avg)": -11.5,
-     "Adj. offense (pts/100 vs avg)": -7.8,
-     "Adj. defense (pts/100 vs avg)": -3.6,
-     "Tempo (possessions)": 69.6,
-     "Last 5": "3-2"
-    }
-   },
-   "home": {
-    "name": "Virginia Tech",
-    "short": "Virginia Tech",
-    "abbr": "VT",
-    "record": "11-3",
-    "score": 77,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "ACC",
-     "Model rank": 50,
-     "Overall rating (pts/100 vs avg)": 15.2,
-     "Adj. offense (pts/100 vs avg)": 9.5,
-     "Adj. defense (pts/100 vs avg)": 5.7,
-     "Tempo (possessions)": 66.4,
-     "Last 5": "3-2"
-    }
-   },
-   "lines": {
-    "book": "Draft Kings",
-    "spread": -26.5,
-    "spread_open": -24.5,
-    "total": 148.5,
-    "total_open": 146.5,
-    "home_ml": -9100.0,
-    "away_ml": 2900.0,
-    "home_ml_open": -10000.0,
-    "away_ml_open": 3500.0
-   },
-   "model": {
-    "spread": -23.8,
-    "total": 148.3,
-    "home_win_prob": 0.985
-   },
-   "notes": [
-    "Early season: model line is 24% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401911216",
-   "date": "2026-12-21",
-   "start": "2026-12-21T23:30Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": true,
-   "away": {
-    "name": "George Washington",
-    "short": "George Washington",
-    "abbr": "GW",
-    "record": "12-2",
-    "score": 78,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "A10",
-     "Model rank": 62,
-     "Overall rating (pts/100 vs avg)": 13.8,
-     "Adj. offense (pts/100 vs avg)": 7.3,
-     "Adj. defense (pts/100 vs avg)": 6.5,
-     "Tempo (possessions)": 69.3,
-     "Last 5": "5-0"
-    }
-   },
-   "home": {
-    "name": "Utah State",
-    "short": "Utah State",
-    "abbr": "USU",
-    "record": "11-2",
-    "score": 66,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Pac-12",
-     "Model rank": 18,
-     "Overall rating (pts/100 vs avg)": 24.6,
-     "Adj. offense (pts/100 vs avg)": 15.9,
-     "Adj. defense (pts/100 vs avg)": 8.7,
-     "Tempo (possessions)": 71.0,
-     "Last 5": "4-1"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -9.5,
-    "spread_open": -8.5,
-    "total": 156.5,
-    "total_open": 157.5,
-    "home_ml": -462.0,
-    "away_ml": 360.0,
-    "home_ml_open": -395.0,
-    "away_ml_open": 312.0
-   },
-   "model": {
-    "spread": -10.8,
-    "total": 157.2,
-    "home_win_prob": 0.838
-   },
-   "notes": [
-    "Neutral site: Texas Legends Classic",
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401920950",
-   "date": "2026-12-21",
-   "start": "2026-12-21T23:30Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Grace Christian",
-    "short": "Grace Christian",
-    "abbr": "GCRU",
-    "record": "0-2",
-    "score": 34,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Last 5": "0-1"
-    }
-   },
-   "home": {
-    "name": "Eastern Michigan",
-    "short": "Eastern Michigan",
-    "abbr": "EMU",
-    "record": "8-5",
-    "score": 101,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "MAC",
-     "Model rank": 155,
-     "Overall rating (pts/100 vs avg)": 0.6,
-     "Adj. offense (pts/100 vs avg)": -0.5,
-     "Adj. defense (pts/100 vs avg)": 1.1,
-     "Tempo (possessions)": 62.1,
-     "Last 5": "2-3"
-    }
-   },
-   "lines": null,
-   "model": {
-    "spread": -44.4,
-    "total": 146.6,
-    "home_win_prob": 1.0
-   },
-   "notes": []
-  },
-  {
-   "id": "ncaab-401906767",
-   "date": "2026-12-21",
-   "start": "2026-12-22T00:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": true,
-   "away": {
-    "name": "Alabama",
-    "short": "Alabama",
-    "abbr": "ALA",
-    "record": "8-5",
-    "score": 69,
-    "rest_days": 5,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "SEC",
-     "Model rank": 33,
-     "Overall rating (pts/100 vs avg)": 20.5,
-     "Adj. offense (pts/100 vs avg)": 12.4,
-     "Adj. defense (pts/100 vs avg)": 8.1,
-     "Tempo (possessions)": 82.6,
-     "Last 5": "2-3"
-    }
-   },
-   "home": {
-    "name": "Iowa",
-    "short": "Iowa",
-    "abbr": "IOWA",
-    "record": "9-4",
-    "score": 76,
-    "rest_days": 4,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Big Ten",
-     "Model rank": 30,
-     "Overall rating (pts/100 vs avg)": 21.2,
-     "Adj. offense (pts/100 vs avg)": 15.8,
-     "Adj. defense (pts/100 vs avg)": 5.4,
-     "Tempo (possessions)": 56.6,
-     "Last 5": "3-2"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": 2.5,
-    "spread_open": 2.5,
-    "total": 154.5,
-    "total_open": 154.5,
-    "home_ml": 115.0,
-    "away_ml": -139.0,
-    "home_ml_open": 132.0,
-    "away_ml_open": -160.0
-   },
-   "model": {
-    "spread": 0.9,
-    "total": 160.5,
-    "home_win_prob": 0.468
-   },
-   "notes": [
-    "Neutral site: Bad Boy Mowers Series",
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401906777",
-   "date": "2026-12-21",
-   "start": "2026-12-22T00:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Florida A&M",
-    "short": "Florida A&M",
-    "abbr": "FAMU",
-    "record": "0-13",
-    "score": 48,
-    "rest_days": 6,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "SWAC",
-     "Model rank": 362,
-     "Overall rating (pts/100 vs avg)": -27.7,
-     "Adj. offense (pts/100 vs avg)": -16.9,
-     "Adj. defense (pts/100 vs avg)": -10.8,
-     "Tempo (possessions)": 68.5,
-     "Last 5": "0-5"
-    }
-   },
-   "home": {
-    "name": "Florida",
-    "short": "Florida",
-    "abbr": "FLA",
-    "record": "11-2",
-    "score": 109,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "SEC",
-     "Model rank": 6,
-     "Overall rating (pts/100 vs avg)": 28.4,
-     "Adj. offense (pts/100 vs avg)": 17.5,
-     "Adj. defense (pts/100 vs avg)": 11.0,
-     "Tempo (possessions)": 69.9,
-     "Last 5": "4-1"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -48.5,
-    "spread_open": -47.5,
-    "total": 147.5,
-    "total_open": 147.5,
-    "home_ml": null,
-    "away_ml": null,
-    "home_ml_open": null,
-    "away_ml_open": null
-   },
-   "model": {
-    "spread": -45.4,
-    "total": 149.0,
-    "home_win_prob": 1.0
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401909692",
-   "date": "2026-12-21",
-   "start": "2026-12-22T00:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": true,
-   "away": {
-    "name": "Duke",
-    "short": "Duke",
-    "abbr": "DUKE",
-    "record": "11-2",
-    "score": 68,
-    "rest_days": 4,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "ACC",
-     "Model rank": 3,
-     "Overall rating (pts/100 vs avg)": 31.6,
-     "Adj. offense (pts/100 vs avg)": 14.0,
-     "Adj. defense (pts/100 vs avg)": 17.6,
-     "Tempo (possessions)": 68.4,
-     "Last 5": "5-0"
-    }
-   },
-   "home": {
-    "name": "Texas Tech",
-    "short": "Texas Tech",
-    "abbr": "TTU",
-    "record": "9-3",
-    "score": 48,
-    "rest_days": 6,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Big 12",
-     "Model rank": 19,
-     "Overall rating (pts/100 vs avg)": 24.6,
-     "Adj. offense (pts/100 vs avg)": 10.0,
-     "Adj. defense (pts/100 vs avg)": 14.5,
-     "Tempo (possessions)": 61.6,
-     "Last 5": "4-1"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": 3.5,
-    "spread_open": 1.5,
-    "total": 138.5,
-    "total_open": 140.5,
-    "home_ml": 140.0,
-    "away_ml": -170.0,
-    "home_ml_open": 111.0,
-    "away_ml_open": -134.0
-   },
-   "model": {
-    "spread": 2.8,
-    "total": 138.8,
-    "home_win_prob": 0.399
-   },
-   "notes": [
-    "Neutral site",
-    "Early season: model line is 28% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401909715",
-   "date": "2026-12-21",
-   "start": "2026-12-22T00:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Cleveland State",
-    "short": "Cleveland State",
-    "abbr": "CLE",
-    "record": "6-7",
-    "score": 49,
-    "rest_days": 4,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Horizon",
-     "Model rank": 337,
-     "Overall rating (pts/100 vs avg)": -15.4,
-     "Adj. offense (pts/100 vs avg)": -3.8,
-     "Adj. defense (pts/100 vs avg)": -11.5,
-     "Tempo (possessions)": 67.1,
-     "Last 5": "3-2"
-    }
-   },
-   "home": {
-    "name": "Pittsburgh",
-    "short": "Pittsburgh",
-    "abbr": "PITT",
-    "record": "13-1",
-    "score": 92,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "ACC",
-     "Model rank": 54,
-     "Overall rating (pts/100 vs avg)": 14.8,
-     "Adj. offense (pts/100 vs avg)": 8.3,
-     "Adj. defense (pts/100 vs avg)": 6.5,
-     "Tempo (possessions)": 65.8,
-     "Last 5": "4-1"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -25.5,
-    "spread_open": -25.5,
-    "total": 150.5,
-    "total_open": 149.5,
-    "home_ml": -7300.0,
-    "away_ml": 2600.0,
-    "home_ml_open": -10000.0,
-    "away_ml_open": 3200.0
-   },
-   "model": {
-    "spread": -24.9,
-    "total": 150.0,
-    "home_win_prob": 0.988
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401911247",
-   "date": "2026-12-21",
-   "start": "2026-12-22T00:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Lafayette",
-    "short": "Lafayette",
-    "abbr": "LAF",
-    "record": "5-9",
-    "score": 76,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Patriot",
-     "Model rank": 290,
-     "Overall rating (pts/100 vs avg)": -10.2,
-     "Adj. offense (pts/100 vs avg)": -5.7,
-     "Adj. defense (pts/100 vs avg)": -4.5,
-     "Tempo (possessions)": 67.3,
-     "Last 5": "1-4"
-    }
-   },
-   "home": {
-    "name": "Richmond",
-    "short": "Richmond",
-    "abbr": "RICH",
-    "record": "9-5",
-    "score": 100,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "A10",
-     "Model rank": 129,
-     "Overall rating (pts/100 vs avg)": 3.0,
-     "Adj. offense (pts/100 vs avg)": 6.6,
-     "Adj. defense (pts/100 vs avg)": -3.6,
-     "Tempo (possessions)": 67.9,
-     "Last 5": "3-2"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -13.5,
-    "spread_open": -13.5,
-    "total": 146.5,
-    "total_open": 146.5,
-    "home_ml": -950.0,
-    "away_ml": 670.0,
-    "home_ml_open": -940.0,
-    "away_ml_open": 670.0
-   },
-   "model": {
-    "spread": -13.9,
-    "total": 149.3,
-    "home_win_prob": 0.897
-   },
-   "notes": [
-    "Early season: model line is 24% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401917910",
-   "date": "2026-12-21",
-   "start": "2026-12-22T00:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Queens University",
-    "short": "Queens University",
-    "abbr": "QUC",
-    "record": "8-8",
-    "score": 92,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Atlantic Sun",
-     "Model rank": 190,
-     "Overall rating (pts/100 vs avg)": -2.1,
-     "Adj. offense (pts/100 vs avg)": 6.3,
-     "Adj. defense (pts/100 vs avg)": -8.5,
-     "Tempo (possessions)": 72.4,
-     "Last 5": "3-2"
-    }
-   },
-   "home": {
-    "name": "West Georgia",
-    "short": "West Georgia",
-    "abbr": "WGA",
-    "record": "6-8",
-    "score": 98,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "UAC",
-     "Model rank": 309,
-     "Overall rating (pts/100 vs avg)": -11.4,
-     "Adj. offense (pts/100 vs avg)": -7.7,
-     "Adj. defense (pts/100 vs avg)": -3.7,
-     "Tempo (possessions)": 74.4,
-     "Last 5": "3-2"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": 6.5,
-    "spread_open": 8.5,
-    "total": 163.5,
-    "total_open": 165.5,
-    "home_ml": 224.0,
-    "away_ml": -277.0,
-    "home_ml_open": 231.0,
-    "away_ml_open": -286.0
-   },
-   "model": {
-    "spread": 4.2,
-    "total": 162.6,
-    "home_win_prob": 0.352
-   },
-   "notes": [
-    "Early season: model line is 24% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401917974",
-   "date": "2026-12-21",
-   "start": "2026-12-22T00:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Abilene Christian",
-    "short": "Abilene Christian",
-    "abbr": "ACU",
-    "record": "8-6",
-    "score": 74,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "UAC",
-     "Model rank": 258,
-     "Overall rating (pts/100 vs avg)": -7.5,
-     "Adj. offense (pts/100 vs avg)": -0.1,
-     "Adj. defense (pts/100 vs avg)": -7.4,
-     "Tempo (possessions)": 65.1,
-     "Last 5": "2-3"
-    }
-   },
-   "home": {
-    "name": "Florida Gulf Coast",
-    "short": "Florida Gulf Coast",
-    "abbr": "FGCU",
-    "record": "6-8",
-    "score": 66,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Atlantic Sun",
-     "Model rank": 210,
-     "Overall rating (pts/100 vs avg)": -3.5,
-     "Adj. offense (pts/100 vs avg)": 0.3,
-     "Adj. defense (pts/100 vs avg)": -3.8,
-     "Tempo (possessions)": 67.7,
-     "Last 5": "3-2"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -4.5,
-    "spread_open": -5.5,
-    "total": 149.5,
-    "total_open": 149.5,
-    "home_ml": -199.0,
-    "away_ml": 164.0,
-    "home_ml_open": -227.0,
-    "away_ml_open": 186.0
-   },
-   "model": {
-    "spread": -8.1,
-    "total": 152.3,
-    "home_win_prob": 0.769
-   },
-   "notes": [
-    "Early season: model line is 24% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401919038",
-   "date": "2026-12-21",
-   "start": "2026-12-22T00:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Jacksonville State",
-    "short": "Jacksonville State",
-    "abbr": "JXST",
-    "record": "8-6",
-    "score": 80,
-    "rest_days": 5,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "CUSA",
-     "Model rank": 205,
-     "Overall rating (pts/100 vs avg)": -3.3,
-     "Adj. offense (pts/100 vs avg)": 1.1,
-     "Adj. defense (pts/100 vs avg)": -4.4,
-     "Tempo (possessions)": 63.9,
-     "Last 5": "3-2"
-    }
-   },
-   "home": {
-    "name": "Wichita State",
-    "short": "Wichita State",
-    "abbr": "WICH",
-    "record": "11-3",
-    "score": 79,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "American",
-     "Model rank": 86,
-     "Overall rating (pts/100 vs avg)": 9.9,
-     "Adj. offense (pts/100 vs avg)": 5.0,
-     "Adj. defense (pts/100 vs avg)": 5.0,
-     "Tempo (possessions)": 72.3,
-     "Last 5": "4-1"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -15.5,
-    "spread_open": -15.5,
-    "total": 145.5,
-    "total_open": 143.5,
-    "home_ml": -1440.0,
-    "away_ml": 950.0,
-    "home_ml_open": -2400.0,
-    "away_ml_open": 1360.0
-   },
-   "model": {
-    "spread": -16.6,
-    "total": 149.9,
-    "home_win_prob": 0.934
-   },
-   "notes": [
-    "Early season: model line is 24% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401920420",
-   "date": "2026-12-21",
-   "start": "2026-12-22T00:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Loyola Maryland",
-    "short": "Loyola Maryland",
-    "abbr": "L-MD",
-    "record": "4-9",
-    "score": 66,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Patriot",
-     "Model rank": 351,
-     "Overall rating (pts/100 vs avg)": -17.0,
-     "Adj. offense (pts/100 vs avg)": -10.7,
-     "Adj. defense (pts/100 vs avg)": -6.3,
-     "Tempo (possessions)": 66.8,
-     "Last 5": "2-3"
-    }
-   },
-   "home": {
-    "name": "High Point",
-    "short": "High Point",
-    "abbr": "HPU",
-    "record": "14-1",
-    "score": 88,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Big South",
-     "Model rank": 66,
-     "Overall rating (pts/100 vs avg)": 13.3,
-     "Adj. offense (pts/100 vs avg)": 7.9,
-     "Adj. defense (pts/100 vs avg)": 5.5,
-     "Tempo (possessions)": 70.7,
-     "Last 5": "4-1"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -29.5,
-    "spread_open": -31.5,
-    "total": 148.5,
-    "total_open": 144.5,
-    "home_ml": null,
-    "away_ml": null,
-    "home_ml_open": null,
-    "away_ml_open": null
-   },
-   "model": {
-    "spread": -28.9,
-    "total": 145.6,
-    "home_win_prob": 0.996
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401921771",
-   "date": "2026-12-21",
-   "start": "2026-12-22T00:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "South Carolina State",
-    "short": "South Carolina State",
-    "abbr": "SCST",
-    "record": "4-10",
-    "score": 64,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "MEAC",
-     "Model rank": 339,
-     "Overall rating (pts/100 vs avg)": -15.5,
-     "Adj. offense (pts/100 vs avg)": -11.0,
-     "Adj. defense (pts/100 vs avg)": -4.6,
-     "Tempo (possessions)": 69.1,
-     "Last 5": "1-4"
-    }
-   },
-   "home": {
-    "name": "West Virginia",
-    "short": "West Virginia",
-    "abbr": "WVU",
-    "record": "12-2",
-    "score": 89,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Big 12",
-     "Model rank": 22,
-     "Overall rating (pts/100 vs avg)": 23.8,
-     "Adj. offense (pts/100 vs avg)": 12.9,
-     "Adj. defense (pts/100 vs avg)": 10.9,
-     "Tempo (possessions)": 61.9,
-     "Last 5": "5-0"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -34.5,
-    "spread_open": -35.5,
-    "total": 136.5,
-    "total_open": 138.5,
-    "home_ml": null,
-    "away_ml": null,
-    "home_ml_open": null,
-    "away_ml_open": null
-   },
-   "model": {
-    "spread": -32.9,
-    "total": 138.9,
-    "home_win_prob": 0.999
-   },
-   "notes": [
-    "Early season: model line is 24% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401922244",
-   "date": "2026-12-21",
-   "start": "2026-12-22T00:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Tarleton State",
-    "short": "Tarleton State",
-    "abbr": "TAR",
-    "record": "9-5",
-    "score": 83,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "UAC",
-     "Model rank": 311,
-     "Overall rating (pts/100 vs avg)": -11.5,
-     "Adj. offense (pts/100 vs avg)": -6.0,
-     "Adj. defense (pts/100 vs avg)": -5.5,
-     "Tempo (possessions)": 66.5,
-     "Last 5": "3-2"
-    }
-   },
-   "home": {
-    "name": "Stetson",
-    "short": "Stetson",
-    "abbr": "STET",
-    "record": "4-10",
-    "score": 76,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Atlantic Sun",
-     "Model rank": 324,
-     "Overall rating (pts/100 vs avg)": -12.7,
-     "Adj. offense (pts/100 vs avg)": -2.0,
-     "Adj. defense (pts/100 vs avg)": -10.7,
-     "Tempo (possessions)": 67.5,
-     "Last 5": "2-3"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -1.5,
-    "spread_open": 1.5,
-    "total": 149.5,
-    "total_open": 146.5,
-    "home_ml": -120.0,
-    "away_ml": -101.0,
-    "home_ml_open": -101.0,
-    "away_ml_open": -119.0
-   },
-   "model": {
-    "spread": -4.0,
-    "total": 149.1,
-    "home_win_prob": 0.641
-   },
-   "notes": [
-    "Early season: model line is 24% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401922257",
-   "date": "2026-12-21",
-   "start": "2026-12-22T00:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "West Florida",
-    "short": "West Florida",
-    "abbr": "UWF",
-    "record": "4-11",
-    "score": 77,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Atlantic Sun",
-     "Model rank": 231,
-     "Overall rating (pts/100 vs avg)": -5.4,
-     "Adj. offense (pts/100 vs avg)": -1.8,
-     "Adj. defense (pts/100 vs avg)": -3.6,
-     "Tempo (possessions)": 64.7,
-     "Last 5": "1-4"
-    }
-   },
-   "home": {
-    "name": "North Alabama",
-    "short": "North Alabama",
-    "abbr": "UNA",
-    "record": "7-7",
-    "score": 87,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "UAC",
-     "Model rank": 335,
-     "Overall rating (pts/100 vs avg)": -14.8,
-     "Adj. offense (pts/100 vs avg)": -4.9,
-     "Adj. defense (pts/100 vs avg)": -10.0,
-     "Tempo (possessions)": 67.4,
-     "Last 5": "1-4"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -2.5,
-    "spread_open": -4.5,
-    "total": 144.5,
-    "total_open": 146.5,
-    "home_ml": -159.0,
-    "away_ml": 132.0,
-    "home_ml_open": -191.0,
-    "away_ml_open": 157.0
-   },
-   "model": {
-    "spread": 1.5,
-    "total": 147.4,
-    "home_win_prob": 0.447
-   },
-   "notes": [
-    "Early season: model line is 24% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401922518",
-   "date": "2026-12-21",
-   "start": "2026-12-22T00:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Bradley",
-    "short": "Bradley",
-    "abbr": "BRAD",
-    "record": "4-9",
-    "score": 66,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "MVC",
-     "Model rank": 217,
-     "Overall rating (pts/100 vs avg)": -4.4,
-     "Adj. offense (pts/100 vs avg)": -3.5,
-     "Adj. defense (pts/100 vs avg)": -0.9,
-     "Tempo (possessions)": 61.3,
-     "Last 5": "1-4"
-    }
-   },
-   "home": {
-    "name": "Northern Iowa",
-    "short": "Northern Iowa",
-    "abbr": "UNI",
-    "record": "6-8",
-    "score": 69,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "MVC",
-     "Model rank": 183,
-     "Overall rating (pts/100 vs avg)": -1.8,
-     "Adj. offense (pts/100 vs avg)": 0.3,
-     "Adj. defense (pts/100 vs avg)": -2.1,
-     "Tempo (possessions)": 65.1,
-     "Last 5": "2-3"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -3.5,
-    "spread_open": -5.5,
-    "total": 138.5,
-    "total_open": 136.5,
-    "home_ml": -179.0,
-    "away_ml": 148.0,
-    "home_ml_open": -195.0,
-    "away_ml_open": 160.0
-   },
-   "model": {
-    "spread": -5.5,
-    "total": 137.9,
-    "home_win_prob": 0.692
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401924725",
-   "date": "2026-12-21",
-   "start": "2026-12-22T00:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Cornell",
-    "short": "Cornell",
-    "abbr": "COR",
-    "record": "8-5",
-    "score": 66,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Ivy",
-     "Model rank": 171,
-     "Overall rating (pts/100 vs avg)": -1.0,
-     "Adj. offense (pts/100 vs avg)": 3.8,
-     "Adj. defense (pts/100 vs avg)": -4.7,
-     "Tempo (possessions)": 72.5,
-     "Last 5": "4-1"
-    }
-   },
-   "home": {
-    "name": "Monmouth",
-    "short": "Monmouth",
-    "abbr": "MONM",
-    "record": "2-12",
-    "score": 70,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "CAA",
-     "Model rank": 243,
-     "Overall rating (pts/100 vs avg)": -6.5,
-     "Adj. offense (pts/100 vs avg)": -7.1,
-     "Adj. defense (pts/100 vs avg)": 0.7,
-     "Tempo (possessions)": 68.2,
-     "Last 5": "0-5"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -1.5,
-    "spread_open": 1.5,
-    "total": 156.5,
-    "total_open": 156.5,
-    "home_ml": -111.0,
-    "away_ml": -108.0,
-    "home_ml_open": -105.0,
-    "away_ml_open": -115.0
-   },
-   "model": {
-    "spread": 0.6,
-    "total": 152.8,
-    "home_win_prob": 0.479
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401924863",
-   "date": "2026-12-21",
-   "start": "2026-12-22T00:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Quinnipiac",
-    "short": "Quinnipiac",
-    "abbr": "QUIN",
-    "record": "4-9",
-    "score": 63,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Metro",
-     "Model rank": 302,
-     "Overall rating (pts/100 vs avg)": -11.1,
-     "Adj. offense (pts/100 vs avg)": -7.8,
-     "Adj. defense (pts/100 vs avg)": -3.2,
-     "Tempo (possessions)": 71.5,
-     "Last 5": "1-4"
-    }
-   },
-   "home": {
-    "name": "Pepperdine",
-    "short": "Pepperdine",
-    "abbr": "PEPP",
-    "record": "11-4",
-    "score": 88,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "WCC",
-     "Model rank": 145,
-     "Overall rating (pts/100 vs avg)": 1.6,
-     "Adj. offense (pts/100 vs avg)": 4.4,
-     "Adj. defense (pts/100 vs avg)": -2.8,
-     "Tempo (possessions)": 67.6,
-     "Last 5": "4-1"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -14.5,
-    "spread_open": -15.5,
-    "total": 147.5,
-    "total_open": 143.5,
-    "home_ml": -1200.0,
-    "away_ml": 820.0,
-    "home_ml_open": -1460.0,
-    "away_ml_open": 960.0
-   },
-   "model": {
-    "spread": -14.6,
-    "total": 151.3,
-    "home_win_prob": 0.907
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401924943",
-   "date": "2026-12-21",
-   "start": "2026-12-22T00:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Bucknell",
-    "short": "Bucknell",
-    "abbr": "BUCK",
-    "record": "5-9",
-    "score": 72,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Patriot",
-     "Model rank": 305,
-     "Overall rating (pts/100 vs avg)": -11.1,
-     "Adj. offense (pts/100 vs avg)": -4.4,
-     "Adj. defense (pts/100 vs avg)": -6.7,
-     "Tempo (possessions)": 63.8,
-     "Last 5": "3-2"
-    }
-   },
-   "home": {
-    "name": "Hofstra",
-    "short": "Hofstra",
-    "abbr": "HOF",
-    "record": "4-9",
-    "score": 68,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "CAA",
-     "Model rank": 189,
-     "Overall rating (pts/100 vs avg)": -2.1,
-     "Adj. offense (pts/100 vs avg)": -2.4,
-     "Adj. defense (pts/100 vs avg)": 0.3,
-     "Tempo (possessions)": 62.1,
-     "Last 5": "2-3"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -6.5,
-    "spread_open": -7.5,
-    "total": 128.5,
-    "total_open": 132.5,
-    "home_ml": -285.0,
-    "away_ml": 230.0,
-    "home_ml_open": -264.0,
-    "away_ml_open": 214.0
-   },
-   "model": {
-    "spread": -11.5,
-    "total": 135.7,
-    "home_win_prob": 0.851
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401926791",
-   "date": "2026-12-21",
-   "start": "2026-12-22T00:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Reinhardt",
-    "short": "Reinhardt",
-    "abbr": "RHDT",
-    "record": "0-3",
-    "score": 50,
-    "rest_days": 5,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Last 5": "0-2"
-    }
-   },
-   "home": {
-    "name": "Kennesaw State",
-    "short": "Kennesaw State",
-    "abbr": "KENN",
-    "record": "10-3",
-    "score": 118,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "CUSA",
-     "Model rank": 114,
-     "Overall rating (pts/100 vs avg)": 5.0,
-     "Adj. offense (pts/100 vs avg)": 2.0,
-     "Adj. defense (pts/100 vs avg)": 3.1,
-     "Tempo (possessions)": 73.4,
-     "Last 5": "4-1"
-    }
-   },
-   "lines": null,
-   "model": {
-    "spread": -52.0,
-    "total": 156.6,
-    "home_win_prob": 1.0
-   },
-   "notes": []
-  },
-  {
-   "id": "ncaab-401932058",
-   "date": "2026-12-21",
-   "start": "2026-12-22T00:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": true,
-   "away": {
-    "name": "Omaha",
-    "short": "Omaha",
-    "abbr": "OMA",
-    "record": "6-9",
-    "score": 63,
-    "rest_days": 1,
-    "b2b": true,
-    "injuries": [],
-    "stats": {
-     "Conference": "Summit",
-     "Model rank": 315,
-     "Overall rating (pts/100 vs avg)": -12.0,
-     "Adj. offense (pts/100 vs avg)": -7.4,
-     "Adj. defense (pts/100 vs avg)": -4.6,
-     "Tempo (possessions)": 66.6,
-     "Last 5": "2-3"
-    }
-   },
-   "home": {
-    "name": "Howard",
-    "short": "Howard",
-    "abbr": "HOW",
-    "record": "8-7",
-    "score": 68,
-    "rest_days": 1,
-    "b2b": true,
-    "injuries": [],
-    "stats": {
-     "Conference": "MEAC",
-     "Model rank": 247,
-     "Overall rating (pts/100 vs avg)": -6.8,
-     "Adj. offense (pts/100 vs avg)": -5.8,
-     "Adj. defense (pts/100 vs avg)": -1.1,
-     "Tempo (possessions)": 69.8,
-     "Last 5": "2-3"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -3.5,
-    "spread_open": -3.5,
-    "total": 143.5,
-    "total_open": 142.5,
-    "home_ml": -182.0,
-    "away_ml": 150.0,
-    "home_ml_open": -174.0,
-    "away_ml_open": 143.0
-   },
-   "model": {
-    "spread": -4.1,
-    "total": 143.5,
-    "home_win_prob": 0.645
-   },
-   "notes": [
-    "Neutral site: Sun Bowl Invitational - Consolation",
-    "Early season: model line is 22% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401920823",
-   "date": "2026-12-21",
-   "start": "2026-12-22T00:30Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "SE Louisiana",
-    "short": "SE Louisiana",
-    "abbr": "SELA",
-    "record": "6-8",
-    "score": 55,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Southland",
-     "Model rank": 284,
-     "Overall rating (pts/100 vs avg)": -9.7,
-     "Adj. offense (pts/100 vs avg)": -5.2,
-     "Adj. defense (pts/100 vs avg)": -4.5,
-     "Tempo (possessions)": 65.6,
-     "Last 5": "3-2"
-    }
-   },
-   "home": {
-    "name": "Northwestern State",
-    "short": "Northwestern State",
-    "abbr": "NWST",
-    "record": "6-7",
-    "score": 81,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Southland",
-     "Model rank": 203,
-     "Overall rating (pts/100 vs avg)": -3.2,
-     "Adj. offense (pts/100 vs avg)": -2.4,
-     "Adj. defense (pts/100 vs avg)": -0.8,
-     "Tempo (possessions)": 62.5,
-     "Last 5": "3-2"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -4.5,
-    "spread_open": -2.5,
-    "total": 133.5,
-    "total_open": 135.5,
-    "home_ml": -173.0,
-    "away_ml": 143.0,
-    "home_ml_open": -138.0,
-    "away_ml_open": 114.0
-   },
-   "model": {
-    "spread": -5.8,
-    "total": 138.5,
-    "home_win_prob": 0.701
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401920987",
-   "date": "2026-12-21",
-   "start": "2026-12-22T00:30Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "McNeese",
-    "short": "McNeese",
-    "abbr": "MCN",
-    "record": "11-2",
-    "score": 78,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Southland",
-     "Model rank": 109,
-     "Overall rating (pts/100 vs avg)": 5.5,
-     "Adj. offense (pts/100 vs avg)": 3.7,
-     "Adj. defense (pts/100 vs avg)": 1.8,
-     "Tempo (possessions)": 68.7,
-     "Last 5": "5-0"
-    }
-   },
-   "home": {
-    "name": "East Texas A&M",
-    "short": "East Texas A&M",
-    "abbr": "ETAM",
-    "record": "4-9",
-    "score": 69,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Southland",
-     "Model rank": 314,
-     "Overall rating (pts/100 vs avg)": -11.9,
-     "Adj. offense (pts/100 vs avg)": -6.6,
-     "Adj. defense (pts/100 vs avg)": -5.4,
-     "Tempo (possessions)": 70.3,
-     "Last 5": "0-5"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": 11.5,
-    "spread_open": 10.5,
-    "total": 148.5,
-    "total_open": 145.5,
-    "home_ml": 476.0,
-    "away_ml": -630.0,
-    "home_ml_open": 429.0,
-    "away_ml_open": -562.0
-   },
-   "model": {
-    "spread": 8.1,
-    "total": 150.5,
-    "home_win_prob": 0.23
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401925018",
-   "date": "2026-12-21",
-   "start": "2026-12-22T00:30Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Lamar",
-    "short": "Lamar",
-    "abbr": "LAM",
-    "record": "7-6",
-    "score": 72,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Southland",
-     "Model rank": 163,
-     "Overall rating (pts/100 vs avg)": -0.3,
-     "Adj. offense (pts/100 vs avg)": 1.4,
-     "Adj. defense (pts/100 vs avg)": -1.6,
-     "Tempo (possessions)": 73.0,
-     "Last 5": "1-4"
-    }
-   },
-   "home": {
-    "name": "UT Rio Grande Valley",
-    "short": "UT Rio Grande Valley",
-    "abbr": "RGV",
-    "record": "7-6",
-    "score": 70,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Southland",
-     "Model rank": 175,
-     "Overall rating (pts/100 vs avg)": -1.3,
-     "Adj. offense (pts/100 vs avg)": -2.7,
-     "Adj. defense (pts/100 vs avg)": 1.4,
-     "Tempo (possessions)": 66.4,
-     "Last 5": "3-2"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -2.5,
-    "spread_open": -2.5,
-    "total": 154.5,
-    "total_open": 157.5,
-    "home_ml": -143.0,
-    "away_ml": 119.0,
-    "home_ml_open": -141.0,
-    "away_ml_open": 116.0
-   },
-   "model": {
-    "spread": -3.2,
-    "total": 152.3,
-    "home_win_prob": 0.615
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401906874",
-   "date": "2026-12-21",
-   "start": "2026-12-22T01:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Prairie View A&M",
-    "short": "Prairie View A&M",
-    "abbr": "PV",
-    "record": "4-9",
-    "score": 55,
-    "rest_days": 6,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "SWAC",
-     "Model rank": 334,
-     "Overall rating (pts/100 vs avg)": -14.3,
-     "Adj. offense (pts/100 vs avg)": -6.3,
-     "Adj. defense (pts/100 vs avg)": -8.0,
-     "Tempo (possessions)": 66.7,
-     "Last 5": "2-3"
-    }
-   },
-   "home": {
-    "name": "Texas",
-    "short": "Texas",
-    "abbr": "TEX",
-    "record": "13-0",
-    "score": 117,
-    "rest_days": 5,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "SEC",
-     "Model rank": 11,
-     "Overall rating (pts/100 vs avg)": 26.1,
-     "Adj. offense (pts/100 vs avg)": 14.3,
-     "Adj. defense (pts/100 vs avg)": 11.7,
-     "Tempo (possessions)": 72.3,
-     "Last 5": "5-0"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -38.5,
-    "spread_open": -39.5,
-    "total": 149.5,
-    "total_open": 149.5,
-    "home_ml": null,
-    "away_ml": null,
-    "home_ml_open": null,
-    "away_ml_open": null
-   },
-   "model": {
-    "spread": -33.4,
-    "total": 150.2,
-    "home_win_prob": 0.999
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401909805",
-   "date": "2026-12-21",
-   "start": "2026-12-22T01:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Lindenwood",
-    "short": "Lindenwood",
-    "abbr": "LIN",
-    "record": "6-9",
-    "score": 62,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "OVC",
-     "Model rank": 226,
-     "Overall rating (pts/100 vs avg)": -4.8,
-     "Adj. offense (pts/100 vs avg)": -5.3,
-     "Adj. defense (pts/100 vs avg)": 0.5,
-     "Tempo (possessions)": 72.7,
-     "Last 5": "3-2"
-    }
-   },
-   "home": {
-    "name": "Kansas State",
-    "short": "Kansas State",
-    "abbr": "KSU",
-    "record": "7-6",
-    "score": 89,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Big 12",
-     "Model rank": 105,
-     "Overall rating (pts/100 vs avg)": 6.4,
-     "Adj. offense (pts/100 vs avg)": 4.9,
-     "Adj. defense (pts/100 vs avg)": 1.5,
-     "Tempo (possessions)": 70.2,
-     "Last 5": "3-2"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -18.5,
-    "spread_open": -18.5,
-    "total": 152.5,
-    "total_open": 155.5,
-    "home_ml": -2200.0,
-    "away_ml": 1300.0,
-    "home_ml_open": -2400.0,
-    "away_ml_open": 1380.0
-   },
-   "model": {
-    "spread": -13.8,
-    "total": 152.4,
-    "home_win_prob": 0.896
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401913103",
-   "date": "2026-12-21",
-   "start": "2026-12-22T01:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "The Citadel",
-    "short": "The Citadel",
-    "abbr": "CIT",
-    "record": "6-8",
-    "score": 54,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "SoCon",
-     "Model rank": 322,
-     "Overall rating (pts/100 vs avg)": -12.5,
-     "Adj. offense (pts/100 vs avg)": -4.0,
-     "Adj. defense (pts/100 vs avg)": -8.4,
-     "Tempo (possessions)": 62.9,
-     "Last 5": "1-4"
-    }
-   },
-   "home": {
-    "name": "North Carolina",
-    "short": "North Carolina",
-    "abbr": "UNC",
-    "record": "9-4",
-    "score": 85,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "ACC",
-     "Model rank": 53,
-     "Overall rating (pts/100 vs avg)": 15.1,
-     "Adj. offense (pts/100 vs avg)": 5.4,
-     "Adj. defense (pts/100 vs avg)": 9.6,
-     "Tempo (possessions)": 74.8,
-     "Last 5": "3-2"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -25.5,
-    "spread_open": -27.5,
-    "total": 152.5,
-    "total_open": 152.5,
-    "home_ml": -6800.0,
-    "away_ml": 2500.0,
-    "home_ml_open": -10000.0,
-    "away_ml_open": 3500.0
-   },
-   "model": {
-    "spread": -25.1,
-    "total": 149.6,
-    "home_win_prob": 0.989
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401917958",
-   "date": "2026-12-21",
-   "start": "2026-12-22T01:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Lipscomb",
-    "short": "Lipscomb",
-    "abbr": "LIP",
-    "record": "5-11",
-    "score": 78,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Atlantic Sun",
-     "Model rank": 282,
-     "Overall rating (pts/100 vs avg)": -9.4,
-     "Adj. offense (pts/100 vs avg)": -1.9,
-     "Adj. defense (pts/100 vs avg)": -7.5,
-     "Tempo (possessions)": 73.0,
-     "Last 5": "1-4"
-    }
-   },
-   "home": {
-    "name": "Austin Peay",
-    "short": "Austin Peay",
-    "abbr": "APSU",
-    "record": "5-8",
-    "score": 86,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "UAC",
-     "Model rank": 273,
-     "Overall rating (pts/100 vs avg)": -8.7,
-     "Adj. offense (pts/100 vs avg)": -6.5,
-     "Adj. defense (pts/100 vs avg)": -2.1,
-     "Tempo (possessions)": 71.3,
-     "Last 5": "1-4"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -4.5,
-    "spread_open": -5.5,
-    "total": 162.5,
-    "total_open": 160.5,
-    "home_ml": -208.0,
-    "away_ml": 170.0,
-    "home_ml_open": -221.0,
-    "away_ml_open": 181.0
-   },
-   "model": {
-    "spread": -4.2,
-    "total": 155.4,
-    "home_win_prob": 0.65
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401920438",
-   "date": "2026-12-21",
-   "start": "2026-12-22T01:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Justice",
-    "short": "Justice",
-    "abbr": "JUS",
-    "record": "0-5",
-    "score": 52,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Last 5": "0-4"
-    }
-   },
-   "home": {
-    "name": "Utah Valley",
-    "short": "Utah Valley",
-    "abbr": "UVU",
-    "record": "7-5",
-    "score": 101,
-    "rest_days": 5,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Big West",
-     "Model rank": 184,
-     "Overall rating (pts/100 vs avg)": -1.8,
-     "Adj. offense (pts/100 vs avg)": -1.4,
-     "Adj. defense (pts/100 vs avg)": -0.4,
-     "Tempo (possessions)": 70.2,
-     "Last 5": "1-4"
-    }
-   },
-   "lines": null,
-   "model": {
-    "spread": -46.5,
-    "total": 154.4,
-    "home_win_prob": 1.0
-   },
-   "notes": []
-  },
-  {
-   "id": "ncaab-401925093",
-   "date": "2026-12-21",
-   "start": "2026-12-22T01:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Stephen F. Austin",
-    "short": "Stephen F. Austin",
-    "abbr": "SFA",
-    "record": "8-5",
-    "score": 78,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Southland",
-     "Model rank": 127,
-     "Overall rating (pts/100 vs avg)": 3.1,
-     "Adj. offense (pts/100 vs avg)": 2.0,
-     "Adj. defense (pts/100 vs avg)": 1.1,
-     "Tempo (possessions)": 68.6,
-     "Last 5": "2-3"
-    }
-   },
-   "home": {
-    "name": "Texas A&M-Corpus Christi",
-    "short": "Texas A&M-Corpus Christi",
-    "abbr": "AMCC",
-    "record": "7-6",
-    "score": 81,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Southland",
-     "Model rank": 176,
-     "Overall rating (pts/100 vs avg)": -1.4,
-     "Adj. offense (pts/100 vs avg)": -1.6,
-     "Adj. defense (pts/100 vs avg)": 0.2,
-     "Tempo (possessions)": 66.3,
-     "Last 5": "4-1"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -1.5,
-    "spread_open": 1.5,
-    "total": 144.5,
-    "total_open": 146.5,
-    "home_ml": -114.0,
-    "away_ml": -106.0,
-    "home_ml_open": -104.0,
-    "away_ml_open": -116.0
-   },
-   "model": {
-    "spread": -0.1,
-    "total": 144.0,
-    "home_win_prob": 0.503
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401928810",
-   "date": "2026-12-21",
-   "start": "2026-12-22T01:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Green Bay",
-    "short": "Green Bay",
-    "abbr": "GB",
-    "record": "6-8",
-    "score": 76,
-    "rest_days": 4,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Horizon",
-     "Model rank": 229,
-     "Overall rating (pts/100 vs avg)": -5.1,
-     "Adj. offense (pts/100 vs avg)": 0.6,
-     "Adj. defense (pts/100 vs avg)": -5.7,
-     "Tempo (possessions)": 63.8,
-     "Last 5": "2-3"
-    }
-   },
-   "home": {
-    "name": "South Dakota State",
-    "short": "South Dakota State",
-    "abbr": "SDST",
-    "record": "11-4",
-    "score": 77,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Summit",
-     "Model rank": 188,
-     "Overall rating (pts/100 vs avg)": -2.1,
-     "Adj. offense (pts/100 vs avg)": 1.8,
-     "Adj. defense (pts/100 vs avg)": -4.0,
-     "Tempo (possessions)": 64.6,
-     "Last 5": "5-0"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -5.5,
-    "spread_open": -8.5,
-    "total": 144.5,
-    "total_open": 143.5,
-    "home_ml": -234.0,
-    "away_ml": 191.0,
-    "home_ml_open": -287.0,
-    "away_ml_open": 232.0
-   },
-   "model": {
-    "spread": -6.0,
-    "total": 145.2,
-    "home_win_prob": 0.709
-   },
-   "notes": [
-    "Early season: model line is 24% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401929194",
-   "date": "2026-12-21",
-   "start": "2026-12-22T01:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": true,
-   "away": {
-    "name": "New Mexico",
-    "short": "New Mexico",
-    "abbr": "UNM",
-    "record": "9-3",
-    "score": 83,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Mountain West",
-     "Model rank": 78,
-     "Overall rating (pts/100 vs avg)": 11.6,
-     "Adj. offense (pts/100 vs avg)": 9.5,
-     "Adj. defense (pts/100 vs avg)": 2.2,
-     "Tempo (possessions)": 70.2,
-     "Last 5": "4-1"
-    }
-   },
-   "home": {
-    "name": "Oregon State",
-    "short": "Oregon State",
-    "abbr": "ORST",
-    "record": "13-1",
-    "score": 79,
-    "rest_days": 4,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Pac-12",
-     "Model rank": 97,
-     "Overall rating (pts/100 vs avg)": 8.3,
-     "Adj. offense (pts/100 vs avg)": 7.9,
-     "Adj. defense (pts/100 vs avg)": 0.4,
-     "Tempo (possessions)": 72.5,
-     "Last 5": "5-0"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": 2.5,
-    "spread_open": 1.5,
-    "total": 164.5,
-    "total_open": 167.5,
-    "home_ml": 118.0,
-    "away_ml": -143.0,
-    "home_ml_open": 100.0,
-    "away_ml_open": -120.0
-   },
-   "model": {
-    "spread": 0.8,
-    "total": 164.0,
-    "home_win_prob": 0.472
-   },
-   "notes": [
-    "Neutral site",
-    "Early season: model line is 28% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401929291",
-   "date": "2026-12-21",
-   "start": "2026-12-22T01:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Wright State-Lake",
-    "short": "Wright State-Lake",
-    "abbr": "WSUL",
-    "record": "0-2",
-    "score": 62,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Last 5": "0-1"
-    }
-   },
-   "home": {
-    "name": "Southern Indiana",
-    "short": "Southern Indiana",
-    "abbr": "USI",
-    "record": "5-9",
-    "score": 107,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "OVC",
-     "Model rank": 316,
-     "Overall rating (pts/100 vs avg)": -12.0,
-     "Adj. offense (pts/100 vs avg)": -9.2,
-     "Adj. defense (pts/100 vs avg)": -2.8,
-     "Tempo (possessions)": 70.7,
-     "Last 5": "2-3"
-    }
-   },
-   "lines": null,
-   "model": {
-    "spread": -38.9,
-    "total": 151.4,
-    "home_win_prob": 1.0
-   },
-   "notes": []
-  },
-  {
-   "id": "ncaab-401942284",
-   "date": "2026-12-21",
-   "start": "2026-12-22T01:30Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Nelson American Indian",
-    "short": "Nelson American Indian",
-    "abbr": "NAIC",
-    "record": "0-2",
-    "score": 56,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Last 5": "0-1"
-    }
-   },
-   "home": {
-    "name": "New Mexico State",
-    "short": "New Mexico State",
-    "abbr": "NMSU",
-    "record": "5-8",
-    "score": 121,
-    "rest_days": 4,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "CUSA",
-     "Model rank": 194,
-     "Overall rating (pts/100 vs avg)": -2.5,
-     "Adj. offense (pts/100 vs avg)": -3.8,
-     "Adj. defense (pts/100 vs avg)": 1.3,
-     "Tempo (possessions)": 68.5,
-     "Last 5": "3-2"
-    }
-   },
-   "lines": null,
-   "model": {
-    "spread": -44.9,
-    "total": 148.4,
-    "home_win_prob": 1.0
-   },
-   "notes": []
-  },
-  {
-   "id": "ncaab-401909748",
-   "date": "2026-12-21",
-   "start": "2026-12-22T02:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Northern Illinois",
-    "short": "Northern Illinois",
-    "abbr": "NIU",
-    "record": "9-5",
-    "score": 60,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Horizon",
-     "Model rank": 197,
-     "Overall rating (pts/100 vs avg)": -2.7,
-     "Adj. offense (pts/100 vs avg)": -0.5,
-     "Adj. defense (pts/100 vs avg)": -2.2,
-     "Tempo (possessions)": 65.7,
-     "Last 5": "4-1"
-    }
-   },
-   "home": {
-    "name": "Arizona",
-    "short": "Arizona",
-    "abbr": "ARIZ",
-    "record": "11-2",
-    "score": 91,
-    "rest_days": 2,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Big 12",
-     "Model rank": 5,
-     "Overall rating (pts/100 vs avg)": 29.1,
-     "Adj. offense (pts/100 vs avg)": 15.0,
-     "Adj. defense (pts/100 vs avg)": 14.1,
-     "Tempo (possessions)": 75.3,
-     "Last 5": "4-1"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -25.5,
-    "spread_open": -28.5,
-    "total": 151.5,
-    "total_open": 150.5,
-    "home_ml": -7300.0,
-    "away_ml": 2600.0,
-    "home_ml_open": -10000.0,
-    "away_ml_open": 3500.0
-   },
-   "model": {
-    "spread": -27.8,
-    "total": 154.1,
-    "home_win_prob": 0.994
-   },
-   "notes": [
-    "Early season: model line is 26% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401922036",
-   "date": "2026-12-21",
-   "start": "2026-12-22T02:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Providence (MT)",
-    "short": "Providence (MT)",
-    "abbr": "PRMT",
-    "record": "0-1",
-    "score": 52,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {}
-   },
-   "home": {
-    "name": "Montana",
-    "short": "Montana",
-    "abbr": "MONT",
-    "record": "6-7",
-    "score": 97,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Big Sky",
-     "Model rank": 246,
-     "Overall rating (pts/100 vs avg)": -6.7,
-     "Adj. offense (pts/100 vs avg)": -5.0,
-     "Adj. defense (pts/100 vs avg)": -1.7,
-     "Tempo (possessions)": 63.2,
-     "Last 5": "2-3"
-    }
-   },
-   "lines": null,
-   "model": {
-    "spread": -40.5,
-    "total": 144.7,
-    "home_win_prob": 1.0
-   },
-   "notes": []
-  },
-  {
-   "id": "ncaab-401922517",
-   "date": "2026-12-21",
-   "start": "2026-12-22T02:00Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Belmont",
-    "short": "Belmont",
-    "abbr": "BEL",
-    "record": "9-5",
-    "score": 67,
-    "rest_days": 3,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "MVC",
-     "Model rank": 123,
-     "Overall rating (pts/100 vs avg)": 3.6,
-     "Adj. offense (pts/100 vs avg)": 4.4,
-     "Adj. defense (pts/100 vs avg)": -0.8,
-     "Tempo (possessions)": 61.9,
-     "Last 5": "4-1"
-    }
-   },
-   "home": {
-    "name": "Illinois State",
-    "short": "Illinois State",
-    "abbr": "ILST",
-    "record": "8-6",
-    "score": 75,
-    "rest_days": 4,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "MVC",
-     "Model rank": 98,
-     "Overall rating (pts/100 vs avg)": 8.3,
-     "Adj. offense (pts/100 vs avg)": 7.2,
-     "Adj. defense (pts/100 vs avg)": 1.1,
-     "Tempo (possessions)": 64.3,
-     "Last 5": "3-2"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -7.5,
-    "spread_open": -7.5,
-    "total": 140.5,
-    "total_open": 138.5,
-    "home_ml": -352.0,
-    "away_ml": 281.0,
-    "home_ml_open": -301.0,
-    "away_ml_open": 242.0
-   },
-   "model": {
-    "spread": -7.7,
-    "total": 143.3,
-    "home_win_prob": 0.759
-   },
-   "notes": [
-    "Early season: model line is 24% the market's view of these teams"
-   ]
-  },
-  {
-   "id": "ncaab-401932059",
-   "date": "2026-12-21",
-   "start": "2026-12-22T02:30Z",
-   "status": "post",
-   "status_text": "Final",
-   "neutral": false,
-   "away": {
-    "name": "Kent State",
-    "short": "Kent State",
-    "abbr": "KENT",
-    "record": "10-3",
-    "score": 65,
-    "rest_days": 1,
-    "b2b": true,
-    "injuries": [],
-    "stats": {
-     "Conference": "MAC",
-     "Model rank": 147,
-     "Overall rating (pts/100 vs avg)": 1.4,
-     "Adj. offense (pts/100 vs avg)": -1.2,
-     "Adj. defense (pts/100 vs avg)": 2.6,
-     "Tempo (possessions)": 69.5,
-     "Last 5": "5-0"
-    }
-   },
-   "home": {
-    "name": "UTEP",
-    "short": "UTEP",
-    "abbr": "UTEP",
-    "record": "8-4",
-    "score": 61,
-    "rest_days": 1,
-    "b2b": true,
-    "injuries": [],
-    "stats": {
-     "Conference": "Mountain West",
-     "Model rank": 192,
-     "Overall rating (pts/100 vs avg)": -2.3,
-     "Adj. offense (pts/100 vs avg)": 2.2,
-     "Adj. defense (pts/100 vs avg)": -4.6,
-     "Tempo (possessions)": 59.8,
-     "Last 5": "3-2"
-    }
-   },
-   "lines": {
-    "book": "DraftKings",
-    "spread": -3.5,
-    "spread_open": -3.5,
-    "total": 140.5,
-    "total_open": 140.5,
-    "home_ml": -183.0,
-    "away_ml": 150.0,
-    "home_ml_open": -171.0,
-    "away_ml_open": 141.0
-   },
-   "model": {
-    "spread": -2.3,
-    "total": 143.0,
-    "home_win_prob": 0.583
-   },
-   "notes": [
-    "Sun Bowl Invitational - Championship",
-    "Early season: model line is 28% the market's view of these teams"
-   ]
-  },
   {
    "id": "ncaab-401911387",
    "date": "2026-12-22",
@@ -3945,7 +21,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Big South",
-     "Model rank": 255,
+     "Model rank": 254,
      "Overall rating (pts/100 vs avg)": -7.2,
      "Adj. offense (pts/100 vs avg)": -5.4,
      "Adj. defense (pts/100 vs avg)": -1.8,
@@ -3964,7 +40,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Horizon",
-     "Model rank": 244,
+     "Model rank": 241,
      "Overall rating (pts/100 vs avg)": -6.5,
      "Adj. offense (pts/100 vs avg)": -0.6,
      "Adj. defense (pts/100 vs avg)": -5.9,
@@ -4012,8 +88,8 @@
      "Conference": "Sun Belt",
      "Model rank": 213,
      "Overall rating (pts/100 vs avg)": -4.2,
-     "Adj. offense (pts/100 vs avg)": -8.0,
-     "Adj. defense (pts/100 vs avg)": 3.8,
+     "Adj. offense (pts/100 vs avg)": -7.9,
+     "Adj. defense (pts/100 vs avg)": 3.7,
      "Tempo (possessions)": 72.6,
      "Last 5": "5-0"
     }
@@ -4030,7 +106,7 @@
     "stats": {
      "Conference": "CAA",
      "Model rank": 178,
-     "Overall rating (pts/100 vs avg)": -1.5,
+     "Overall rating (pts/100 vs avg)": -1.4,
      "Adj. offense (pts/100 vs avg)": 1.9,
      "Adj. defense (pts/100 vs avg)": -3.3,
      "Tempo (possessions)": 74.3,
@@ -4079,7 +155,7 @@
      "Overall rating (pts/100 vs avg)": 3.0,
      "Adj. offense (pts/100 vs avg)": 2.2,
      "Adj. defense (pts/100 vs avg)": 0.9,
-     "Tempo (possessions)": 70.7,
+     "Tempo (possessions)": 70.6,
      "Last 5": "3-2"
     }
    },
@@ -4097,7 +173,7 @@
      "Model rank": 232,
      "Overall rating (pts/100 vs avg)": -5.4,
      "Adj. offense (pts/100 vs avg)": -1.6,
-     "Adj. defense (pts/100 vs avg)": -3.8,
+     "Adj. defense (pts/100 vs avg)": -3.9,
      "Tempo (possessions)": 68.8,
      "Last 5": "4-1"
     }
@@ -4154,10 +230,10 @@
     "injuries": [],
     "stats": {
      "Conference": "OVC",
-     "Model rank": 295,
+     "Model rank": 294,
      "Overall rating (pts/100 vs avg)": -10.5,
      "Adj. offense (pts/100 vs avg)": -4.1,
-     "Adj. defense (pts/100 vs avg)": -6.4,
+     "Adj. defense (pts/100 vs avg)": -6.5,
      "Tempo (possessions)": 68.4,
      "Last 5": "3-2"
     }
@@ -4190,7 +266,7 @@
      "Conference": "SWAC",
      "Model rank": 333,
      "Overall rating (pts/100 vs avg)": -14.1,
-     "Adj. offense (pts/100 vs avg)": -7.7,
+     "Adj. offense (pts/100 vs avg)": -7.6,
      "Adj. defense (pts/100 vs avg)": -6.5,
      "Tempo (possessions)": 65.0,
      "Last 5": "2-3"
@@ -4207,7 +283,7 @@
     "injuries": [],
     "stats": {
      "Conference": "ACC",
-     "Model rank": 44,
+     "Model rank": 43,
      "Overall rating (pts/100 vs avg)": 17.5,
      "Adj. offense (pts/100 vs avg)": 13.5,
      "Adj. defense (pts/100 vs avg)": 4.0,
@@ -4254,9 +330,9 @@
     "stats": {
      "Conference": "CAA",
      "Model rank": 157,
-     "Overall rating (pts/100 vs avg)": 0.3,
+     "Overall rating (pts/100 vs avg)": 0.2,
      "Adj. offense (pts/100 vs avg)": -4.8,
-     "Adj. defense (pts/100 vs avg)": 5.1,
+     "Adj. defense (pts/100 vs avg)": 5.0,
      "Tempo (possessions)": 64.4,
      "Last 5": "4-1"
     }
@@ -4272,7 +348,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Big 12",
-     "Model rank": 65,
+     "Model rank": 66,
      "Overall rating (pts/100 vs avg)": 13.4,
      "Adj. offense (pts/100 vs avg)": 8.2,
      "Adj. defense (pts/100 vs avg)": 5.2,
@@ -4338,9 +414,9 @@
     "stats": {
      "Conference": "SEC",
      "Model rank": 40,
-     "Overall rating (pts/100 vs avg)": 18.5,
+     "Overall rating (pts/100 vs avg)": 18.4,
      "Adj. offense (pts/100 vs avg)": 10.1,
-     "Adj. defense (pts/100 vs avg)": 8.4,
+     "Adj. defense (pts/100 vs avg)": 8.3,
      "Tempo (possessions)": 70.5,
      "Last 5": "5-0"
     }
@@ -4383,10 +459,10 @@
     "injuries": [],
     "stats": {
      "Conference": "Metro",
-     "Model rank": 245,
+     "Model rank": 242,
      "Overall rating (pts/100 vs avg)": -6.5,
      "Adj. offense (pts/100 vs avg)": -5.6,
-     "Adj. defense (pts/100 vs avg)": -0.8,
+     "Adj. defense (pts/100 vs avg)": -0.9,
      "Tempo (possessions)": 67.0,
      "Last 5": "3-2"
     }
@@ -4405,7 +481,7 @@
      "Model rank": 326,
      "Overall rating (pts/100 vs avg)": -12.9,
      "Adj. offense (pts/100 vs avg)": -10.4,
-     "Adj. defense (pts/100 vs avg)": -2.5,
+     "Adj. defense (pts/100 vs avg)": -2.4,
      "Tempo (possessions)": 66.1,
      "Last 5": "1-4"
     }
@@ -4599,9 +675,9 @@
     "stats": {
      "Conference": "American",
      "Model rank": 327,
-     "Overall rating (pts/100 vs avg)": -13.0,
+     "Overall rating (pts/100 vs avg)": -12.9,
      "Adj. offense (pts/100 vs avg)": -5.8,
-     "Adj. defense (pts/100 vs avg)": -7.2,
+     "Adj. defense (pts/100 vs avg)": -7.1,
      "Tempo (possessions)": 70.8,
      "Last 5": "1-4"
     }
@@ -4646,10 +722,10 @@
     "stats": {
      "Conference": "MAC",
      "Model rank": 174,
-     "Overall rating (pts/100 vs avg)": -1.2,
+     "Overall rating (pts/100 vs avg)": -1.3,
      "Adj. offense (pts/100 vs avg)": 5.0,
-     "Adj. defense (pts/100 vs avg)": -6.2,
-     "Tempo (possessions)": 65.7,
+     "Adj. defense (pts/100 vs avg)": -6.3,
+     "Tempo (possessions)": 65.8,
      "Last 5": "1-4"
     }
    },
@@ -4679,7 +755,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Patriot",
-     "Model rank": 180,
+     "Model rank": 181,
      "Overall rating (pts/100 vs avg)": -1.6,
      "Adj. offense (pts/100 vs avg)": -1.6,
      "Adj. defense (pts/100 vs avg)": 0.0,
@@ -4702,7 +778,7 @@
      "Overall rating (pts/100 vs avg)": 9.6,
      "Adj. offense (pts/100 vs avg)": 4.7,
      "Adj. defense (pts/100 vs avg)": 4.9,
-     "Tempo (possessions)": 59.8,
+     "Tempo (possessions)": 59.7,
      "Last 5": "2-3"
     }
    },
@@ -4746,7 +822,7 @@
      "Conference": "SWAC",
      "Model rank": 353,
      "Overall rating (pts/100 vs avg)": -17.8,
-     "Adj. offense (pts/100 vs avg)": -9.3,
+     "Adj. offense (pts/100 vs avg)": -9.2,
      "Adj. defense (pts/100 vs avg)": -8.6,
      "Tempo (possessions)": 73.3,
      "Last 5": "0-5"
@@ -4767,7 +843,7 @@
      "Overall rating (pts/100 vs avg)": -3.4,
      "Adj. offense (pts/100 vs avg)": -3.7,
      "Adj. defense (pts/100 vs avg)": 0.3,
-     "Tempo (possessions)": 76.3,
+     "Tempo (possessions)": 76.4,
      "Last 5": "3-2"
     }
    },
@@ -4784,7 +860,7 @@
    },
    "model": {
     "spread": -17.7,
-    "total": 156.7,
+    "total": 156.6,
     "home_win_prob": 0.946
    },
    "notes": [
@@ -4828,10 +904,10 @@
     "injuries": [],
     "stats": {
      "Conference": "A10",
-     "Model rank": 84,
+     "Model rank": 85,
      "Overall rating (pts/100 vs avg)": 10.0,
-     "Adj. offense (pts/100 vs avg)": 2.5,
-     "Adj. defense (pts/100 vs avg)": 7.5,
+     "Adj. offense (pts/100 vs avg)": 2.6,
+     "Adj. defense (pts/100 vs avg)": 7.4,
      "Tempo (possessions)": 63.5,
      "Last 5": "5-0"
     }
@@ -4887,8 +963,8 @@
     "injuries": [],
     "stats": {
      "Conference": "American",
-     "Model rank": 136,
-     "Overall rating (pts/100 vs avg)": 2.5,
+     "Model rank": 135,
+     "Overall rating (pts/100 vs avg)": 2.4,
      "Adj. offense (pts/100 vs avg)": -3.6,
      "Adj. defense (pts/100 vs avg)": 6.1,
      "Tempo (possessions)": 68.5,
@@ -4921,10 +997,10 @@
     "injuries": [],
     "stats": {
      "Conference": "Summit",
-     "Model rank": 308,
+     "Model rank": 306,
      "Overall rating (pts/100 vs avg)": -11.2,
      "Adj. offense (pts/100 vs avg)": -3.0,
-     "Adj. defense (pts/100 vs avg)": -8.3,
+     "Adj. defense (pts/100 vs avg)": -8.2,
      "Tempo (possessions)": 70.4,
      "Last 5": "2-3"
     }
@@ -4940,11 +1016,11 @@
     "injuries": [],
     "stats": {
      "Conference": "Big 12",
-     "Model rank": 73,
-     "Overall rating (pts/100 vs avg)": 12.8,
-     "Adj. offense (pts/100 vs avg)": 9.3,
-     "Adj. defense (pts/100 vs avg)": 3.4,
-     "Tempo (possessions)": 66.4,
+     "Model rank": 72,
+     "Overall rating (pts/100 vs avg)": 12.9,
+     "Adj. offense (pts/100 vs avg)": 9.4,
+     "Adj. defense (pts/100 vs avg)": 3.5,
+     "Tempo (possessions)": 66.5,
      "Last 5": "3-2"
     }
    },
@@ -5036,7 +1112,7 @@
      "Model rank": 356,
      "Overall rating (pts/100 vs avg)": -19.3,
      "Adj. offense (pts/100 vs avg)": -10.1,
-     "Adj. defense (pts/100 vs avg)": -9.2,
+     "Adj. defense (pts/100 vs avg)": -9.3,
      "Tempo (possessions)": 68.1,
      "Last 5": "0-5"
     }
@@ -5098,7 +1174,7 @@
     "injuries": [],
     "stats": {
      "Conference": "MEAC",
-     "Model rank": 343,
+     "Model rank": 342,
      "Overall rating (pts/100 vs avg)": -15.8,
      "Adj. offense (pts/100 vs avg)": -9.9,
      "Adj. defense (pts/100 vs avg)": -5.9,
@@ -5120,7 +1196,7 @@
      "Model rank": 110,
      "Overall rating (pts/100 vs avg)": 5.5,
      "Adj. offense (pts/100 vs avg)": 1.8,
-     "Adj. defense (pts/100 vs avg)": 3.7,
+     "Adj. defense (pts/100 vs avg)": 3.6,
      "Tempo (possessions)": 68.7,
      "Last 5": "3-2"
     }
@@ -5226,8 +1302,8 @@
      "Model rank": 338,
      "Overall rating (pts/100 vs avg)": -15.4,
      "Adj. offense (pts/100 vs avg)": -6.1,
-     "Adj. defense (pts/100 vs avg)": -9.3,
-     "Tempo (possessions)": 61.1,
+     "Adj. defense (pts/100 vs avg)": -9.4,
+     "Tempo (possessions)": 61.0,
      "Last 5": "1-4"
     }
    },
@@ -5258,7 +1334,7 @@
     "stats": {
      "Conference": "Am. East",
      "Model rank": 348,
-     "Overall rating (pts/100 vs avg)": -16.2,
+     "Overall rating (pts/100 vs avg)": -16.3,
      "Adj. offense (pts/100 vs avg)": -7.7,
      "Adj. defense (pts/100 vs avg)": -8.6,
      "Tempo (possessions)": 64.0,
@@ -5276,10 +1352,10 @@
     "injuries": [],
     "stats": {
      "Conference": "ACC",
-     "Model rank": 35,
-     "Overall rating (pts/100 vs avg)": 19.4,
+     "Model rank": 36,
+     "Overall rating (pts/100 vs avg)": 19.2,
      "Adj. offense (pts/100 vs avg)": 11.1,
-     "Adj. defense (pts/100 vs avg)": 8.2,
+     "Adj. defense (pts/100 vs avg)": 8.1,
      "Tempo (possessions)": 67.4,
      "Last 5": "5-0"
     }
@@ -5322,11 +1398,11 @@
     "injuries": [],
     "stats": {
      "Conference": "Big South",
-     "Model rank": 195,
+     "Model rank": 197,
      "Overall rating (pts/100 vs avg)": -2.5,
      "Adj. offense (pts/100 vs avg)": 1.5,
      "Adj. defense (pts/100 vs avg)": -4.0,
-     "Tempo (possessions)": 66.1,
+     "Tempo (possessions)": 66.0,
      "Last 5": "3-2"
     }
    },
@@ -5341,9 +1417,9 @@
     "injuries": [],
     "stats": {
      "Conference": "ACC",
-     "Model rank": 59,
+     "Model rank": 58,
      "Overall rating (pts/100 vs avg)": 14.5,
-     "Adj. offense (pts/100 vs avg)": 11.4,
+     "Adj. offense (pts/100 vs avg)": 11.5,
      "Adj. defense (pts/100 vs avg)": 3.1,
      "Tempo (possessions)": 68.1,
      "Last 5": "3-2"
@@ -5388,9 +1464,9 @@
     "stats": {
      "Conference": "CAA",
      "Model rank": 143,
-     "Overall rating (pts/100 vs avg)": 1.9,
+     "Overall rating (pts/100 vs avg)": 1.8,
      "Adj. offense (pts/100 vs avg)": 0.5,
-     "Adj. defense (pts/100 vs avg)": 1.4,
+     "Adj. defense (pts/100 vs avg)": 1.3,
      "Tempo (possessions)": 63.6,
      "Last 5": "4-1"
     }
@@ -5406,7 +1482,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Ivy",
-     "Model rank": 252,
+     "Model rank": 253,
      "Overall rating (pts/100 vs avg)": -7.2,
      "Adj. offense (pts/100 vs avg)": -5.5,
      "Adj. defense (pts/100 vs avg)": -1.7,
@@ -5456,7 +1532,7 @@
      "Overall rating (pts/100 vs avg)": -21.8,
      "Adj. offense (pts/100 vs avg)": -11.4,
      "Adj. defense (pts/100 vs avg)": -10.4,
-     "Tempo (possessions)": 63.4,
+     "Tempo (possessions)": 63.5,
      "Last 5": "0-5"
     }
    },
@@ -5471,7 +1547,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Big Ten",
-     "Model rank": 43,
+     "Model rank": 44,
      "Overall rating (pts/100 vs avg)": 17.5,
      "Adj. offense (pts/100 vs avg)": 13.4,
      "Adj. defense (pts/100 vs avg)": 4.1,
@@ -5521,7 +1597,7 @@
      "Overall rating (pts/100 vs avg)": -7.0,
      "Adj. offense (pts/100 vs avg)": -3.0,
      "Adj. defense (pts/100 vs avg)": -4.0,
-     "Tempo (possessions)": 70.6,
+     "Tempo (possessions)": 70.7,
      "Last 5": "3-2"
     }
    },
@@ -5537,7 +1613,7 @@
     "stats": {
      "Conference": "WCC",
      "Model rank": 170,
-     "Overall rating (pts/100 vs avg)": -0.9,
+     "Overall rating (pts/100 vs avg)": -1.0,
      "Adj. offense (pts/100 vs avg)": 1.1,
      "Adj. defense (pts/100 vs avg)": -2.1,
      "Tempo (possessions)": 65.1,
@@ -5605,7 +1681,7 @@
      "Overall rating (pts/100 vs avg)": 12.0,
      "Adj. offense (pts/100 vs avg)": 5.9,
      "Adj. defense (pts/100 vs avg)": 6.1,
-     "Tempo (possessions)": 64.8,
+     "Tempo (possessions)": 64.9,
      "Last 5": "4-1"
     }
    },
@@ -5649,7 +1725,7 @@
      "Conference": "MEAC",
      "Model rank": 365,
      "Overall rating (pts/100 vs avg)": -28.1,
-     "Adj. offense (pts/100 vs avg)": -17.1,
+     "Adj. offense (pts/100 vs avg)": -17.0,
      "Adj. defense (pts/100 vs avg)": -11.1,
      "Tempo (possessions)": 58.1,
      "Last 5": "0-5"
@@ -5712,7 +1788,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Big West",
-     "Model rank": 253,
+     "Model rank": 252,
      "Overall rating (pts/100 vs avg)": -7.2,
      "Adj. offense (pts/100 vs avg)": -5.8,
      "Adj. defense (pts/100 vs avg)": -1.3,
@@ -5780,8 +1856,8 @@
      "Model rank": 289,
      "Overall rating (pts/100 vs avg)": -10.1,
      "Adj. offense (pts/100 vs avg)": -5.6,
-     "Adj. defense (pts/100 vs avg)": -4.4,
-     "Tempo (possessions)": 71.7,
+     "Adj. defense (pts/100 vs avg)": -4.5,
+     "Tempo (possessions)": 71.6,
      "Last 5": "1-4"
     }
    },
@@ -5798,7 +1874,7 @@
      "Conference": "SEC",
      "Model rank": 20,
      "Overall rating (pts/100 vs avg)": 24.5,
-     "Adj. offense (pts/100 vs avg)": 12.4,
+     "Adj. offense (pts/100 vs avg)": 12.5,
      "Adj. defense (pts/100 vs avg)": 12.0,
      "Tempo (possessions)": 66.6,
      "Last 5": "5-0"
@@ -5817,7 +1893,7 @@
    },
    "model": {
     "spread": -25.9,
-    "total": 148.8,
+    "total": 148.7,
     "home_win_prob": 0.991
    },
    "notes": [
@@ -5845,8 +1921,8 @@
      "Conference": "WCC",
      "Model rank": 219,
      "Overall rating (pts/100 vs avg)": -4.4,
-     "Adj. offense (pts/100 vs avg)": -1.3,
-     "Adj. defense (pts/100 vs avg)": -3.1,
+     "Adj. offense (pts/100 vs avg)": -1.2,
+     "Adj. defense (pts/100 vs avg)": -3.2,
      "Tempo (possessions)": 72.3,
      "Last 5": "2-3"
     }
@@ -5862,9 +1938,9 @@
     "injuries": [],
     "stats": {
      "Conference": "Big West",
-     "Model rank": 263,
-     "Overall rating (pts/100 vs avg)": -7.9,
-     "Adj. offense (pts/100 vs avg)": 0.7,
+     "Model rank": 264,
+     "Overall rating (pts/100 vs avg)": -7.8,
+     "Adj. offense (pts/100 vs avg)": 0.8,
      "Adj. defense (pts/100 vs avg)": -8.6,
      "Tempo (possessions)": 63.3,
      "Last 5": "3-2"
@@ -5910,7 +1986,7 @@
      "Conference": "SWAC",
      "Model rank": 214,
      "Overall rating (pts/100 vs avg)": -4.2,
-     "Adj. offense (pts/100 vs avg)": -2.7,
+     "Adj. offense (pts/100 vs avg)": -2.6,
      "Adj. defense (pts/100 vs avg)": -1.5,
      "Tempo (possessions)": 68.4,
      "Last 5": "1-4"
@@ -5927,7 +2003,7 @@
     "injuries": [],
     "stats": {
      "Conference": "ACC",
-     "Model rank": 64,
+     "Model rank": 65,
      "Overall rating (pts/100 vs avg)": 13.5,
      "Adj. offense (pts/100 vs avg)": 9.8,
      "Adj. defense (pts/100 vs avg)": 3.6,
@@ -5973,7 +2049,7 @@
     "injuries": [],
     "stats": {
      "Conference": "MVC",
-     "Model rank": 222,
+     "Model rank": 223,
      "Overall rating (pts/100 vs avg)": -4.7,
      "Adj. offense (pts/100 vs avg)": -0.8,
      "Adj. defense (pts/100 vs avg)": -3.9,
@@ -5994,7 +2070,7 @@
      "Conference": "Big 12",
      "Model rank": 10,
      "Overall rating (pts/100 vs avg)": 26.8,
-     "Adj. offense (pts/100 vs avg)": 11.7,
+     "Adj. offense (pts/100 vs avg)": 11.6,
      "Adj. defense (pts/100 vs avg)": 15.1,
      "Tempo (possessions)": 74.5,
      "Last 5": "4-1"
@@ -6038,10 +2114,10 @@
     "injuries": [],
     "stats": {
      "Conference": "MAC",
-     "Model rank": 204,
-     "Overall rating (pts/100 vs avg)": -3.3,
-     "Adj. offense (pts/100 vs avg)": -0.6,
-     "Adj. defense (pts/100 vs avg)": -2.7,
+     "Model rank": 206,
+     "Overall rating (pts/100 vs avg)": -3.4,
+     "Adj. offense (pts/100 vs avg)": -0.5,
+     "Adj. defense (pts/100 vs avg)": -2.9,
      "Tempo (possessions)": 65.7,
      "Last 5": "2-3"
     }
@@ -6105,7 +2181,7 @@
      "Conference": "SoCon",
      "Model rank": 153,
      "Overall rating (pts/100 vs avg)": 0.9,
-     "Adj. offense (pts/100 vs avg)": 0.4,
+     "Adj. offense (pts/100 vs avg)": 0.5,
      "Adj. defense (pts/100 vs avg)": 0.4,
      "Tempo (possessions)": 68.7,
      "Last 5": "3-2"
@@ -6122,10 +2198,10 @@
     "injuries": [],
     "stats": {
      "Conference": "SoCon",
-     "Model rank": 199,
+     "Model rank": 200,
      "Overall rating (pts/100 vs avg)": -2.8,
-     "Adj. offense (pts/100 vs avg)": 3.8,
-     "Adj. defense (pts/100 vs avg)": -6.6,
+     "Adj. offense (pts/100 vs avg)": 3.9,
+     "Adj. defense (pts/100 vs avg)": -6.7,
      "Tempo (possessions)": 67.5,
      "Last 5": "2-3"
     }
@@ -6172,7 +2248,7 @@
      "Overall rating (pts/100 vs avg)": -3.4,
      "Adj. offense (pts/100 vs avg)": -0.4,
      "Adj. defense (pts/100 vs avg)": -2.9,
-     "Tempo (possessions)": 63.0,
+     "Tempo (possessions)": 62.9,
      "Last 5": "2-3"
     }
    },
@@ -6190,7 +2266,7 @@
      "Model rank": 152,
      "Overall rating (pts/100 vs avg)": 0.9,
      "Adj. offense (pts/100 vs avg)": 0.9,
-     "Adj. defense (pts/100 vs avg)": 0.1,
+     "Adj. defense (pts/100 vs avg)": 0.0,
      "Tempo (possessions)": 71.7,
      "Last 5": "5-0"
     }
@@ -6233,10 +2309,10 @@
     "injuries": [],
     "stats": {
      "Conference": "Mountain West",
-     "Model rank": 94,
+     "Model rank": 95,
      "Overall rating (pts/100 vs avg)": 8.6,
-     "Adj. offense (pts/100 vs avg)": 5.1,
-     "Adj. defense (pts/100 vs avg)": 3.5,
+     "Adj. offense (pts/100 vs avg)": 5.2,
+     "Adj. defense (pts/100 vs avg)": 3.4,
      "Tempo (possessions)": 64.5,
      "Last 5": "4-1"
     }
@@ -6252,10 +2328,10 @@
     "injuries": [],
     "stats": {
      "Conference": "WCC",
-     "Model rank": 201,
-     "Overall rating (pts/100 vs avg)": -2.9,
-     "Adj. offense (pts/100 vs avg)": -3.1,
-     "Adj. defense (pts/100 vs avg)": 0.2,
+     "Model rank": 202,
+     "Overall rating (pts/100 vs avg)": -3.0,
+     "Adj. offense (pts/100 vs avg)": -3.0,
+     "Adj. defense (pts/100 vs avg)": 0.1,
      "Tempo (possessions)": 67.4,
      "Last 5": "1-4"
     }
@@ -6298,10 +2374,10 @@
     "injuries": [],
     "stats": {
      "Conference": "CAA",
-     "Model rank": 227,
+     "Model rank": 228,
      "Overall rating (pts/100 vs avg)": -5.0,
-     "Adj. offense (pts/100 vs avg)": 1.5,
-     "Adj. defense (pts/100 vs avg)": -6.5,
+     "Adj. offense (pts/100 vs avg)": 1.6,
+     "Adj. defense (pts/100 vs avg)": -6.6,
      "Tempo (possessions)": 68.8,
      "Last 5": "3-2"
     }
@@ -6319,7 +2395,7 @@
      "Conference": "ACC",
      "Model rank": 80,
      "Overall rating (pts/100 vs avg)": 10.7,
-     "Adj. offense (pts/100 vs avg)": 5.0,
+     "Adj. offense (pts/100 vs avg)": 5.1,
      "Adj. defense (pts/100 vs avg)": 5.7,
      "Tempo (possessions)": 70.3,
      "Last 5": "4-1"
@@ -6364,10 +2440,10 @@
     "stats": {
      "Conference": "NEC",
      "Model rank": 307,
-     "Overall rating (pts/100 vs avg)": -11.2,
+     "Overall rating (pts/100 vs avg)": -11.3,
      "Adj. offense (pts/100 vs avg)": -6.1,
-     "Adj. defense (pts/100 vs avg)": -5.1,
-     "Tempo (possessions)": 67.2,
+     "Adj. defense (pts/100 vs avg)": -5.2,
+     "Tempo (possessions)": 67.3,
      "Last 5": "1-4"
     }
    },
@@ -6386,7 +2462,7 @@
      "Overall rating (pts/100 vs avg)": 17.7,
      "Adj. offense (pts/100 vs avg)": 7.7,
      "Adj. defense (pts/100 vs avg)": 10.0,
-     "Tempo (possessions)": 69.1,
+     "Tempo (possessions)": 69.2,
      "Last 5": "4-1"
     }
    },
@@ -6428,7 +2504,7 @@
     "injuries": [],
     "stats": {
      "Conference": "CAA",
-     "Model rank": 299,
+     "Model rank": 298,
      "Overall rating (pts/100 vs avg)": -10.7,
      "Adj. offense (pts/100 vs avg)": -5.8,
      "Adj. defense (pts/100 vs avg)": -4.9,
@@ -6447,7 +2523,7 @@
     "injuries": [],
     "stats": {
      "Conference": "American",
-     "Model rank": 118,
+     "Model rank": 117,
      "Overall rating (pts/100 vs avg)": 4.9,
      "Adj. offense (pts/100 vs avg)": 5.8,
      "Adj. defense (pts/100 vs avg)": -0.9,
@@ -6493,10 +2569,10 @@
     "injuries": [],
     "stats": {
      "Conference": "Sun Belt",
-     "Model rank": 264,
+     "Model rank": 265,
      "Overall rating (pts/100 vs avg)": -7.9,
      "Adj. offense (pts/100 vs avg)": -6.0,
-     "Adj. defense (pts/100 vs avg)": -2.0,
+     "Adj. defense (pts/100 vs avg)": -1.9,
      "Tempo (possessions)": 56.5,
      "Last 5": "2-3"
     }
@@ -6514,7 +2590,7 @@
      "Conference": "SEC",
      "Model rank": 27,
      "Overall rating (pts/100 vs avg)": 21.8,
-     "Adj. offense (pts/100 vs avg)": 14.6,
+     "Adj. offense (pts/100 vs avg)": 14.7,
      "Adj. defense (pts/100 vs avg)": 7.1,
      "Tempo (possessions)": 73.0,
      "Last 5": "5-0"
@@ -6558,11 +2634,11 @@
     "injuries": [],
     "stats": {
      "Conference": "Horizon",
-     "Model rank": 268,
+     "Model rank": 267,
      "Overall rating (pts/100 vs avg)": -8.3,
      "Adj. offense (pts/100 vs avg)": -0.3,
      "Adj. defense (pts/100 vs avg)": -8.0,
-     "Tempo (possessions)": 70.8,
+     "Tempo (possessions)": 70.9,
      "Last 5": "0-5"
     }
    },
@@ -6625,7 +2701,7 @@
      "Conference": "MEAC",
      "Model rank": 345,
      "Overall rating (pts/100 vs avg)": -15.9,
-     "Adj. offense (pts/100 vs avg)": -6.1,
+     "Adj. offense (pts/100 vs avg)": -6.2,
      "Adj. defense (pts/100 vs avg)": -9.8,
      "Tempo (possessions)": 66.2,
      "Last 5": "2-3"
@@ -6645,7 +2721,7 @@
      "Model rank": 233,
      "Overall rating (pts/100 vs avg)": -5.5,
      "Adj. offense (pts/100 vs avg)": -2.5,
-     "Adj. defense (pts/100 vs avg)": -3.0,
+     "Adj. defense (pts/100 vs avg)": -3.1,
      "Tempo (possessions)": 62.0,
      "Last 5": "2-3"
     }
@@ -6690,9 +2766,9 @@
      "Conference": "Big East",
      "Model rank": 69,
      "Overall rating (pts/100 vs avg)": 13.1,
-     "Adj. offense (pts/100 vs avg)": 5.7,
+     "Adj. offense (pts/100 vs avg)": 5.8,
      "Adj. defense (pts/100 vs avg)": 7.3,
-     "Tempo (possessions)": 70.1,
+     "Tempo (possessions)": 70.2,
      "Last 5": "3-2"
     }
    },
@@ -6709,8 +2785,8 @@
      "Conference": "Big East",
      "Model rank": 61,
      "Overall rating (pts/100 vs avg)": 14.0,
-     "Adj. offense (pts/100 vs avg)": 4.0,
-     "Adj. defense (pts/100 vs avg)": 10.0,
+     "Adj. offense (pts/100 vs avg)": 4.1,
+     "Adj. defense (pts/100 vs avg)": 9.9,
      "Tempo (possessions)": 68.7,
      "Last 5": "3-2"
     }
@@ -6818,7 +2894,7 @@
     "injuries": [],
     "stats": {
      "Conference": "MAC",
-     "Model rank": 274,
+     "Model rank": 273,
      "Overall rating (pts/100 vs avg)": -8.7,
      "Adj. offense (pts/100 vs avg)": -3.7,
      "Adj. defense (pts/100 vs avg)": -5.0,
@@ -6837,11 +2913,11 @@
     "injuries": [],
     "stats": {
      "Conference": "SEC",
-     "Model rank": 31,
+     "Model rank": 30,
      "Overall rating (pts/100 vs avg)": 21.2,
      "Adj. offense (pts/100 vs avg)": 13.5,
      "Adj. defense (pts/100 vs avg)": 7.7,
-     "Tempo (possessions)": 71.2,
+     "Tempo (possessions)": 71.1,
      "Last 5": "4-1"
     }
    },
@@ -6906,7 +2982,7 @@
      "Overall rating (pts/100 vs avg)": 4.9,
      "Adj. offense (pts/100 vs avg)": 5.4,
      "Adj. defense (pts/100 vs avg)": -0.5,
-     "Tempo (possessions)": 70.8,
+     "Tempo (possessions)": 70.7,
      "Last 5": "3-2"
     }
    },
@@ -6948,7 +3024,7 @@
     "injuries": [],
     "stats": {
      "Conference": "SoCon",
-     "Model rank": 135,
+     "Model rank": 134,
      "Overall rating (pts/100 vs avg)": 2.6,
      "Adj. offense (pts/100 vs avg)": 3.2,
      "Adj. defense (pts/100 vs avg)": -0.7,
@@ -7015,8 +3091,8 @@
      "Conference": "SoCon",
      "Model rank": 209,
      "Overall rating (pts/100 vs avg)": -3.4,
-     "Adj. offense (pts/100 vs avg)": 1.3,
-     "Adj. defense (pts/100 vs avg)": -4.7,
+     "Adj. offense (pts/100 vs avg)": 1.2,
+     "Adj. defense (pts/100 vs avg)": -4.6,
      "Tempo (possessions)": 68.6,
      "Last 5": "2-3"
     }
@@ -7035,8 +3111,8 @@
      "Model rank": 211,
      "Overall rating (pts/100 vs avg)": -4.0,
      "Adj. offense (pts/100 vs avg)": 0.5,
-     "Adj. defense (pts/100 vs avg)": -4.4,
-     "Tempo (possessions)": 67.8,
+     "Adj. defense (pts/100 vs avg)": -4.5,
+     "Tempo (possessions)": 67.7,
      "Last 5": "3-2"
     }
    },
@@ -7078,10 +3154,10 @@
     "injuries": [],
     "stats": {
      "Conference": "NEC",
-     "Model rank": 269,
-     "Overall rating (pts/100 vs avg)": -8.3,
+     "Model rank": 270,
+     "Overall rating (pts/100 vs avg)": -8.4,
      "Adj. offense (pts/100 vs avg)": -2.6,
-     "Adj. defense (pts/100 vs avg)": -5.7,
+     "Adj. defense (pts/100 vs avg)": -5.8,
      "Tempo (possessions)": 64.1,
      "Last 5": "3-2"
     }
@@ -7166,7 +3242,7 @@
      "Overall rating (pts/100 vs avg)": 5.1,
      "Adj. offense (pts/100 vs avg)": 5.9,
      "Adj. defense (pts/100 vs avg)": -0.7,
-     "Tempo (possessions)": 65.8,
+     "Tempo (possessions)": 65.7,
      "Last 5": "3-2"
     }
    },
@@ -7210,8 +3286,8 @@
     "stats": {
      "Conference": "American",
      "Model rank": 81,
-     "Overall rating (pts/100 vs avg)": 10.3,
-     "Adj. offense (pts/100 vs avg)": 6.5,
+     "Overall rating (pts/100 vs avg)": 10.4,
+     "Adj. offense (pts/100 vs avg)": 6.6,
      "Adj. defense (pts/100 vs avg)": 3.8,
      "Tempo (possessions)": 76.4,
      "Last 5": "3-2"
@@ -7293,7 +3369,7 @@
     "injuries": [],
     "stats": {
      "Conference": "A10",
-     "Model rank": 93,
+     "Model rank": 94,
      "Overall rating (pts/100 vs avg)": 9.2,
      "Adj. offense (pts/100 vs avg)": 3.3,
      "Adj. defense (pts/100 vs avg)": 5.9,
@@ -7340,9 +3416,9 @@
     "stats": {
      "Conference": "MEAC",
      "Model rank": 358,
-     "Overall rating (pts/100 vs avg)": -20.0,
+     "Overall rating (pts/100 vs avg)": -20.1,
      "Adj. offense (pts/100 vs avg)": -12.1,
-     "Adj. defense (pts/100 vs avg)": -7.9,
+     "Adj. defense (pts/100 vs avg)": -8.0,
      "Tempo (possessions)": 74.1,
      "Last 5": "0-5"
     }
@@ -7358,11 +3434,11 @@
     "injuries": [],
     "stats": {
      "Conference": "A10",
-     "Model rank": 56,
+     "Model rank": 55,
      "Overall rating (pts/100 vs avg)": 14.7,
      "Adj. offense (pts/100 vs avg)": 10.4,
      "Adj. defense (pts/100 vs avg)": 4.3,
-     "Tempo (possessions)": 67.9,
+     "Tempo (possessions)": 67.8,
      "Last 5": "4-1"
     }
    },
@@ -7423,7 +3499,7 @@
     "injuries": [],
     "stats": {
      "Conference": "ACC",
-     "Model rank": 165,
+     "Model rank": 164,
      "Overall rating (pts/100 vs avg)": -0.4,
      "Adj. offense (pts/100 vs avg)": -0.5,
      "Adj. defense (pts/100 vs avg)": 0.1,
@@ -7444,7 +3520,7 @@
    },
    "model": {
     "spread": -8.5,
-    "total": 162.0,
+    "total": 161.9,
     "home_win_prob": 0.781
    },
    "notes": [
@@ -7535,9 +3611,9 @@
     "stats": {
      "Conference": "Metro",
      "Model rank": 275,
-     "Overall rating (pts/100 vs avg)": -8.7,
+     "Overall rating (pts/100 vs avg)": -8.8,
      "Adj. offense (pts/100 vs avg)": -9.1,
-     "Adj. defense (pts/100 vs avg)": 0.4,
+     "Adj. defense (pts/100 vs avg)": 0.3,
      "Tempo (possessions)": 58.4,
      "Last 5": "1-4"
     }
@@ -7553,7 +3629,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Big 12",
-     "Model rank": 36,
+     "Model rank": 35,
      "Overall rating (pts/100 vs avg)": 19.3,
      "Adj. offense (pts/100 vs avg)": 8.0,
      "Adj. defense (pts/100 vs avg)": 11.3,
@@ -7600,9 +3676,9 @@
     "stats": {
      "Conference": "MVC",
      "Model rank": 138,
-     "Overall rating (pts/100 vs avg)": 2.4,
+     "Overall rating (pts/100 vs avg)": 2.3,
      "Adj. offense (pts/100 vs avg)": -0.8,
-     "Adj. defense (pts/100 vs avg)": 3.2,
+     "Adj. defense (pts/100 vs avg)": 3.1,
      "Tempo (possessions)": 71.5,
      "Last 5": "4-1"
     }
@@ -7665,10 +3741,10 @@
     "stats": {
      "Conference": "American",
      "Model rank": 132,
-     "Overall rating (pts/100 vs avg)": 2.9,
+     "Overall rating (pts/100 vs avg)": 2.8,
      "Adj. offense (pts/100 vs avg)": 4.3,
-     "Adj. defense (pts/100 vs avg)": -1.4,
-     "Tempo (possessions)": 68.5,
+     "Adj. defense (pts/100 vs avg)": -1.5,
+     "Tempo (possessions)": 68.6,
      "Last 5": "4-1"
     }
    },
@@ -7684,7 +3760,7 @@
     "stats": {
      "Conference": "Ivy",
      "Model rank": 187,
-     "Overall rating (pts/100 vs avg)": -2.0,
+     "Overall rating (pts/100 vs avg)": -2.1,
      "Adj. offense (pts/100 vs avg)": -0.3,
      "Adj. defense (pts/100 vs avg)": -1.7,
      "Tempo (possessions)": 63.9,
@@ -7729,11 +3805,11 @@
     "injuries": [],
     "stats": {
      "Conference": "Big West",
-     "Model rank": 108,
+     "Model rank": 107,
      "Overall rating (pts/100 vs avg)": 5.6,
-     "Adj. offense (pts/100 vs avg)": 4.5,
-     "Adj. defense (pts/100 vs avg)": 1.1,
-     "Tempo (possessions)": 61.0,
+     "Adj. offense (pts/100 vs avg)": 4.7,
+     "Adj. defense (pts/100 vs avg)": 0.9,
+     "Tempo (possessions)": 60.6,
      "Last 5": "4-1"
     }
    },
@@ -7748,11 +3824,11 @@
     "injuries": [],
     "stats": {
      "Conference": "Pac-12",
-     "Model rank": 228,
-     "Overall rating (pts/100 vs avg)": -5.0,
-     "Adj. offense (pts/100 vs avg)": -1.7,
-     "Adj. defense (pts/100 vs avg)": -3.3,
-     "Tempo (possessions)": 69.7,
+     "Model rank": 227,
+     "Overall rating (pts/100 vs avg)": -4.9,
+     "Adj. offense (pts/100 vs avg)": -1.4,
+     "Adj. defense (pts/100 vs avg)": -3.5,
+     "Tempo (possessions)": 69.3,
      "Last 5": "2-3"
     }
    },
@@ -7794,9 +3870,9 @@
     "injuries": [],
     "stats": {
      "Conference": "Big West",
-     "Model rank": 276,
+     "Model rank": 274,
      "Overall rating (pts/100 vs avg)": -8.7,
-     "Adj. offense (pts/100 vs avg)": -2.5,
+     "Adj. offense (pts/100 vs avg)": -2.6,
      "Adj. defense (pts/100 vs avg)": -6.2,
      "Tempo (possessions)": 69.4,
      "Last 5": "2-3"
@@ -7814,8 +3890,8 @@
     "stats": {
      "Conference": "Mountain West",
      "Model rank": 179,
-     "Overall rating (pts/100 vs avg)": -1.6,
-     "Adj. offense (pts/100 vs avg)": 4.3,
+     "Overall rating (pts/100 vs avg)": -1.5,
+     "Adj. offense (pts/100 vs avg)": 4.4,
      "Adj. defense (pts/100 vs avg)": -5.9,
      "Tempo (possessions)": 64.8,
      "Last 5": "3-2"
@@ -7845,25 +3921,25 @@
    "id": "ncaab-401911831",
    "date": "2026-12-22",
    "start": "2026-12-23T00:30Z",
-   "status": "in",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Mercer",
     "short": "Mercer",
     "abbr": "MER",
-    "record": "7-7",
-    "score": null,
+    "record": "7-8",
+    "score": 86,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "SoCon",
-     "Model rank": 191,
-     "Overall rating (pts/100 vs avg)": -2.3,
+     "Model rank": 188,
+     "Overall rating (pts/100 vs avg)": -2.1,
      "Adj. offense (pts/100 vs avg)": -1.8,
-     "Adj. defense (pts/100 vs avg)": -0.5,
-     "Tempo (possessions)": 75.5,
+     "Adj. defense (pts/100 vs avg)": -0.3,
+     "Tempo (possessions)": 76.0,
      "Last 5": "3-2"
     }
    },
@@ -7871,18 +3947,18 @@
     "name": "Tennessee Tech",
     "short": "Tennessee Tech",
     "abbr": "TNTC",
-    "record": "11-3",
-    "score": null,
+    "record": "12-3",
+    "score": 95,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "SoCon",
-     "Model rank": 107,
-     "Overall rating (pts/100 vs avg)": 5.7,
-     "Adj. offense (pts/100 vs avg)": 6.9,
+     "Model rank": 108,
+     "Overall rating (pts/100 vs avg)": 5.6,
+     "Adj. offense (pts/100 vs avg)": 6.8,
      "Adj. defense (pts/100 vs avg)": -1.2,
-     "Tempo (possessions)": 78.2,
+     "Tempo (possessions)": 78.7,
      "Last 5": "4-1"
     }
    },
@@ -7898,9 +3974,9 @@
     "away_ml_open": 630.0
    },
    "model": {
-    "spread": -12.8,
+    "spread": -12.7,
     "total": 170.6,
-    "home_win_prob": 0.877
+    "home_win_prob": 0.876
    },
    "notes": [
     "Early season: model line is 22% the market's view of these teams"
@@ -7910,23 +3986,23 @@
    "id": "ncaab-401909511",
    "date": "2026-12-22",
    "start": "2026-12-23T01:00Z",
-   "status": "in",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Canisius",
     "short": "Canisius",
     "abbr": "CAN",
-    "record": "4-9",
-    "score": null,
+    "record": "4-10",
+    "score": 44,
     "rest_days": 6,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Metro",
-     "Model rank": 360,
-     "Overall rating (pts/100 vs avg)": -21.9,
-     "Adj. offense (pts/100 vs avg)": -10.8,
+     "Model rank": 361,
+     "Overall rating (pts/100 vs avg)": -22.7,
+     "Adj. offense (pts/100 vs avg)": -11.6,
      "Adj. defense (pts/100 vs avg)": -11.1,
      "Tempo (possessions)": 64.7,
      "Last 5": "0-5"
@@ -7936,18 +4012,18 @@
     "name": "DePaul",
     "short": "DePaul",
     "abbr": "DEP",
-    "record": "8-4",
-    "score": null,
+    "record": "9-4",
+    "score": 81,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Big East",
-     "Model rank": 68,
-     "Overall rating (pts/100 vs avg)": 13.1,
+     "Model rank": 62,
+     "Overall rating (pts/100 vs avg)": 13.9,
      "Adj. offense (pts/100 vs avg)": 3.7,
-     "Adj. defense (pts/100 vs avg)": 9.4,
-     "Tempo (possessions)": 63.8,
+     "Adj. defense (pts/100 vs avg)": 10.2,
+     "Tempo (possessions)": 63.9,
      "Last 5": "2-3"
     }
    },
@@ -7964,7 +4040,7 @@
    },
    "model": {
     "spread": -30.3,
-    "total": 137.3,
+    "total": 137.2,
     "home_win_prob": 0.997
    },
    "notes": [
@@ -7975,25 +4051,25 @@
    "id": "ncaab-401911354",
    "date": "2026-12-22",
    "start": "2026-12-23T01:00Z",
-   "status": "in",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "UMBC",
     "short": "UMBC",
     "abbr": "UMBC",
-    "record": "6-8",
-    "score": null,
+    "record": "6-9",
+    "score": 54,
     "rest_days": 7,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Am. East",
-     "Model rank": 306,
-     "Overall rating (pts/100 vs avg)": -11.1,
-     "Adj. offense (pts/100 vs avg)": -8.4,
-     "Adj. defense (pts/100 vs avg)": -2.7,
-     "Tempo (possessions)": 66.8,
+     "Model rank": 321,
+     "Overall rating (pts/100 vs avg)": -12.2,
+     "Adj. offense (pts/100 vs avg)": -9.1,
+     "Adj. defense (pts/100 vs avg)": -3.2,
+     "Tempo (possessions)": 67.1,
      "Last 5": "2-3"
     }
    },
@@ -8001,18 +4077,18 @@
     "name": "Grand Canyon",
     "short": "Grand Canyon",
     "abbr": "GCU",
-    "record": "10-2",
-    "score": null,
+    "record": "11-2",
+    "score": 94,
     "rest_days": 4,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Mountain West",
-     "Model rank": 67,
-     "Overall rating (pts/100 vs avg)": 13.1,
-     "Adj. offense (pts/100 vs avg)": 6.2,
-     "Adj. defense (pts/100 vs avg)": 6.9,
-     "Tempo (possessions)": 72.0,
+     "Model rank": 59,
+     "Overall rating (pts/100 vs avg)": 14.4,
+     "Adj. offense (pts/100 vs avg)": 6.7,
+     "Adj. defense (pts/100 vs avg)": 7.7,
+     "Tempo (possessions)": 72.3,
      "Last 5": "3-2"
     }
    },
@@ -8028,9 +4104,9 @@
     "away_ml_open": 4100.0
    },
    "model": {
-    "spread": -24.7,
-    "total": 147.5,
-    "home_win_prob": 0.988
+    "spread": -24.6,
+    "total": 147.4,
+    "home_win_prob": 0.987
    },
    "notes": [
     "Early season: model line is 26% the market's view of these teams"
@@ -8040,25 +4116,25 @@
    "id": "ncaab-401918990",
    "date": "2026-12-22",
    "start": "2026-12-23T01:00Z",
-   "status": "in",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Little Rock",
     "short": "Little Rock",
     "abbr": "LR",
-    "record": "5-8",
-    "score": null,
+    "record": "5-9",
+    "score": 67,
     "rest_days": 4,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "UAC",
-     "Model rank": 272,
-     "Overall rating (pts/100 vs avg)": -8.4,
-     "Adj. offense (pts/100 vs avg)": -3.3,
-     "Adj. defense (pts/100 vs avg)": -5.1,
-     "Tempo (possessions)": 70.2,
+     "Model rank": 281,
+     "Overall rating (pts/100 vs avg)": -9.4,
+     "Adj. offense (pts/100 vs avg)": -3.8,
+     "Adj. defense (pts/100 vs avg)": -5.6,
+     "Tempo (possessions)": 70.7,
      "Last 5": "1-4"
     }
    },
@@ -8066,18 +4142,18 @@
     "name": "Memphis",
     "short": "Memphis",
     "abbr": "MEM",
-    "record": "7-5",
-    "score": null,
+    "record": "8-5",
+    "score": 102,
     "rest_days": 6,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "American",
-     "Model rank": 96,
-     "Overall rating (pts/100 vs avg)": 8.4,
-     "Adj. offense (pts/100 vs avg)": 5.1,
-     "Adj. defense (pts/100 vs avg)": 3.3,
-     "Tempo (possessions)": 74.5,
+     "Model rank": 92,
+     "Overall rating (pts/100 vs avg)": 9.5,
+     "Adj. offense (pts/100 vs avg)": 5.6,
+     "Adj. defense (pts/100 vs avg)": 4.0,
+     "Tempo (possessions)": 75.0,
      "Last 5": "1-4"
     }
    },
@@ -8094,7 +4170,7 @@
    },
    "model": {
     "spread": -19.1,
-    "total": 158.8,
+    "total": 158.7,
     "home_win_prob": 0.959
    },
    "notes": [
@@ -8105,15 +4181,15 @@
    "id": "ncaab-401919054",
    "date": "2026-12-22",
    "start": "2026-12-23T01:00Z",
-   "status": "in",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Houston Christian",
     "short": "Houston Christian",
     "abbr": "HCU",
-    "record": "9-3",
-    "score": null,
+    "record": "9-4",
+    "score": 79,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
@@ -8121,9 +4197,9 @@
      "Conference": "Southland",
      "Model rank": 196,
      "Overall rating (pts/100 vs avg)": -2.5,
-     "Adj. offense (pts/100 vs avg)": 2.3,
-     "Adj. defense (pts/100 vs avg)": -4.9,
-     "Tempo (possessions)": 64.2,
+     "Adj. offense (pts/100 vs avg)": 2.9,
+     "Adj. defense (pts/100 vs avg)": -5.5,
+     "Tempo (possessions)": 64.7,
      "Last 5": "3-2"
     }
    },
@@ -8131,8 +4207,8 @@
     "name": "TCU",
     "short": "TCU",
     "abbr": "TCU",
-    "record": "10-2",
-    "score": null,
+    "record": "11-2",
+    "score": 99,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
@@ -8140,9 +4216,9 @@
      "Conference": "Big 12",
      "Model rank": 37,
      "Overall rating (pts/100 vs avg)": 18.9,
-     "Adj. offense (pts/100 vs avg)": 10.6,
-     "Adj. defense (pts/100 vs avg)": 8.3,
-     "Tempo (possessions)": 70.3,
+     "Adj. offense (pts/100 vs avg)": 11.2,
+     "Adj. defense (pts/100 vs avg)": 7.7,
+     "Tempo (possessions)": 70.7,
      "Last 5": "5-0"
     }
    },
@@ -8158,8 +4234,8 @@
     "away_ml_open": 2700.0
    },
    "model": {
-    "spread": -20.6,
-    "total": 152.1,
+    "spread": -20.7,
+    "total": 152.2,
     "home_win_prob": 0.97
    },
    "notes": [
@@ -8170,25 +4246,25 @@
    "id": "ncaab-401919742",
    "date": "2026-12-22",
    "start": "2026-12-23T01:00Z",
-   "status": "in",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Chicago State",
     "short": "Chicago State",
     "abbr": "CHST",
-    "record": "4-10",
-    "score": null,
+    "record": "4-11",
+    "score": 48,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "NEC",
-     "Model rank": 342,
-     "Overall rating (pts/100 vs avg)": -15.8,
-     "Adj. offense (pts/100 vs avg)": -8.2,
-     "Adj. defense (pts/100 vs avg)": -7.6,
-     "Tempo (possessions)": 63.1,
+     "Model rank": 344,
+     "Overall rating (pts/100 vs avg)": -15.9,
+     "Adj. offense (pts/100 vs avg)": -8.7,
+     "Adj. defense (pts/100 vs avg)": -7.2,
+     "Tempo (possessions)": 62.2,
      "Last 5": "1-4"
     }
    },
@@ -8196,18 +4272,18 @@
     "name": "Missouri",
     "short": "Missouri",
     "abbr": "MIZ",
-    "record": "7-6",
-    "score": null,
+    "record": "8-6",
+    "score": 71,
     "rest_days": 2,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "SEC",
-     "Model rank": 51,
-     "Overall rating (pts/100 vs avg)": 15.2,
-     "Adj. offense (pts/100 vs avg)": 11.0,
-     "Adj. defense (pts/100 vs avg)": 4.2,
-     "Tempo (possessions)": 68.7,
+     "Model rank": 50,
+     "Overall rating (pts/100 vs avg)": 15.3,
+     "Adj. offense (pts/100 vs avg)": 10.6,
+     "Adj. defense (pts/100 vs avg)": 4.7,
+     "Tempo (possessions)": 67.9,
      "Last 5": "0-5"
     }
    },
@@ -8235,25 +4311,25 @@
    "id": "ncaab-401920854",
    "date": "2026-12-22",
    "start": "2026-12-23T01:00Z",
-   "status": "in",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "St. Thomas",
     "short": "St. Thomas",
     "abbr": "STMN",
-    "record": "9-7",
-    "score": null,
+    "record": "9-8",
+    "score": 59,
     "rest_days": 7,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Summit",
-     "Model rank": 125,
-     "Overall rating (pts/100 vs avg)": 3.3,
-     "Adj. offense (pts/100 vs avg)": 8.5,
+     "Model rank": 131,
+     "Overall rating (pts/100 vs avg)": 3.0,
+     "Adj. offense (pts/100 vs avg)": 8.1,
      "Adj. defense (pts/100 vs avg)": -5.2,
-     "Tempo (possessions)": 65.3,
+     "Tempo (possessions)": 65.0,
      "Last 5": "4-1"
     }
    },
@@ -8261,18 +4337,18 @@
     "name": "Stanford",
     "short": "Stanford",
     "abbr": "STAN",
-    "record": "9-4",
-    "score": null,
+    "record": "10-4",
+    "score": 72,
     "rest_days": 4,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "ACC",
-     "Model rank": 91,
-     "Overall rating (pts/100 vs avg)": 9.3,
-     "Adj. offense (pts/100 vs avg)": 3.1,
-     "Adj. defense (pts/100 vs avg)": 6.3,
-     "Tempo (possessions)": 63.9,
+     "Model rank": 88,
+     "Overall rating (pts/100 vs avg)": 9.7,
+     "Adj. offense (pts/100 vs avg)": 3.0,
+     "Adj. defense (pts/100 vs avg)": 6.7,
+     "Tempo (possessions)": 63.5,
      "Last 5": "4-1"
     }
    },
@@ -8290,7 +4366,7 @@
    "model": {
     "spread": -8.9,
     "total": 145.7,
-    "home_win_prob": 0.79
+    "home_win_prob": 0.792
    },
    "notes": [
     "Early season: model line is 24% the market's view of these teams"
@@ -8300,25 +4376,25 @@
    "id": "ncaab-401920898",
    "date": "2026-12-22",
    "start": "2026-12-23T01:00Z",
-   "status": "in",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Purdue Fort Wayne",
     "short": "Purdue Fort Wayne",
     "abbr": "PFW",
-    "record": "7-6",
-    "score": null,
+    "record": "7-7",
+    "score": 40,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Horizon",
-     "Model rank": 280,
-     "Overall rating (pts/100 vs avg)": -9.0,
-     "Adj. offense (pts/100 vs avg)": -0.8,
-     "Adj. defense (pts/100 vs avg)": -8.2,
-     "Tempo (possessions)": 63.9,
+     "Model rank": 283,
+     "Overall rating (pts/100 vs avg)": -9.6,
+     "Adj. offense (pts/100 vs avg)": -2.5,
+     "Adj. defense (pts/100 vs avg)": -7.1,
+     "Tempo (possessions)": 64.1,
      "Last 5": "1-4"
     }
    },
@@ -8326,18 +4402,18 @@
     "name": "Wisconsin",
     "short": "Wisconsin",
     "abbr": "WIS",
-    "record": "7-5",
-    "score": null,
+    "record": "8-5",
+    "score": 71,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Big Ten",
-     "Model rank": 48,
-     "Overall rating (pts/100 vs avg)": 15.6,
-     "Adj. offense (pts/100 vs avg)": 5.5,
-     "Adj. defense (pts/100 vs avg)": 10.2,
-     "Tempo (possessions)": 69.8,
+     "Model rank": 45,
+     "Overall rating (pts/100 vs avg)": 16.3,
+     "Adj. offense (pts/100 vs avg)": 4.3,
+     "Adj. defense (pts/100 vs avg)": 12.0,
+     "Tempo (possessions)": 70.0,
      "Last 5": "2-3"
     }
    },
@@ -8354,7 +4430,7 @@
    },
    "model": {
     "spread": -22.8,
-    "total": 145.8,
+    "total": 145.7,
     "home_win_prob": 0.981
    },
    "notes": [
@@ -8365,15 +4441,15 @@
    "id": "ncaab-401929402",
    "date": "2026-12-22",
    "start": "2026-12-23T01:00Z",
-   "status": "in",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Central Baptist",
     "short": "Central Baptist",
     "abbr": "CNTB",
-    "record": "0-1",
-    "score": null,
+    "record": "0-2",
+    "score": 57,
     "rest_days": 7,
     "b2b": false,
     "injuries": [],
@@ -8385,18 +4461,18 @@
     "name": "Oral Roberts",
     "short": "Oral Roberts",
     "abbr": "ORU",
-    "record": "6-6",
-    "score": null,
+    "record": "7-6",
+    "score": 105,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Summit",
-     "Model rank": 224,
-     "Overall rating (pts/100 vs avg)": -4.8,
+     "Model rank": 221,
+     "Overall rating (pts/100 vs avg)": -4.6,
      "Adj. offense (pts/100 vs avg)": -1.3,
-     "Adj. defense (pts/100 vs avg)": -3.5,
-     "Tempo (possessions)": 66.6,
+     "Adj. defense (pts/100 vs avg)": -3.3,
+     "Tempo (possessions)": 67.2,
      "Last 5": "2-3"
     }
    },
@@ -8412,25 +4488,25 @@
    "id": "ncaab-401906813",
    "date": "2026-12-22",
    "start": "2026-12-23T01:30Z",
-   "status": "in",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Oklahoma",
     "short": "Oklahoma",
     "abbr": "OU",
-    "record": "8-4",
-    "score": null,
+    "record": "8-5",
+    "score": 51,
     "rest_days": 5,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "SEC",
-     "Model rank": 52,
-     "Overall rating (pts/100 vs avg)": 15.1,
-     "Adj. offense (pts/100 vs avg)": 9.6,
-     "Adj. defense (pts/100 vs avg)": 5.4,
-     "Tempo (possessions)": 65.3,
+     "Model rank": 64,
+     "Overall rating (pts/100 vs avg)": 13.6,
+     "Adj. offense (pts/100 vs avg)": 8.4,
+     "Adj. defense (pts/100 vs avg)": 5.2,
+     "Tempo (possessions)": 64.5,
      "Last 5": "3-2"
     }
    },
@@ -8438,18 +4514,18 @@
     "name": "SMU",
     "short": "SMU",
     "abbr": "SMU",
-    "record": "11-2",
-    "score": null,
+    "record": "12-2",
+    "score": 73,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "ACC",
-     "Model rank": 55,
-     "Overall rating (pts/100 vs avg)": 14.8,
-     "Adj. offense (pts/100 vs avg)": 10.7,
-     "Adj. defense (pts/100 vs avg)": 4.1,
-     "Tempo (possessions)": 70.8,
+     "Model rank": 46,
+     "Overall rating (pts/100 vs avg)": 16.2,
+     "Adj. offense (pts/100 vs avg)": 10.8,
+     "Adj. defense (pts/100 vs avg)": 5.4,
+     "Tempo (possessions)": 70.1,
      "Last 5": "5-0"
     }
    },
@@ -8465,9 +4541,9 @@
     "away_ml_open": 129.0
    },
    "model": {
-    "spread": -3.8,
+    "spread": -3.7,
     "total": 152.4,
-    "home_win_prob": 0.633
+    "home_win_prob": 0.632
    },
    "notes": [
     "Early season: model line is 26% the market's view of these teams"
@@ -8477,25 +4553,25 @@
    "id": "ncaab-401920574",
    "date": "2026-12-22",
    "start": "2026-12-23T01:30Z",
-   "status": "in",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Creighton",
     "short": "Creighton",
     "abbr": "CREI",
-    "record": "10-3",
-    "score": null,
+    "record": "10-4",
+    "score": 65,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Big East",
-     "Model rank": 49,
-     "Overall rating (pts/100 vs avg)": 15.2,
-     "Adj. offense (pts/100 vs avg)": 10.1,
-     "Adj. defense (pts/100 vs avg)": 5.1,
-     "Tempo (possessions)": 70.3,
+     "Model rank": 52,
+     "Overall rating (pts/100 vs avg)": 15.0,
+     "Adj. offense (pts/100 vs avg)": 9.1,
+     "Adj. defense (pts/100 vs avg)": 6.0,
+     "Tempo (possessions)": 70.5,
      "Last 5": "3-2"
     }
    },
@@ -8503,18 +4579,18 @@
     "name": "Xavier",
     "short": "Xavier",
     "abbr": "XAV",
-    "record": "9-4",
-    "score": null,
+    "record": "10-4",
+    "score": 71,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Big East",
-     "Model rank": 72,
-     "Overall rating (pts/100 vs avg)": 12.8,
-     "Adj. offense (pts/100 vs avg)": 6.9,
-     "Adj. defense (pts/100 vs avg)": 5.8,
-     "Tempo (possessions)": 73.2,
+     "Model rank": 70,
+     "Overall rating (pts/100 vs avg)": 12.9,
+     "Adj. offense (pts/100 vs avg)": 6.1,
+     "Adj. defense (pts/100 vs avg)": 6.8,
+     "Tempo (possessions)": 73.4,
      "Last 5": "3-2"
     }
    },
@@ -8530,9 +4606,9 @@
     "away_ml_open": 157.0
    },
    "model": {
-    "spread": -3.3,
+    "spread": -3.2,
     "total": 158.1,
-    "home_win_prob": 0.617
+    "home_win_prob": 0.616
    },
    "notes": [
     "Early season: model line is 24% the market's view of these teams"
@@ -8542,25 +4618,25 @@
    "id": "ncaab-401920804",
    "date": "2026-12-22",
    "start": "2026-12-23T01:30Z",
-   "status": "in",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Lehigh",
     "short": "Lehigh",
     "abbr": "LEH",
-    "record": "6-6",
-    "score": null,
+    "record": "6-7",
+    "score": 59,
     "rest_days": 2,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Patriot",
-     "Model rank": 265,
-     "Overall rating (pts/100 vs avg)": -8.0,
-     "Adj. offense (pts/100 vs avg)": -3.6,
-     "Adj. defense (pts/100 vs avg)": -4.4,
-     "Tempo (possessions)": 67.7,
+     "Model rank": 269,
+     "Overall rating (pts/100 vs avg)": -8.3,
+     "Adj. offense (pts/100 vs avg)": -4.1,
+     "Adj. defense (pts/100 vs avg)": -4.3,
+     "Tempo (possessions)": 68.0,
      "Last 5": "2-3"
     }
    },
@@ -8568,18 +4644,18 @@
     "name": "Auburn",
     "short": "Auburn",
     "abbr": "AUB",
-    "record": "8-4",
-    "score": null,
+    "record": "9-4",
+    "score": 90,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "SEC",
-     "Model rank": 29,
-     "Overall rating (pts/100 vs avg)": 21.5,
+     "Model rank": 26,
+     "Overall rating (pts/100 vs avg)": 21.9,
      "Adj. offense (pts/100 vs avg)": 11.1,
-     "Adj. defense (pts/100 vs avg)": 10.4,
-     "Tempo (possessions)": 70.1,
+     "Adj. defense (pts/100 vs avg)": 10.8,
+     "Tempo (possessions)": 70.4,
      "Last 5": "4-1"
     }
    },
@@ -8595,9 +4671,9 @@
     "away_ml_open": 6200.0
    },
    "model": {
-    "spread": -27.3,
+    "spread": -27.4,
     "total": 148.7,
-    "home_win_prob": 0.993
+    "home_win_prob": 0.994
    },
    "notes": [
     "Early season: model line is 26% the market's view of these teams"
@@ -8607,15 +4683,15 @@
    "id": "ncaab-401929446",
    "date": "2026-12-22",
    "start": "2026-12-23T01:30Z",
-   "status": "in",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Crowley's Ridge",
     "short": "Crowley's Ridge",
     "abbr": "CRC",
-    "record": null,
-    "score": null,
+    "record": "0-1",
+    "score": 50,
     "rest_days": 7,
     "b2b": false,
     "injuries": [],
@@ -8625,18 +4701,18 @@
     "name": "Arkansas State",
     "short": "Arkansas State",
     "abbr": "ARST",
-    "record": "11-3",
-    "score": null,
+    "record": "12-3",
+    "score": 101,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Sun Belt",
      "Model rank": 142,
-     "Overall rating (pts/100 vs avg)": 2.0,
-     "Adj. offense (pts/100 vs avg)": 0.3,
-     "Adj. defense (pts/100 vs avg)": 1.7,
-     "Tempo (possessions)": 83.1,
+     "Overall rating (pts/100 vs avg)": 1.9,
+     "Adj. offense (pts/100 vs avg)": -0.1,
+     "Adj. defense (pts/100 vs avg)": 2.1,
+     "Tempo (possessions)": 83.0,
      "Last 5": "4-1"
     }
    },
@@ -8652,25 +4728,25 @@
    "id": "ncaab-401917585",
    "date": "2026-12-22",
    "start": "2026-12-23T02:00Z",
-   "status": "in",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Harvard",
     "short": "Harvard",
     "abbr": "HARV",
-    "record": "3-9",
-    "score": null,
+    "record": "3-10",
+    "score": 72,
     "rest_days": 2,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Ivy",
-     "Model rank": 241,
-     "Overall rating (pts/100 vs avg)": -6.2,
-     "Adj. offense (pts/100 vs avg)": -4.9,
-     "Adj. defense (pts/100 vs avg)": -1.4,
-     "Tempo (possessions)": 58.6,
+     "Model rank": 238,
+     "Overall rating (pts/100 vs avg)": -6.0,
+     "Adj. offense (pts/100 vs avg)": -4.4,
+     "Adj. defense (pts/100 vs avg)": -1.6,
+     "Tempo (possessions)": 59.1,
      "Last 5": "0-5"
     }
    },
@@ -8678,18 +4754,18 @@
     "name": "Saint Mary's",
     "short": "Saint Mary's",
     "abbr": "SMC",
-    "record": "10-4",
-    "score": null,
+    "record": "11-4",
+    "score": 87,
     "rest_days": 4,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "WCC",
-     "Model rank": 63,
-     "Overall rating (pts/100 vs avg)": 13.6,
-     "Adj. offense (pts/100 vs avg)": 11.2,
-     "Adj. defense (pts/100 vs avg)": 2.4,
-     "Tempo (possessions)": 67.7,
+     "Model rank": 67,
+     "Overall rating (pts/100 vs avg)": 13.4,
+     "Adj. offense (pts/100 vs avg)": 11.4,
+     "Adj. defense (pts/100 vs avg)": 2.0,
+     "Tempo (possessions)": 68.2,
      "Last 5": "3-2"
     }
    },
@@ -8705,9 +4781,9 @@
     "away_ml_open": 1520.0
    },
    "model": {
-    "spread": -18.9,
+    "spread": -19.0,
     "total": 141.2,
-    "home_win_prob": 0.957
+    "home_win_prob": 0.958
    },
    "notes": [
     "Early season: model line is 26% the market's view of these teams"
@@ -8717,25 +4793,25 @@
    "id": "ncaab-401921745",
    "date": "2026-12-22",
    "start": "2026-12-23T02:00Z",
-   "status": "in",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "La Salle",
     "short": "La Salle",
     "abbr": "LAS",
-    "record": "8-5",
-    "score": null,
+    "record": "8-6",
+    "score": 49,
     "rest_days": 4,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "A10",
-     "Model rank": 238,
-     "Overall rating (pts/100 vs avg)": -6.0,
-     "Adj. offense (pts/100 vs avg)": -4.4,
-     "Adj. defense (pts/100 vs avg)": -1.6,
-     "Tempo (possessions)": 70.9,
+     "Model rank": 243,
+     "Overall rating (pts/100 vs avg)": -6.5,
+     "Adj. offense (pts/100 vs avg)": -5.0,
+     "Adj. defense (pts/100 vs avg)": -1.4,
+     "Tempo (possessions)": 70.1,
      "Last 5": "4-1"
     }
    },
@@ -8743,18 +4819,18 @@
     "name": "BYU",
     "short": "BYU",
     "abbr": "BYU",
-    "record": "10-3",
-    "score": null,
+    "record": "11-3",
+    "score": 78,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Big 12",
      "Model rank": 21,
-     "Overall rating (pts/100 vs avg)": 23.9,
-     "Adj. offense (pts/100 vs avg)": 14.8,
-     "Adj. defense (pts/100 vs avg)": 9.1,
-     "Tempo (possessions)": 72.5,
+     "Overall rating (pts/100 vs avg)": 24.4,
+     "Adj. offense (pts/100 vs avg)": 14.7,
+     "Adj. defense (pts/100 vs avg)": 9.7,
+     "Tempo (possessions)": 71.6,
      "Last 5": "3-2"
     }
    },
@@ -8782,25 +4858,25 @@
    "id": "ncaab-401921762",
    "date": "2026-12-22",
    "start": "2026-12-23T02:00Z",
-   "status": "in",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Southern Utah",
     "short": "Southern Utah",
     "abbr": "SUU",
-    "record": "3-10",
-    "score": null,
+    "record": "3-11",
+    "score": 58,
     "rest_days": 7,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Big Sky",
-     "Model rank": 278,
+     "Model rank": 276,
      "Overall rating (pts/100 vs avg)": -8.8,
-     "Adj. offense (pts/100 vs avg)": -2.7,
-     "Adj. defense (pts/100 vs avg)": -6.1,
-     "Tempo (possessions)": 71.2,
+     "Adj. offense (pts/100 vs avg)": -3.2,
+     "Adj. defense (pts/100 vs avg)": -5.7,
+     "Tempo (possessions)": 70.6,
      "Last 5": "0-5"
     }
    },
@@ -8808,18 +4884,18 @@
     "name": "Utah",
     "short": "Utah",
     "abbr": "UTAH",
-    "record": "6-6",
-    "score": null,
+    "record": "7-6",
+    "score": 68,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Big 12",
-     "Model rank": 167,
+     "Model rank": 165,
      "Overall rating (pts/100 vs avg)": -0.7,
-     "Adj. offense (pts/100 vs avg)": 1.1,
-     "Adj. defense (pts/100 vs avg)": -1.9,
-     "Tempo (possessions)": 65.2,
+     "Adj. offense (pts/100 vs avg)": 0.7,
+     "Adj. defense (pts/100 vs avg)": -1.4,
+     "Tempo (possessions)": 64.6,
      "Last 5": "3-2"
     }
    },
@@ -8835,9 +4911,9 @@
     "away_ml_open": 880.0
    },
    "model": {
-    "spread": -10.7,
+    "spread": -10.8,
     "total": 150.1,
-    "home_win_prob": 0.836
+    "home_win_prob": 0.837
    },
    "notes": [
     "Early season: model line is 26% the market's view of these teams"
@@ -8847,25 +4923,25 @@
    "id": "ncaab-401922520",
    "date": "2026-12-22",
    "start": "2026-12-23T02:00Z",
-   "status": "in",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Evansville",
     "short": "Evansville",
     "abbr": "EVAN",
-    "record": "7-5",
-    "score": null,
+    "record": "7-6",
+    "score": 75,
     "rest_days": 7,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "MVC",
-     "Model rank": 262,
-     "Overall rating (pts/100 vs avg)": -7.8,
+     "Model rank": 256,
+     "Overall rating (pts/100 vs avg)": -7.4,
      "Adj. offense (pts/100 vs avg)": -1.6,
-     "Adj. defense (pts/100 vs avg)": -6.2,
-     "Tempo (possessions)": 65.7,
+     "Adj. defense (pts/100 vs avg)": -5.7,
+     "Tempo (possessions)": 66.5,
      "Last 5": "4-1"
     }
    },
@@ -8873,18 +4949,18 @@
     "name": "Valparaiso",
     "short": "Valparaiso",
     "abbr": "VAL",
-    "record": "8-4",
-    "score": null,
+    "record": "9-4",
+    "score": 82,
     "rest_days": 4,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "MVC",
-     "Model rank": 133,
-     "Overall rating (pts/100 vs avg)": 2.7,
-     "Adj. offense (pts/100 vs avg)": -0.1,
+     "Model rank": 139,
+     "Overall rating (pts/100 vs avg)": 2.3,
+     "Adj. offense (pts/100 vs avg)": -0.5,
      "Adj. defense (pts/100 vs avg)": 2.8,
-     "Tempo (possessions)": 71.5,
+     "Tempo (possessions)": 72.2,
      "Last 5": "3-2"
     }
    },
@@ -8912,24 +4988,24 @@
    "id": "ncaab-401911529",
    "date": "2026-12-22",
    "start": "2026-12-23T03:00Z",
-   "status": "pre",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "UC Davis",
     "short": "UC Davis",
     "abbr": "UCD",
-    "record": "8-4",
-    "score": null,
+    "record": "8-5",
+    "score": 71,
     "rest_days": 5,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Mountain West",
-     "Model rank": 216,
+     "Model rank": 217,
      "Overall rating (pts/100 vs avg)": -4.4,
-     "Adj. offense (pts/100 vs avg)": -3.4,
-     "Adj. defense (pts/100 vs avg)": -0.9,
+     "Adj. offense (pts/100 vs avg)": -2.8,
+     "Adj. defense (pts/100 vs avg)": -1.6,
      "Tempo (possessions)": 67.4,
      "Last 5": "3-2"
     }
@@ -8938,8 +5014,8 @@
     "name": "Seattle U",
     "short": "Seattle U",
     "abbr": "SEA",
-    "record": "10-3",
-    "score": null,
+    "record": "11-3",
+    "score": 85,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
@@ -8947,8 +5023,8 @@
      "Conference": "WCC",
      "Model rank": 87,
      "Overall rating (pts/100 vs avg)": 9.9,
-     "Adj. offense (pts/100 vs avg)": 1.9,
-     "Adj. defense (pts/100 vs avg)": 8.0,
+     "Adj. offense (pts/100 vs avg)": 2.6,
+     "Adj. defense (pts/100 vs avg)": 7.2,
      "Tempo (possessions)": 65.0,
      "Last 5": "5-0"
     }
@@ -8959,15 +5035,15 @@
     "spread_open": -15.5,
     "total": 141.5,
     "total_open": 140.5,
-    "home_ml": -1600.0,
-    "away_ml": 1020.0,
+    "home_ml": -1900.0,
+    "away_ml": 1160.0,
     "home_ml_open": -1420.0,
     "away_ml_open": 930.0
    },
    "model": {
     "spread": -14.5,
     "total": 139.0,
-    "home_win_prob": 0.907
+    "home_win_prob": 0.906
    },
    "notes": [
     "Early season: model line is 26% the market's view of these teams"
@@ -8977,25 +5053,25 @@
    "id": "ncaab-401917586",
    "date": "2026-12-22",
    "start": "2026-12-23T03:00Z",
-   "status": "pre",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Pacific",
     "short": "Pacific",
     "abbr": "PAC",
-    "record": "9-5",
-    "score": null,
+    "record": "10-5",
+    "score": 83,
     "rest_days": 4,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "WCC",
-     "Model rank": 131,
-     "Overall rating (pts/100 vs avg)": 2.9,
-     "Adj. offense (pts/100 vs avg)": -2.2,
-     "Adj. defense (pts/100 vs avg)": 5.1,
-     "Tempo (possessions)": 64.5,
+     "Model rank": 127,
+     "Overall rating (pts/100 vs avg)": 3.1,
+     "Adj. offense (pts/100 vs avg)": -2.1,
+     "Adj. defense (pts/100 vs avg)": 5.2,
+     "Tempo (possessions)": 65.2,
      "Last 5": "2-3"
     }
    },
@@ -9003,18 +5079,18 @@
     "name": "Sacramento State",
     "short": "Sacramento State",
     "abbr": "SAC",
-    "record": "3-7",
-    "score": null,
+    "record": "3-8",
+    "score": 75,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Big West",
-     "Model rank": 277,
-     "Overall rating (pts/100 vs avg)": -8.8,
-     "Adj. offense (pts/100 vs avg)": -5.2,
-     "Adj. defense (pts/100 vs avg)": -3.6,
-     "Tempo (possessions)": 73.5,
+     "Model rank": 278,
+     "Overall rating (pts/100 vs avg)": -9.0,
+     "Adj. offense (pts/100 vs avg)": -5.4,
+     "Adj. defense (pts/100 vs avg)": -3.7,
+     "Tempo (possessions)": 74.3,
      "Last 5": "2-3"
     }
    },
@@ -9022,7 +5098,7 @@
     "book": "Draft Kings",
     "spread": 1.5,
     "spread_open": 1.5,
-    "total": 146.5,
+    "total": 148.5,
     "total_open": 143.5,
     "home_ml": -101.0,
     "away_ml": -119.0,
@@ -9042,25 +5118,25 @@
    "id": "ncaab-401920127",
    "date": "2026-12-22",
    "start": "2026-12-23T03:00Z",
-   "status": "pre",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Cal Poly",
     "short": "Cal Poly",
     "abbr": "CP",
-    "record": "3-7",
-    "score": null,
+    "record": "3-8",
+    "score": 89,
     "rest_days": 7,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Big West",
-     "Model rank": 271,
-     "Overall rating (pts/100 vs avg)": -8.4,
-     "Adj. offense (pts/100 vs avg)": -1.7,
-     "Adj. defense (pts/100 vs avg)": -6.7,
-     "Tempo (possessions)": 74.4,
+     "Model rank": 257,
+     "Overall rating (pts/100 vs avg)": -7.4,
+     "Adj. offense (pts/100 vs avg)": -0.2,
+     "Adj. defense (pts/100 vs avg)": -7.2,
+     "Tempo (possessions)": 74.1,
      "Last 5": "1-4"
     }
    },
@@ -9068,18 +5144,18 @@
     "name": "UNLV",
     "short": "UNLV",
     "abbr": "UNLV",
-    "record": "6-6",
-    "score": null,
+    "record": "7-6",
+    "score": 92,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Mountain West",
-     "Model rank": 117,
-     "Overall rating (pts/100 vs avg)": 4.9,
-     "Adj. offense (pts/100 vs avg)": 2.1,
-     "Adj. defense (pts/100 vs avg)": 2.8,
-     "Tempo (possessions)": 72.9,
+     "Model rank": 121,
+     "Overall rating (pts/100 vs avg)": 4.2,
+     "Adj. offense (pts/100 vs avg)": 2.9,
+     "Adj. defense (pts/100 vs avg)": 1.4,
+     "Tempo (possessions)": 72.6,
      "Last 5": "2-3"
     }
    },
@@ -9095,9 +5171,9 @@
     "away_ml_open": 487.0
    },
    "model": {
-    "spread": -14.9,
-    "total": 161.2,
-    "home_win_prob": 0.912
+    "spread": -14.8,
+    "total": 161.1,
+    "home_win_prob": 0.911
    },
    "notes": [
     "Early season: model line is 30% the market's view of these teams"
@@ -9107,25 +5183,25 @@
    "id": "ncaab-401920303",
    "date": "2026-12-22",
    "start": "2026-12-23T03:00Z",
-   "status": "pre",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "North Dakota State",
     "short": "North Dakota State",
     "abbr": "NDSU",
-    "record": "5-11",
-    "score": null,
+    "record": "5-12",
+    "score": 74,
     "rest_days": 2,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Summit",
-     "Model rank": 240,
-     "Overall rating (pts/100 vs avg)": -6.2,
-     "Adj. offense (pts/100 vs avg)": 1.9,
-     "Adj. defense (pts/100 vs avg)": -8.0,
-     "Tempo (possessions)": 68.2,
+     "Model rank": 246,
+     "Overall rating (pts/100 vs avg)": -6.8,
+     "Adj. offense (pts/100 vs avg)": 1.8,
+     "Adj. defense (pts/100 vs avg)": -8.6,
+     "Tempo (possessions)": 67.7,
      "Last 5": "2-3"
     }
    },
@@ -9133,36 +5209,36 @@
     "name": "Cal State Northridge",
     "short": "Cal State Northridge",
     "abbr": "CSUN",
-    "record": "6-5",
-    "score": null,
+    "record": "7-5",
+    "score": 90,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Big West",
-     "Model rank": 202,
-     "Overall rating (pts/100 vs avg)": -3.2,
-     "Adj. offense (pts/100 vs avg)": -1.7,
-     "Adj. defense (pts/100 vs avg)": -1.5,
-     "Tempo (possessions)": 80.7,
+     "Model rank": 193,
+     "Overall rating (pts/100 vs avg)": -2.4,
+     "Adj. offense (pts/100 vs avg)": -1.1,
+     "Adj. defense (pts/100 vs avg)": -1.3,
+     "Tempo (possessions)": 80.2,
      "Last 5": "4-1"
     }
    },
    "lines": {
     "book": "Draft Kings",
-    "spread": -5.5,
+    "spread": -6.5,
     "spread_open": -7.5,
     "total": 165.5,
     "total_open": 167.5,
-    "home_ml": -256.0,
-    "away_ml": 208.0,
+    "home_ml": -268.0,
+    "away_ml": 218.0,
     "home_ml_open": -277.0,
     "away_ml_open": 224.0
    },
    "model": {
-    "spread": -7.4,
+    "spread": -7.5,
     "total": 165.0,
-    "home_win_prob": 0.751
+    "home_win_prob": 0.753
    },
    "notes": [
     "Early season: model line is 28% the market's view of these teams"
@@ -9172,24 +5248,24 @@
    "id": "ncaab-401920725",
    "date": "2026-12-22",
    "start": "2026-12-23T03:00Z",
-   "status": "pre",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": true,
    "away": {
     "name": "Washington State",
     "short": "Washington State",
     "abbr": "WSU",
-    "record": "5-9",
-    "score": null,
+    "record": "6-9",
+    "score": 65,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Pac-12",
-     "Model rank": 186,
-     "Overall rating (pts/100 vs avg)": -2.0,
-     "Adj. offense (pts/100 vs avg)": 2.2,
-     "Adj. defense (pts/100 vs avg)": -4.2,
+     "Model rank": 185,
+     "Overall rating (pts/100 vs avg)": -1.9,
+     "Adj. offense (pts/100 vs avg)": 1.0,
+     "Adj. defense (pts/100 vs avg)": -3.0,
      "Tempo (possessions)": 66.8,
      "Last 5": "1-4"
     }
@@ -9198,24 +5274,24 @@
     "name": "Eastern Washington",
     "short": "Eastern Washington",
     "abbr": "EWU",
-    "record": "5-8",
-    "score": null,
+    "record": "5-9",
+    "score": 59,
     "rest_days": 5,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Big Sky",
-     "Model rank": 266,
-     "Overall rating (pts/100 vs avg)": -8.2,
-     "Adj. offense (pts/100 vs avg)": 0.3,
-     "Adj. defense (pts/100 vs avg)": -8.5,
-     "Tempo (possessions)": 67.9,
+     "Model rank": 268,
+     "Overall rating (pts/100 vs avg)": -8.3,
+     "Adj. offense (pts/100 vs avg)": -0.9,
+     "Adj. defense (pts/100 vs avg)": -7.5,
+     "Tempo (possessions)": 68.0,
      "Last 5": "3-2"
     }
    },
    "lines": {
     "book": "Draft Kings",
-    "spread": 5.5,
+    "spread": 4.5,
     "spread_open": 5.5,
     "total": 149.5,
     "total_open": 152.5,
@@ -9226,7 +5302,7 @@
    },
    "model": {
     "spread": 4.6,
-    "total": 154.4,
+    "total": 154.5,
     "home_win_prob": 0.337
    },
    "notes": [
@@ -9238,25 +5314,25 @@
    "id": "ncaab-401926775",
    "date": "2026-12-22",
    "start": "2026-12-23T03:00Z",
-   "status": "pre",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Western Michigan",
     "short": "Western Michigan",
     "abbr": "WMU",
-    "record": "9-3",
-    "score": null,
+    "record": "9-4",
+    "score": 62,
     "rest_days": 4,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "MAC",
      "Model rank": 168,
-     "Overall rating (pts/100 vs avg)": -0.8,
-     "Adj. offense (pts/100 vs avg)": -0.0,
+     "Overall rating (pts/100 vs avg)": -0.9,
+     "Adj. offense (pts/100 vs avg)": -0.1,
      "Adj. defense (pts/100 vs avg)": -0.8,
-     "Tempo (possessions)": 66.2,
+     "Tempo (possessions)": 66.1,
      "Last 5": "3-2"
     }
    },
@@ -9264,18 +5340,18 @@
     "name": "USC",
     "short": "USC",
     "abbr": "USC",
-    "record": "12-1",
-    "score": null,
+    "record": "13-1",
+    "score": 82,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Big Ten",
-     "Model rank": 28,
+     "Model rank": 29,
      "Overall rating (pts/100 vs avg)": 21.7,
-     "Adj. offense (pts/100 vs avg)": 10.5,
-     "Adj. defense (pts/100 vs avg)": 11.2,
-     "Tempo (possessions)": 71.3,
+     "Adj. offense (pts/100 vs avg)": 10.4,
+     "Adj. defense (pts/100 vs avg)": 11.3,
+     "Tempo (possessions)": 71.2,
      "Last 5": "5-0"
     }
    },
@@ -9303,24 +5379,24 @@
    "id": "ncaab-401925666",
    "date": "2026-12-22",
    "start": "2026-12-23T04:59Z",
-   "status": "pre",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Alabama State",
     "short": "Alabama State",
     "abbr": "ALST",
-    "record": "4-9",
-    "score": null,
+    "record": "4-10",
+    "score": 67,
     "rest_days": 4,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "SWAC",
-     "Model rank": 361,
-     "Overall rating (pts/100 vs avg)": -23.0,
-     "Adj. offense (pts/100 vs avg)": -11.5,
-     "Adj. defense (pts/100 vs avg)": -11.5,
+     "Model rank": 360,
+     "Overall rating (pts/100 vs avg)": -22.5,
+     "Adj. offense (pts/100 vs avg)": -11.1,
+     "Adj. defense (pts/100 vs avg)": -11.4,
      "Tempo (possessions)": 64.6,
      "Last 5": "1-4"
     }
@@ -9329,17 +5405,17 @@
     "name": "Hawai'i",
     "short": "Hawai'i",
     "abbr": "HAW",
-    "record": "7-4",
-    "score": null,
+    "record": "8-4",
+    "score": 79,
     "rest_days": 2,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "Mountain West",
-     "Model rank": 164,
-     "Overall rating (pts/100 vs avg)": -0.3,
-     "Adj. offense (pts/100 vs avg)": -1.6,
-     "Adj. defense (pts/100 vs avg)": 1.3,
+     "Model rank": 169,
+     "Overall rating (pts/100 vs avg)": -0.9,
+     "Adj. offense (pts/100 vs avg)": -1.7,
+     "Adj. defense (pts/100 vs avg)": 0.8,
      "Tempo (possessions)": 67.8,
      "Last 5": "3-2"
     }
@@ -9348,7 +5424,7 @@
     "book": "Draft Kings",
     "spread": -22.5,
     "spread_open": -20.5,
-    "total": 135.5,
+    "total": 137.5,
     "total_open": 136.5,
     "home_ml": -6000.0,
     "away_ml": 2400.0,
@@ -9356,9 +5432,9 @@
     "away_ml_open": 2300.0
    },
    "model": {
-    "spread": -18.7,
+    "spread": -18.6,
     "total": 141.5,
-    "home_win_prob": 0.955
+    "home_win_prob": 0.954
    },
    "notes": [
     "Early season: model line is 28% the market's view of these teams"
@@ -9383,7 +5459,7 @@
     "stats": {
      "Conference": "Am. East",
      "Model rank": 350,
-     "Overall rating (pts/100 vs avg)": -16.8,
+     "Overall rating (pts/100 vs avg)": -16.7,
      "Adj. offense (pts/100 vs avg)": -14.0,
      "Adj. defense (pts/100 vs avg)": -2.7,
      "Tempo (possessions)": 69.6,
@@ -9401,8 +5477,8 @@
     "injuries": [],
     "stats": {
      "Conference": "NEC",
-     "Model rank": 298,
-     "Overall rating (pts/100 vs avg)": -10.7,
+     "Model rank": 299,
+     "Overall rating (pts/100 vs avg)": -10.8,
      "Adj. offense (pts/100 vs avg)": -7.9,
      "Adj. defense (pts/100 vs avg)": -2.8,
      "Tempo (possessions)": 61.9,
@@ -9413,17 +5489,17 @@
     "book": "Draft Kings",
     "spread": -2.5,
     "spread_open": -1.5,
-    "total": 131.5,
+    "total": 130.5,
     "total_open": 132.5,
-    "home_ml": -144.0,
-    "away_ml": 119.0,
+    "home_ml": -154.0,
+    "away_ml": 127.0,
     "home_ml_open": -137.0,
     "away_ml_open": 113.0
    },
    "model": {
     "spread": -7.5,
-    "total": 133.1,
-    "home_win_prob": 0.754
+    "total": 133.0,
+    "home_win_prob": 0.753
    },
    "notes": [
     "Early season: model line is 26% the market's view of these teams"
@@ -9449,7 +5525,7 @@
      "Conference": "MAC",
      "Model rank": 166,
      "Overall rating (pts/100 vs avg)": -0.7,
-     "Adj. offense (pts/100 vs avg)": 2.5,
+     "Adj. offense (pts/100 vs avg)": 2.4,
      "Adj. defense (pts/100 vs avg)": -3.2,
      "Tempo (possessions)": 71.8,
      "Last 5": "4-1"
@@ -9476,19 +5552,19 @@
    },
    "lines": {
     "book": "Draft Kings",
-    "spread": 5.5,
+    "spread": 6.5,
     "spread_open": 6.5,
     "total": 147.5,
     "total_open": 147.5,
-    "home_ml": 216.0,
-    "away_ml": -266.0,
+    "home_ml": 215.0,
+    "away_ml": -265.0,
     "home_ml_open": 229.0,
     "away_ml_open": -283.0
    },
    "model": {
     "spread": 4.8,
     "total": 146.8,
-    "home_win_prob": 0.332
+    "home_win_prob": 0.331
    },
    "notes": [
     "Early season: model line is 28% the market's view of these teams"
@@ -9512,7 +5588,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Big East",
-     "Model rank": 88,
+     "Model rank": 90,
      "Overall rating (pts/100 vs avg)": 9.6,
      "Adj. offense (pts/100 vs avg)": 8.2,
      "Adj. defense (pts/100 vs avg)": 1.4,
@@ -9553,7 +5629,7 @@
    "model": {
     "spread": -15.4,
     "total": 150.7,
-    "home_win_prob": 0.919
+    "home_win_prob": 0.92
    },
    "notes": [
     "Early season: model line is 26% the market's view of these teams"
@@ -9580,8 +5656,8 @@
      "Model rank": 78,
      "Overall rating (pts/100 vs avg)": 11.6,
      "Adj. offense (pts/100 vs avg)": 9.5,
-     "Adj. defense (pts/100 vs avg)": 2.2,
-     "Tempo (possessions)": 70.2,
+     "Adj. defense (pts/100 vs avg)": 2.1,
+     "Tempo (possessions)": 70.1,
      "Last 5": "4-1"
     }
    },
@@ -9606,7 +5682,7 @@
    },
    "lines": {
     "book": "Draft Kings",
-    "spread": 3.5,
+    "spread": 2.5,
     "spread_open": 2.5,
     "total": 163.5,
     "total_open": 164.5,
@@ -9617,8 +5693,8 @@
    },
    "model": {
     "spread": 0.5,
-    "total": 162.9,
-    "home_win_prob": 0.482
+    "total": 162.8,
+    "home_win_prob": 0.484
    },
    "notes": [
     "Neutral site",
@@ -9643,11 +5719,11 @@
     "injuries": [],
     "stats": {
      "Conference": "WCC",
-     "Model rank": 85,
-     "Overall rating (pts/100 vs avg)": 10.0,
-     "Adj. offense (pts/100 vs avg)": 7.4,
+     "Model rank": 84,
+     "Overall rating (pts/100 vs avg)": 10.1,
+     "Adj. offense (pts/100 vs avg)": 7.5,
      "Adj. defense (pts/100 vs avg)": 2.6,
-     "Tempo (possessions)": 73.5,
+     "Tempo (possessions)": 73.4,
      "Last 5": "2-3"
     }
    },
@@ -9663,9 +5739,9 @@
     "stats": {
      "Conference": "Pac-12",
      "Model rank": 97,
-     "Overall rating (pts/100 vs avg)": 8.3,
+     "Overall rating (pts/100 vs avg)": 8.2,
      "Adj. offense (pts/100 vs avg)": 7.9,
-     "Adj. defense (pts/100 vs avg)": 0.4,
+     "Adj. defense (pts/100 vs avg)": 0.3,
      "Tempo (possessions)": 72.5,
      "Last 5": "4-1"
     }
@@ -9682,9 +5758,9 @@
     "away_ml_open": 119.0
    },
    "model": {
-    "spread": -0.5,
+    "spread": -0.4,
     "total": 165.5,
-    "home_win_prob": 0.516
+    "home_win_prob": 0.514
    },
    "notes": [
     "Neutral site",
@@ -9710,10 +5786,10 @@
     "stats": {
      "Conference": "Big East",
      "Model rank": 23,
-     "Overall rating (pts/100 vs avg)": 22.5,
-     "Adj. offense (pts/100 vs avg)": 7.3,
-     "Adj. defense (pts/100 vs avg)": 15.2,
-     "Tempo (possessions)": 67.2,
+     "Overall rating (pts/100 vs avg)": 22.6,
+     "Adj. offense (pts/100 vs avg)": 7.4,
+     "Adj. defense (pts/100 vs avg)": 15.1,
+     "Tempo (possessions)": 67.3,
      "Last 5": "5-0"
     }
    },
@@ -9738,19 +5814,19 @@
    },
    "lines": {
     "book": "Draft Kings",
-    "spread": 7.5,
+    "spread": 8.5,
     "spread_open": 7.5,
     "total": 146.5,
     "total_open": 145.5,
-    "home_ml": 249.0,
-    "away_ml": -310.0,
+    "home_ml": 268.0,
+    "away_ml": -335.0,
     "home_ml_open": 213.0,
     "away_ml_open": -262.0
    },
    "model": {
-    "spread": 5.2,
-    "total": 146.0,
-    "home_win_prob": 0.317
+    "spread": 5.3,
+    "total": 146.3,
+    "home_win_prob": 0.315
    },
    "notes": [
     "Early season: model line is 24% the market's view of these teams"
@@ -9778,7 +5854,7 @@
      "Overall rating (pts/100 vs avg)": -9.7,
      "Adj. offense (pts/100 vs avg)": -5.2,
      "Adj. defense (pts/100 vs avg)": -4.5,
-     "Tempo (possessions)": 65.6,
+     "Tempo (possessions)": 65.5,
      "Last 5": "2-3"
     }
    },
@@ -9813,9 +5889,9 @@
     "away_ml_open": 1140.0
    },
    "model": {
-    "spread": -17.3,
-    "total": 143.7,
-    "home_win_prob": 0.942
+    "spread": -17.4,
+    "total": 143.6,
+    "home_win_prob": 0.943
    },
    "notes": [
     "Early season: model line is 24% the market's view of these teams"
@@ -9853,7 +5929,7 @@
     "stats": {
      "Conference": "Sun Belt",
      "Model rank": 156,
-     "Overall rating (pts/100 vs avg)": 0.4,
+     "Overall rating (pts/100 vs avg)": 0.3,
      "Adj. offense (pts/100 vs avg)": 0.9,
      "Adj. defense (pts/100 vs avg)": -0.6,
      "Tempo (possessions)": 72.4,
@@ -9905,9 +5981,9 @@
     "injuries": [],
     "stats": {
      "Conference": "Big East",
-     "Model rank": 45,
+     "Model rank": 47,
      "Overall rating (pts/100 vs avg)": 16.2,
-     "Adj. offense (pts/100 vs avg)": 3.6,
+     "Adj. offense (pts/100 vs avg)": 3.7,
      "Adj. defense (pts/100 vs avg)": 12.5,
      "Tempo (possessions)": 62.1,
      "Last 5": "5-0"
@@ -9919,15 +5995,15 @@
     "spread_open": 8.5,
     "total": 142.5,
     "total_open": 142.5,
-    "home_ml": 271.0,
-    "away_ml": -339.0,
+    "home_ml": 281.0,
+    "away_ml": -352.0,
     "home_ml_open": 231.0,
     "away_ml_open": -286.0
    },
    "model": {
     "spread": 3.4,
     "total": 140.6,
-    "home_win_prob": 0.379
+    "home_win_prob": 0.38
    },
    "notes": [
     "Early season: model line is 24% the market's view of these teams"
@@ -9951,8 +6027,8 @@
     "injuries": [],
     "stats": {
      "Conference": "Big Sky",
-     "Model rank": 200,
-     "Overall rating (pts/100 vs avg)": -2.9,
+     "Model rank": 201,
+     "Overall rating (pts/100 vs avg)": -2.8,
      "Adj. offense (pts/100 vs avg)": -0.6,
      "Adj. defense (pts/100 vs avg)": -2.3,
      "Tempo (possessions)": 69.0,
@@ -9973,7 +6049,7 @@
      "Model rank": 74,
      "Overall rating (pts/100 vs avg)": 12.6,
      "Adj. offense (pts/100 vs avg)": 4.5,
-     "Adj. defense (pts/100 vs avg)": 8.2,
+     "Adj. defense (pts/100 vs avg)": 8.1,
      "Tempo (possessions)": 70.4,
      "Last 5": "4-1"
     }
@@ -9990,9 +6066,9 @@
     "away_ml_open": 2200.0
    },
    "model": {
-    "spread": -18.0,
-    "total": 148.3,
-    "home_win_prob": 0.949
+    "spread": -17.9,
+    "total": 148.4,
+    "home_win_prob": 0.948
    },
    "notes": [
     "Early season: model line is 26% the market's view of these teams"
