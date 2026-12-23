@@ -2,7 +2,7 @@
  "sport": "NHL",
  "app": "NHL Model",
  "format": 1,
- "generated_at": "2026-12-23T02:39Z",
+ "generated_at": "2026-12-23T12:58Z",
  "plays": [
   {
    "id": "nhl-401891773-ml",
@@ -6781,28 +6781,6 @@
    "beat_close": true
   },
   {
-   "id": "nhl-401892992-total",
-   "sport": "NHL",
-   "date": "2026-12-22",
-   "start": "2026-12-23T02:40Z",
-   "event": "Sharks @ Kraken",
-   "market": "total",
-   "selection": "Under 6.5",
-   "player": null,
-   "line": 6.5,
-   "price": 120.0,
-   "model_prob": 0.4868,
-   "market_prob": 0.4365,
-   "edge_prob": 0.0503,
-   "ev": 0.0709,
-   "edge_display": "5.0%",
-   "tier": "Light lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "beat_close": null
-  },
-  {
    "id": "nhl-401892993-total",
    "sport": "NHL",
    "date": "2026-12-22",
@@ -6813,15 +6791,15 @@
    "player": null,
    "line": 6.5,
    "price": 110.0,
-   "model_prob": 0.4998,
+   "model_prob": 0.5002,
    "market_prob": 0.4573,
-   "edge_prob": 0.0426,
-   "ev": 0.0496,
+   "edge_prob": 0.0429,
+   "ev": 0.0504,
    "edge_display": "4.3%",
    "tier": "Light lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null,
+   "status": "win",
+   "result_units": 1.1,
    "beat_close": null
   },
   {
@@ -6857,15 +6835,15 @@
    "player": null,
    "line": null,
    "price": 102.0,
-   "model_prob": 0.519,
+   "model_prob": 0.5187,
    "market_prob": 0.4739,
-   "edge_prob": 0.0451,
-   "ev": 0.0485,
+   "edge_prob": 0.0448,
+   "ev": 0.0478,
    "edge_display": "4.5%",
    "tier": "Lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null,
+   "status": "loss",
+   "result_units": -1.0,
    "beat_close": null
   },
   {
@@ -6886,9 +6864,9 @@
    "edge_display": "5.1%",
    "tier": "Lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "beat_close": null
+   "status": "loss",
+   "result_units": -1.0,
+   "beat_close": true
   }
  ]
 }
