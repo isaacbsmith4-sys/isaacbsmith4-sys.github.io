@@ -1,7 +1,7 @@
 {
  "sport": "NCAAB",
  "format": 1,
- "generated_at": "2026-12-26T17:53Z",
+ "generated_at": "2026-12-26T22:34Z",
  "games": [
   {
    "id": "ncaab-401925784",
@@ -1238,11 +1238,21 @@
      "Last 5": "4-1"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -16.5,
+    "spread_open": -16.5,
+    "total": 154.5,
+    "total_open": 154.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
     "spread": -16.0,
     "total": 153.9,
-    "home_win_prob": 0.928
+    "home_win_prob": 0.927
    },
    "notes": [
     "Early season: model line is 24% the market's view of these teams"
@@ -1448,9 +1458,19 @@
      "Last 5": "3-2"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -24.5,
+    "spread_open": -24.5,
+    "total": 144.5,
+    "total_open": 144.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
-    "spread": -26.3,
+    "spread": -26.1,
     "total": 149.5,
     "home_win_prob": 0.991
    },
@@ -1550,7 +1570,17 @@
      "Last 5": "5-0"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -19.5,
+    "spread_open": -19.5,
+    "total": 152.5,
+    "total_open": 152.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
     "spread": -22.8,
     "total": 157.3,
@@ -1946,11 +1976,21 @@
      "Last 5": "1-4"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -12.5,
+    "spread_open": -12.5,
+    "total": 160.5,
+    "total_open": 160.5,
+    "home_ml": null,
+    "away_ml": null,
+    "home_ml_open": null,
+    "away_ml_open": null
+   },
    "model": {
-    "spread": -12.8,
+    "spread": -12.7,
     "total": 157.7,
-    "home_win_prob": 0.878
+    "home_win_prob": 0.876
    },
    "notes": [
     "Early season: model line is 24% the market's view of these teams"
