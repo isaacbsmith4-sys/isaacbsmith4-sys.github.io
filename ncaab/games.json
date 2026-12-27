@@ -1,21 +1,21 @@
 {
  "sport": "NCAAB",
  "format": 1,
- "generated_at": "2026-12-27T18:18Z",
+ "generated_at": "2026-12-27T22:43Z",
  "games": [
   {
    "id": "ncaab-401925784",
    "date": "2026-12-27",
    "start": "2026-12-27T19:00Z",
-   "status": "pre",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Cleary University",
     "short": "Cleary University",
     "abbr": "CLRY",
-    "record": "0-1",
-    "score": null,
+    "record": "0-2",
+    "score": 77,
     "rest_days": 7,
     "b2b": false,
     "injuries": [],
@@ -27,18 +27,18 @@
     "name": "Duquesne",
     "short": "Duquesne",
     "abbr": "DUQ",
-    "record": "8-5",
-    "score": null,
+    "record": "9-5",
+    "score": 100,
     "rest_days": 7,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "A10",
-     "Model rank": 195,
-     "Overall rating (pts/100 vs avg)": -2.5,
-     "Adj. offense (pts/100 vs avg)": 1.2,
-     "Adj. defense (pts/100 vs avg)": -3.7,
-     "Tempo (possessions)": 61.9,
+     "Model rank": 214,
+     "Overall rating (pts/100 vs avg)": -4.2,
+     "Adj. offense (pts/100 vs avg)": 0.3,
+     "Adj. defense (pts/100 vs avg)": -4.5,
+     "Tempo (possessions)": 63.1,
      "Last 5": "2-3"
     }
    },
@@ -54,15 +54,15 @@
    "id": "ncaab-401911260",
    "date": "2026-12-27",
    "start": "2026-12-27T20:00Z",
-   "status": "pre",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Missouri Baptist",
     "short": "Missouri Baptist",
     "abbr": "MOBU",
-    "record": "0-1",
-    "score": null,
+    "record": "0-2",
+    "score": 62,
     "rest_days": 7,
     "b2b": false,
     "injuries": [],
@@ -74,18 +74,18 @@
     "name": "Saint Louis",
     "short": "Saint Louis",
     "abbr": "SLU",
-    "record": "9-4",
-    "score": null,
+    "record": "10-4",
+    "score": 104,
     "rest_days": 7,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "A10",
-     "Model rank": 57,
-     "Overall rating (pts/100 vs avg)": 14.7,
-     "Adj. offense (pts/100 vs avg)": 11.9,
-     "Adj. defense (pts/100 vs avg)": 2.9,
-     "Tempo (possessions)": 71.0,
+     "Model rank": 63,
+     "Overall rating (pts/100 vs avg)": 13.7,
+     "Adj. offense (pts/100 vs avg)": 11.6,
+     "Adj. defense (pts/100 vs avg)": 2.1,
+     "Tempo (possessions)": 70.8,
      "Last 5": "5-0"
     }
    },
@@ -101,15 +101,15 @@
    "id": "ncaab-401928799",
    "date": "2026-12-27",
    "start": "2026-12-27T20:30Z",
-   "status": "pre",
-   "status_text": null,
+   "status": "post",
+   "status_text": "Final",
    "neutral": false,
    "away": {
     "name": "Our Lady of the Lake",
     "short": "Our Lady of the Lake",
     "abbr": "OLLU",
-    "record": "0-1",
-    "score": null,
+    "record": "0-2",
+    "score": 70,
     "rest_days": 7,
     "b2b": false,
     "injuries": [],
@@ -121,18 +121,18 @@
     "name": "Sam Houston",
     "short": "Sam Houston",
     "abbr": "SHSU",
-    "record": "7-6",
-    "score": null,
+    "record": "8-6",
+    "score": 94,
     "rest_days": 7,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "CUSA",
-     "Model rank": 133,
-     "Overall rating (pts/100 vs avg)": 2.6,
-     "Adj. offense (pts/100 vs avg)": 1.0,
-     "Adj. defense (pts/100 vs avg)": 1.6,
-     "Tempo (possessions)": 71.5,
+     "Model rank": 153,
+     "Overall rating (pts/100 vs avg)": 0.8,
+     "Adj. offense (pts/100 vs avg)": -0.1,
+     "Adj. defense (pts/100 vs avg)": 0.8,
+     "Tempo (possessions)": 72.0,
      "Last 5": "3-2"
     }
    },
@@ -148,7 +148,7 @@
    "id": "ncaab-401920083",
    "date": "2026-12-27",
    "start": "2026-12-27T21:00Z",
-   "status": "pre",
+   "status": "in",
    "status_text": null,
    "neutral": false,
    "away": {
@@ -221,7 +221,7 @@
     "stats": {
      "Conference": "NEC",
      "Model rank": 268,
-     "Overall rating (pts/100 vs avg)": -8.4,
+     "Overall rating (pts/100 vs avg)": -8.3,
      "Adj. offense (pts/100 vs avg)": -2.6,
      "Adj. defense (pts/100 vs avg)": -5.7,
      "Tempo (possessions)": 64.1,
@@ -230,8 +230,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -41.7,
-    "total": 152.3,
+    "spread": -41.6,
+    "total": 152.4,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -275,8 +275,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -41.9,
-    "total": 148.6,
+    "spread": -41.8,
+    "total": 148.7,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -320,8 +320,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -46.1,
-    "total": 158.2,
+    "spread": -46.0,
+    "total": 158.3,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -367,8 +367,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -51.1,
-    "total": 151.7,
+    "spread": -50.9,
+    "total": 151.8,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -404,18 +404,18 @@
     "injuries": [],
     "stats": {
      "Conference": "Atlantic Sun",
-     "Model rank": 271,
+     "Model rank": 270,
      "Overall rating (pts/100 vs avg)": -8.4,
      "Adj. offense (pts/100 vs avg)": -4.0,
-     "Adj. defense (pts/100 vs avg)": -4.4,
+     "Adj. defense (pts/100 vs avg)": -4.3,
      "Tempo (possessions)": 67.6,
      "Last 5": "1-4"
     }
    },
    "lines": null,
    "model": {
-    "spread": -42.4,
-    "total": 153.3,
+    "spread": -42.3,
+    "total": 153.4,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -449,17 +449,17 @@
     "injuries": [],
     "stats": {
      "Conference": "Atlantic Sun",
-     "Model rank": 210,
+     "Model rank": 209,
      "Overall rating (pts/100 vs avg)": -3.5,
      "Adj. offense (pts/100 vs avg)": 0.3,
-     "Adj. defense (pts/100 vs avg)": -3.9,
+     "Adj. defense (pts/100 vs avg)": -3.8,
      "Tempo (possessions)": 67.7,
      "Last 5": "2-3"
     }
    },
    "lines": null,
    "model": {
-    "spread": -46.0,
+    "spread": -45.9,
     "total": 155.8,
     "home_win_prob": 1.0
    },
@@ -502,7 +502,7 @@
     "stats": {
      "Conference": "Big South",
      "Model rank": 330,
-     "Overall rating (pts/100 vs avg)": -13.5,
+     "Overall rating (pts/100 vs avg)": -13.4,
      "Adj. offense (pts/100 vs avg)": -8.7,
      "Adj. defense (pts/100 vs avg)": -4.7,
      "Tempo (possessions)": 69.1,
@@ -556,7 +556,7 @@
    },
    "lines": null,
    "model": {
-    "spread": -36.4,
+    "spread": -36.3,
     "total": 150.5,
     "home_win_prob": 1.0
    },
@@ -603,8 +603,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -46.1,
-    "total": 168.9,
+    "spread": -45.9,
+    "total": 169.0,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -650,8 +650,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -40.1,
-    "total": 162.1,
+    "spread": -39.9,
+    "total": 162.2,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -688,7 +688,7 @@
     "stats": {
      "Conference": "SWAC",
      "Model rank": 266,
-     "Overall rating (pts/100 vs avg)": -8.3,
+     "Overall rating (pts/100 vs avg)": -8.2,
      "Adj. offense (pts/100 vs avg)": -5.7,
      "Adj. defense (pts/100 vs avg)": -2.6,
      "Tempo (possessions)": 69.3,
@@ -697,8 +697,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -43.6,
-    "total": 153.4,
+    "spread": -43.5,
+    "total": 153.5,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -750,18 +750,18 @@
    },
    "lines": {
     "book": "DraftKings",
-    "spread": -13.5,
+    "spread": -12.5,
     "spread_open": -16.5,
     "total": 144.5,
     "total_open": 144.5,
-    "home_ml": null,
-    "away_ml": null,
-    "home_ml_open": null,
-    "away_ml_open": null
+    "home_ml": -980.0,
+    "away_ml": 690.0,
+    "home_ml_open": -1040.0,
+    "away_ml_open": 730.0
    },
    "model": {
     "spread": -11.3,
-    "total": 147.7,
+    "total": 147.6,
     "home_win_prob": 0.847
    },
    "notes": [
@@ -799,7 +799,7 @@
     "injuries": [],
     "stats": {
      "Conference": "WCC",
-     "Model rank": 219,
+     "Model rank": 220,
      "Overall rating (pts/100 vs avg)": -4.4,
      "Adj. offense (pts/100 vs avg)": -1.2,
      "Adj. defense (pts/100 vs avg)": -3.2,
@@ -809,8 +809,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -46.7,
-    "total": 159.2,
+    "spread": -46.6,
+    "total": 159.3,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -844,7 +844,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Big South",
-     "Model rank": 220,
+     "Model rank": 218,
      "Overall rating (pts/100 vs avg)": -4.4,
      "Adj. offense (pts/100 vs avg)": 0.4,
      "Adj. defense (pts/100 vs avg)": -4.8,
@@ -854,7 +854,7 @@
    },
    "lines": null,
    "model": {
-    "spread": -46.8,
+    "spread": -46.7,
     "total": 162.5,
     "home_win_prob": 1.0
    },
@@ -892,7 +892,7 @@
     "stats": {
      "Conference": "CAA",
      "Model rank": 106,
-     "Overall rating (pts/100 vs avg)": 5.9,
+     "Overall rating (pts/100 vs avg)": 6.0,
      "Adj. offense (pts/100 vs avg)": 2.3,
      "Adj. defense (pts/100 vs avg)": 3.6,
      "Tempo (possessions)": 73.9,
@@ -901,8 +901,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -56.1,
-    "total": 159.4,
+    "spread": -56.0,
+    "total": 159.5,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -946,8 +946,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -47.3,
-    "total": 143.6,
+    "spread": -47.1,
+    "total": 143.7,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -971,7 +971,7 @@
     "stats": {
      "Conference": "Big South",
      "Model rank": 354,
-     "Overall rating (pts/100 vs avg)": -19.3,
+     "Overall rating (pts/100 vs avg)": -19.2,
      "Adj. offense (pts/100 vs avg)": -5.8,
      "Adj. defense (pts/100 vs avg)": -13.4,
      "Tempo (possessions)": 63.4,
@@ -1049,16 +1049,16 @@
     "stats": {
      "Conference": "Big South",
      "Model rank": 68,
-     "Overall rating (pts/100 vs avg)": 13.3,
-     "Adj. offense (pts/100 vs avg)": 7.9,
+     "Overall rating (pts/100 vs avg)": 13.2,
+     "Adj. offense (pts/100 vs avg)": 7.8,
      "Adj. defense (pts/100 vs avg)": 5.4,
-     "Tempo (possessions)": 70.8,
+     "Tempo (possessions)": 70.7,
      "Last 5": "4-1"
     }
    },
    "lines": null,
    "model": {
-    "spread": -60.5,
+    "spread": -60.3,
     "total": 157.2,
     "home_win_prob": 1.0
    },
@@ -1083,7 +1083,7 @@
     "stats": {
      "Conference": "SWAC",
      "Model rank": 356,
-     "Overall rating (pts/100 vs avg)": -19.3,
+     "Overall rating (pts/100 vs avg)": -19.4,
      "Adj. offense (pts/100 vs avg)": -10.1,
      "Adj. defense (pts/100 vs avg)": -9.3,
      "Tempo (possessions)": 68.1,
@@ -1121,7 +1121,7 @@
     "away_ml_open": null
    },
    "model": {
-    "spread": -36.1,
+    "spread": -36.2,
     "total": 145.4,
     "home_win_prob": 0.999
    },
@@ -1160,9 +1160,9 @@
     "injuries": [],
     "stats": {
      "Conference": "Big South",
-     "Model rank": 196,
+     "Model rank": 195,
      "Overall rating (pts/100 vs avg)": -2.5,
-     "Adj. offense (pts/100 vs avg)": 1.4,
+     "Adj. offense (pts/100 vs avg)": 1.5,
      "Adj. defense (pts/100 vs avg)": -4.0,
      "Tempo (possessions)": 66.0,
      "Last 5": "3-2"
@@ -1170,7 +1170,7 @@
    },
    "lines": null,
    "model": {
-    "spread": -46.4,
+    "spread": -46.3,
     "total": 155.5,
     "home_win_prob": 1.0
    },
@@ -1209,7 +1209,7 @@
      "Conference": "Sun Belt",
      "Model rank": 110,
      "Overall rating (pts/100 vs avg)": 5.5,
-     "Adj. offense (pts/100 vs avg)": 1.8,
+     "Adj. offense (pts/100 vs avg)": 1.9,
      "Adj. defense (pts/100 vs avg)": 3.6,
      "Tempo (possessions)": 68.7,
      "Last 5": "4-1"
@@ -1217,8 +1217,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -54.0,
-    "total": 152.6,
+    "spread": -53.8,
+    "total": 152.7,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -1262,7 +1262,7 @@
    },
    "lines": null,
    "model": {
-    "spread": -40.8,
+    "spread": -40.7,
     "total": 152.1,
     "home_win_prob": 1.0
    },
@@ -1286,7 +1286,7 @@
     "injuries": [],
     "stats": {
      "Conference": "CAA",
-     "Model rank": 149,
+     "Model rank": 148,
      "Overall rating (pts/100 vs avg)": 1.2,
      "Adj. offense (pts/100 vs avg)": 3.5,
      "Adj. defense (pts/100 vs avg)": -2.3,
@@ -1305,7 +1305,7 @@
     "injuries": [],
     "stats": {
      "Conference": "SEC",
-     "Model rank": 60,
+     "Model rank": 59,
      "Overall rating (pts/100 vs avg)": 14.0,
      "Adj. offense (pts/100 vs avg)": 5.6,
      "Adj. defense (pts/100 vs avg)": 8.4,
@@ -1315,14 +1315,14 @@
    },
    "lines": {
     "book": "DraftKings",
-    "spread": -16.5,
+    "spread": -17.5,
     "spread_open": -16.5,
     "total": 153.5,
     "total_open": 154.5,
-    "home_ml": null,
-    "away_ml": null,
-    "home_ml_open": null,
-    "away_ml_open": null
+    "home_ml": -2100.0,
+    "away_ml": 1220.0,
+    "home_ml_open": -1860.0,
+    "away_ml_open": 1140.0
    },
    "model": {
     "spread": -16.0,
@@ -1352,8 +1352,8 @@
     "stats": {
      "Conference": "Atlantic Sun",
      "Model rank": 324,
-     "Overall rating (pts/100 vs avg)": -12.7,
-     "Adj. offense (pts/100 vs avg)": -2.0,
+     "Overall rating (pts/100 vs avg)": -12.6,
+     "Adj. offense (pts/100 vs avg)": -1.9,
      "Adj. defense (pts/100 vs avg)": -10.7,
      "Tempo (possessions)": 67.5,
      "Last 5": "1-4"
@@ -1390,7 +1390,7 @@
     "away_ml_open": 630.0
    },
    "model": {
-    "spread": -16.6,
+    "spread": -16.7,
     "total": 157.2,
     "home_win_prob": 0.935
    },
@@ -1493,7 +1493,7 @@
     "stats": {
      "Conference": "CUSA",
      "Model rank": 128,
-     "Overall rating (pts/100 vs avg)": 3.0,
+     "Overall rating (pts/100 vs avg)": 3.1,
      "Adj. offense (pts/100 vs avg)": 2.2,
      "Adj. defense (pts/100 vs avg)": 0.9,
      "Tempo (possessions)": 70.6,
@@ -1502,8 +1502,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -52.4,
-    "total": 156.3,
+    "spread": -52.2,
+    "total": 156.4,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -1526,7 +1526,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Sun Belt",
-     "Model rank": 340,
+     "Model rank": 339,
      "Overall rating (pts/100 vs avg)": -15.6,
      "Adj. offense (pts/100 vs avg)": -6.4,
      "Adj. defense (pts/100 vs avg)": -9.2,
@@ -1566,7 +1566,7 @@
    },
    "model": {
     "spread": -26.1,
-    "total": 149.5,
+    "total": 149.4,
     "home_win_prob": 0.991
    },
    "notes": [
@@ -1605,17 +1605,17 @@
     "stats": {
      "Conference": "UAC",
      "Model rank": 273,
-     "Overall rating (pts/100 vs avg)": -8.7,
+     "Overall rating (pts/100 vs avg)": -8.6,
      "Adj. offense (pts/100 vs avg)": -6.6,
-     "Adj. defense (pts/100 vs avg)": -2.1,
+     "Adj. defense (pts/100 vs avg)": -2.0,
      "Tempo (possessions)": 71.4,
      "Last 5": "2-3"
     }
    },
    "lines": null,
    "model": {
-    "spread": -41.9,
-    "total": 153.0,
+    "spread": -41.8,
+    "total": 153.1,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -1638,8 +1638,8 @@
     "injuries": [],
     "stats": {
      "Conference": "Pac-12",
-     "Model rank": 185,
-     "Overall rating (pts/100 vs avg)": -1.9,
+     "Model rank": 188,
+     "Overall rating (pts/100 vs avg)": -2.1,
      "Adj. offense (pts/100 vs avg)": 1.0,
      "Adj. defense (pts/100 vs avg)": -3.0,
      "Tempo (possessions)": 66.8,
@@ -1671,15 +1671,15 @@
     "spread_open": -19.5,
     "total": 152.5,
     "total_open": 152.5,
-    "home_ml": null,
-    "away_ml": null,
-    "home_ml_open": null,
-    "away_ml_open": null
+    "home_ml": -3500.0,
+    "away_ml": 1740.0,
+    "home_ml_open": -3100.0,
+    "away_ml_open": 1620.0
    },
    "model": {
-    "spread": -22.9,
-    "total": 157.3,
-    "home_win_prob": 0.981
+    "spread": -23.0,
+    "total": 157.2,
+    "home_win_prob": 0.982
    },
    "notes": [
     "Early season: model line is 24% the market's view of these teams"
@@ -1723,8 +1723,8 @@
     "stats": {
      "Conference": "UAC",
      "Model rank": 310,
-     "Overall rating (pts/100 vs avg)": -11.5,
-     "Adj. offense (pts/100 vs avg)": -6.0,
+     "Overall rating (pts/100 vs avg)": -11.4,
+     "Adj. offense (pts/100 vs avg)": -5.9,
      "Adj. defense (pts/100 vs avg)": -5.5,
      "Tempo (possessions)": 66.5,
      "Last 5": "3-2"
@@ -1781,7 +1781,7 @@
     "injuries": [],
     "stats": {
      "Conference": "OVC",
-     "Model rank": 314,
+     "Model rank": 313,
      "Overall rating (pts/100 vs avg)": -12.0,
      "Adj. offense (pts/100 vs avg)": -9.2,
      "Adj. defense (pts/100 vs avg)": -2.8,
@@ -1791,7 +1791,7 @@
    },
    "lines": null,
    "model": {
-    "spread": -40.4,
+    "spread": -40.3,
     "total": 152.4,
     "home_win_prob": 1.0
    },
@@ -1827,7 +1827,7 @@
     "stats": {
      "Conference": "Big Sky",
      "Model rank": 295,
-     "Overall rating (pts/100 vs avg)": -10.6,
+     "Overall rating (pts/100 vs avg)": -10.5,
      "Adj. offense (pts/100 vs avg)": 1.1,
      "Adj. defense (pts/100 vs avg)": -11.6,
      "Tempo (possessions)": 59.3,
@@ -1836,8 +1836,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -38.2,
-    "total": 153.0,
+    "spread": -38.1,
+    "total": 153.1,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -1938,7 +1938,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Mountain West",
-     "Model rank": 217,
+     "Model rank": 216,
      "Overall rating (pts/100 vs avg)": -4.4,
      "Adj. offense (pts/100 vs avg)": -2.8,
      "Adj. defense (pts/100 vs avg)": -1.6,
@@ -1948,8 +1948,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -44.2,
-    "total": 151.6,
+    "spread": -44.1,
+    "total": 151.7,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -1986,7 +1986,7 @@
     "stats": {
      "Conference": "Big Sky",
      "Model rank": 321,
-     "Overall rating (pts/100 vs avg)": -12.3,
+     "Overall rating (pts/100 vs avg)": -12.2,
      "Adj. offense (pts/100 vs avg)": -6.3,
      "Adj. defense (pts/100 vs avg)": -5.9,
      "Tempo (possessions)": 70.9,
@@ -1995,8 +1995,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -39.6,
-    "total": 155.6,
+    "spread": -39.4,
+    "total": 155.7,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -2019,10 +2019,10 @@
     "injuries": [],
     "stats": {
      "Conference": "Ivy",
-     "Model rank": 172,
+     "Model rank": 170,
      "Overall rating (pts/100 vs avg)": -1.0,
      "Adj. offense (pts/100 vs avg)": 3.8,
-     "Adj. defense (pts/100 vs avg)": -4.8,
+     "Adj. defense (pts/100 vs avg)": -4.7,
      "Tempo (possessions)": 72.5,
      "Last 5": "3-2"
     }
@@ -2038,7 +2038,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Big Ten",
-     "Model rank": 96,
+     "Model rank": 95,
      "Overall rating (pts/100 vs avg)": 8.5,
      "Adj. offense (pts/100 vs avg)": 5.9,
      "Adj. defense (pts/100 vs avg)": 2.6,
@@ -2052,10 +2052,10 @@
     "spread_open": -12.5,
     "total": 159.5,
     "total_open": 160.5,
-    "home_ml": null,
-    "away_ml": null,
-    "home_ml_open": null,
-    "away_ml_open": null
+    "home_ml": -1040.0,
+    "away_ml": 730.0,
+    "home_ml_open": -1040.0,
+    "away_ml_open": 730.0
    },
    "model": {
     "spread": -12.8,
@@ -2149,7 +2149,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Southland",
-     "Model rank": 197,
+     "Model rank": 196,
      "Overall rating (pts/100 vs avg)": -2.5,
      "Adj. offense (pts/100 vs avg)": 3.0,
      "Adj. defense (pts/100 vs avg)": -5.5,
@@ -2208,7 +2208,7 @@
      "Overall rating (pts/100 vs avg)": -10.0,
      "Adj. offense (pts/100 vs avg)": -11.1,
      "Adj. defense (pts/100 vs avg)": 1.1,
-     "Tempo (possessions)": 67.9,
+     "Tempo (possessions)": 67.8,
      "Last 5": "3-2"
     }
    },
@@ -2223,8 +2223,8 @@
     "injuries": [],
     "stats": {
      "Conference": "Ivy",
-     "Model rank": 200,
-     "Overall rating (pts/100 vs avg)": -2.8,
+     "Model rank": 199,
+     "Overall rating (pts/100 vs avg)": -2.7,
      "Adj. offense (pts/100 vs avg)": 1.3,
      "Adj. defense (pts/100 vs avg)": -4.1,
      "Tempo (possessions)": 70.3,
@@ -2259,7 +2259,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Ivy",
-     "Model rank": 237,
+     "Model rank": 238,
      "Overall rating (pts/100 vs avg)": -6.0,
      "Adj. offense (pts/100 vs avg)": -4.4,
      "Adj. defense (pts/100 vs avg)": -1.6,
@@ -2328,14 +2328,14 @@
      "Model rank": 350,
      "Overall rating (pts/100 vs avg)": -16.3,
      "Adj. offense (pts/100 vs avg)": -13.2,
-     "Adj. defense (pts/100 vs avg)": -3.2,
+     "Adj. defense (pts/100 vs avg)": -3.1,
      "Tempo (possessions)": 69.2,
      "Last 5": "2-3"
     }
    },
    "lines": null,
    "model": {
-    "spread": -36.0,
+    "spread": -35.8,
     "total": 148.0,
     "home_win_prob": 0.999
    },
@@ -2370,18 +2370,18 @@
     "injuries": [],
     "stats": {
      "Conference": "CUSA",
-     "Model rank": 167,
-     "Overall rating (pts/100 vs avg)": -0.8,
+     "Model rank": 168,
+     "Overall rating (pts/100 vs avg)": -0.9,
      "Adj. offense (pts/100 vs avg)": 1.3,
-     "Adj. defense (pts/100 vs avg)": -2.1,
+     "Adj. defense (pts/100 vs avg)": -2.2,
      "Tempo (possessions)": 64.9,
      "Last 5": "4-1"
     }
    },
    "lines": null,
    "model": {
-    "spread": -48.2,
-    "total": 153.0,
+    "spread": -48.0,
+    "total": 152.9,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -2425,8 +2425,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -39.5,
-    "total": 153.1,
+    "spread": -39.4,
+    "total": 153.2,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -2472,7 +2472,7 @@
    },
    "lines": null,
    "model": {
-    "spread": -46.4,
+    "spread": -46.3,
     "total": 152.7,
     "home_win_prob": 1.0
    },
@@ -2574,8 +2574,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -50.7,
-    "total": 162.3,
+    "spread": -50.6,
+    "total": 162.4,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -2621,8 +2621,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -42.5,
-    "total": 156.1,
+    "spread": -42.4,
+    "total": 156.2,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -2645,7 +2645,7 @@
     "injuries": [],
     "stats": {
      "Conference": "SWAC",
-     "Model rank": 214,
+     "Model rank": 213,
      "Overall rating (pts/100 vs avg)": -4.2,
      "Adj. offense (pts/100 vs avg)": -2.7,
      "Adj. defense (pts/100 vs avg)": -1.5,
@@ -2721,8 +2721,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -36.0,
-    "total": 158.2,
+    "spread": -35.9,
+    "total": 158.3,
     "home_win_prob": 0.999
    },
    "notes": []
@@ -2812,7 +2812,7 @@
     "stats": {
      "Conference": "MAC",
      "Model rank": 174,
-     "Overall rating (pts/100 vs avg)": -1.3,
+     "Overall rating (pts/100 vs avg)": -1.2,
      "Adj. offense (pts/100 vs avg)": 5.0,
      "Adj. defense (pts/100 vs avg)": -6.2,
      "Tempo (possessions)": 65.8,
@@ -2821,8 +2821,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -46.7,
-    "total": 159.1,
+    "spread": -46.6,
+    "total": 159.2,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -2856,17 +2856,17 @@
     "injuries": [],
     "stats": {
      "Conference": "Am. East",
-     "Model rank": 348,
+     "Model rank": 349,
      "Overall rating (pts/100 vs avg)": -16.3,
      "Adj. offense (pts/100 vs avg)": -7.7,
      "Adj. defense (pts/100 vs avg)": -8.6,
-     "Tempo (possessions)": 64.0,
+     "Tempo (possessions)": 63.9,
      "Last 5": "3-2"
     }
    },
    "lines": null,
    "model": {
-    "spread": -35.0,
+    "spread": -34.8,
     "total": 149.9,
     "home_win_prob": 0.999
    },
@@ -2949,7 +2949,7 @@
      "Overall rating (pts/100 vs avg)": 19.2,
      "Adj. offense (pts/100 vs avg)": 11.1,
      "Adj. defense (pts/100 vs avg)": 8.1,
-     "Tempo (possessions)": 67.4,
+     "Tempo (possessions)": 67.5,
      "Last 5": "5-0"
     }
    },
@@ -3011,7 +3011,7 @@
     "stats": {
      "Conference": "MEAC",
      "Model rank": 342,
-     "Overall rating (pts/100 vs avg)": -15.9,
+     "Overall rating (pts/100 vs avg)": -15.8,
      "Adj. offense (pts/100 vs avg)": -9.9,
      "Adj. defense (pts/100 vs avg)": -5.9,
      "Tempo (possessions)": 63.8,
@@ -3030,7 +3030,7 @@
     "stats": {
      "Conference": "Am. East",
      "Model rank": 320,
-     "Overall rating (pts/100 vs avg)": -12.3,
+     "Overall rating (pts/100 vs avg)": -12.2,
      "Adj. offense (pts/100 vs avg)": -9.1,
      "Adj. defense (pts/100 vs avg)": -3.1,
      "Tempo (possessions)": 67.1,
@@ -3065,11 +3065,11 @@
     "injuries": [],
     "stats": {
      "Conference": "MEAC",
-     "Model rank": 339,
-     "Overall rating (pts/100 vs avg)": -15.5,
-     "Adj. offense (pts/100 vs avg)": -10.9,
+     "Model rank": 340,
+     "Overall rating (pts/100 vs avg)": -15.6,
+     "Adj. offense (pts/100 vs avg)": -11.0,
      "Adj. defense (pts/100 vs avg)": -4.6,
-     "Tempo (possessions)": 69.1,
+     "Tempo (possessions)": 69.0,
      "Last 5": "1-4"
     }
    },
@@ -3094,8 +3094,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -24.6,
-    "total": 140.8,
+    "spread": -24.7,
+    "total": 140.7,
     "home_win_prob": 0.987
    },
    "notes": [
@@ -3175,7 +3175,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Big South",
-     "Model rank": 182,
+     "Model rank": 181,
      "Overall rating (pts/100 vs avg)": -1.6,
      "Adj. offense (pts/100 vs avg)": 2.2,
      "Adj. defense (pts/100 vs avg)": -3.8,
@@ -3249,7 +3249,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Am. East",
-     "Model rank": 349,
+     "Model rank": 348,
      "Overall rating (pts/100 vs avg)": -16.3,
      "Adj. offense (pts/100 vs avg)": -10.1,
      "Adj. defense (pts/100 vs avg)": -6.2,
@@ -3308,7 +3308,7 @@
    },
    "lines": null,
    "model": {
-    "spread": -39.9,
+    "spread": -39.7,
     "total": 151.4,
     "home_win_prob": 1.0
    },
@@ -3332,10 +3332,10 @@
     "injuries": [],
     "stats": {
      "Conference": "Atlantic Sun",
-     "Model rank": 294,
+     "Model rank": 293,
      "Overall rating (pts/100 vs avg)": -10.5,
-     "Adj. offense (pts/100 vs avg)": -5.3,
-     "Adj. defense (pts/100 vs avg)": -5.3,
+     "Adj. offense (pts/100 vs avg)": -5.2,
+     "Adj. defense (pts/100 vs avg)": -5.2,
      "Tempo (possessions)": 79.5,
      "Last 5": "4-1"
     }
@@ -3361,7 +3361,7 @@
    },
    "lines": null,
    "model": {
-    "spread": -27.1,
+    "spread": -27.0,
     "total": 163.6,
     "home_win_prob": 0.993
    },
@@ -3389,8 +3389,8 @@
      "Conference": "MEAC",
      "Model rank": 345,
      "Overall rating (pts/100 vs avg)": -15.9,
-     "Adj. offense (pts/100 vs avg)": -6.2,
-     "Adj. defense (pts/100 vs avg)": -9.8,
+     "Adj. offense (pts/100 vs avg)": -6.1,
+     "Adj. defense (pts/100 vs avg)": -9.7,
      "Tempo (possessions)": 66.2,
      "Last 5": "2-3"
     }
@@ -3407,7 +3407,7 @@
     "stats": {
      "Conference": "SEC",
      "Model rank": 24,
-     "Overall rating (pts/100 vs avg)": 22.0,
+     "Overall rating (pts/100 vs avg)": 22.1,
      "Adj. offense (pts/100 vs avg)": 6.1,
      "Adj. defense (pts/100 vs avg)": 15.9,
      "Tempo (possessions)": 68.0,
@@ -3511,7 +3511,7 @@
     "stats": {
      "Conference": "MAC",
      "Model rank": 279,
-     "Overall rating (pts/100 vs avg)": -9.2,
+     "Overall rating (pts/100 vs avg)": -9.1,
      "Adj. offense (pts/100 vs avg)": -7.1,
      "Adj. defense (pts/100 vs avg)": -2.1,
      "Tempo (possessions)": 64.5,
@@ -3520,7 +3520,7 @@
    },
    "lines": null,
    "model": {
-    "spread": -40.4,
+    "spread": -40.2,
     "total": 146.8,
     "home_win_prob": 1.0
    },
@@ -3548,7 +3548,7 @@
      "Overall rating (pts/100 vs avg)": 7.9,
      "Adj. offense (pts/100 vs avg)": 4.4,
      "Adj. defense (pts/100 vs avg)": 3.5,
-     "Tempo (possessions)": 71.6,
+     "Tempo (possessions)": 71.5,
      "Last 5": "4-1"
     }
    },
@@ -3563,8 +3563,8 @@
     "injuries": [],
     "stats": {
      "Conference": "MAC",
-     "Model rank": 186,
-     "Overall rating (pts/100 vs avg)": -2.0,
+     "Model rank": 185,
+     "Overall rating (pts/100 vs avg)": -1.9,
      "Adj. offense (pts/100 vs avg)": -5.9,
      "Adj. defense (pts/100 vs avg)": 3.9,
      "Tempo (possessions)": 74.5,
@@ -3619,9 +3619,9 @@
     "stats": {
      "Conference": "Big Ten",
      "Model rank": 1,
-     "Overall rating (pts/100 vs avg)": 38.1,
-     "Adj. offense (pts/100 vs avg)": 21.8,
-     "Adj. defense (pts/100 vs avg)": 16.4,
+     "Overall rating (pts/100 vs avg)": 38.0,
+     "Adj. offense (pts/100 vs avg)": 21.7,
+     "Adj. defense (pts/100 vs avg)": 16.3,
      "Tempo (possessions)": 81.3,
      "Last 5": "5-0"
     }
@@ -3666,7 +3666,7 @@
     "stats": {
      "Conference": "NEC",
      "Model rank": 311,
-     "Overall rating (pts/100 vs avg)": -11.6,
+     "Overall rating (pts/100 vs avg)": -11.5,
      "Adj. offense (pts/100 vs avg)": -7.5,
      "Adj. defense (pts/100 vs avg)": -4.1,
      "Tempo (possessions)": 68.0,
@@ -3675,8 +3675,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -39.4,
-    "total": 150.7,
+    "spread": -39.3,
+    "total": 150.8,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -3710,7 +3710,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Am. East",
-     "Model rank": 212,
+     "Model rank": 211,
      "Overall rating (pts/100 vs avg)": -4.1,
      "Adj. offense (pts/100 vs avg)": 0.7,
      "Adj. defense (pts/100 vs avg)": -4.8,
@@ -3720,7 +3720,7 @@
    },
    "lines": null,
    "model": {
-    "spread": -43.5,
+    "spread": -43.4,
     "total": 152.1,
     "home_win_prob": 1.0
    },
@@ -3818,7 +3818,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Metro",
-     "Model rank": 181,
+     "Model rank": 182,
      "Overall rating (pts/100 vs avg)": -1.6,
      "Adj. offense (pts/100 vs avg)": -1.3,
      "Adj. defense (pts/100 vs avg)": -0.3,
@@ -3829,7 +3829,7 @@
    "lines": null,
    "model": {
     "spread": -6.5,
-    "total": 132.0,
+    "total": 132.1,
     "home_win_prob": 0.722
    },
    "notes": [
@@ -3875,7 +3875,7 @@
      "Conference": "MVC",
      "Model rank": 222,
      "Overall rating (pts/100 vs avg)": -4.7,
-     "Adj. offense (pts/100 vs avg)": -0.8,
+     "Adj. offense (pts/100 vs avg)": -0.7,
      "Adj. defense (pts/100 vs avg)": -3.9,
      "Tempo (possessions)": 65.0,
      "Last 5": "0-5"
@@ -3883,7 +3883,7 @@
    },
    "lines": null,
    "model": {
-    "spread": -0.0,
+    "spread": -0.1,
     "total": 143.2,
     "home_win_prob": 0.502
    },
@@ -3912,7 +3912,7 @@
      "Model rank": 184,
      "Overall rating (pts/100 vs avg)": -1.8,
      "Adj. offense (pts/100 vs avg)": 0.2,
-     "Adj. defense (pts/100 vs avg)": -2.1,
+     "Adj. defense (pts/100 vs avg)": -2.0,
      "Tempo (possessions)": 65.1,
      "Last 5": "2-3"
     }
@@ -3931,7 +3931,7 @@
      "Model rank": 123,
      "Overall rating (pts/100 vs avg)": 3.6,
      "Adj. offense (pts/100 vs avg)": 4.4,
-     "Adj. defense (pts/100 vs avg)": -0.9,
+     "Adj. defense (pts/100 vs avg)": -0.8,
      "Tempo (possessions)": 61.9,
      "Last 5": "4-1"
     }
@@ -3964,7 +3964,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Metro",
-     "Model rank": 140,
+     "Model rank": 139,
      "Overall rating (pts/100 vs avg)": 2.2,
      "Adj. offense (pts/100 vs avg)": 3.4,
      "Adj. defense (pts/100 vs avg)": -1.2,
@@ -3984,7 +3984,7 @@
     "stats": {
      "Conference": "Metro",
      "Model rank": 241,
-     "Overall rating (pts/100 vs avg)": -6.5,
+     "Overall rating (pts/100 vs avg)": -6.4,
      "Adj. offense (pts/100 vs avg)": -5.6,
      "Adj. defense (pts/100 vs avg)": -0.9,
      "Tempo (possessions)": 67.0,
@@ -3995,7 +3995,7 @@
    "model": {
     "spread": 2.0,
     "total": 157.5,
-    "home_win_prob": 0.428
+    "home_win_prob": 0.429
    },
    "notes": [
     "Early season: model line is 24% the market's view of these teams"
@@ -4095,8 +4095,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -54.0,
-    "total": 159.0,
+    "spread": -53.9,
+    "total": 159.1,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -4140,8 +4140,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -37.6,
-    "total": 142.6,
+    "spread": -37.5,
+    "total": 142.7,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -4185,8 +4185,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -43.8,
-    "total": 145.7,
+    "spread": -43.7,
+    "total": 145.8,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -4210,7 +4210,7 @@
     "stats": {
      "Conference": "NEC",
      "Model rank": 268,
-     "Overall rating (pts/100 vs avg)": -8.4,
+     "Overall rating (pts/100 vs avg)": -8.3,
      "Adj. offense (pts/100 vs avg)": -2.6,
      "Adj. defense (pts/100 vs avg)": -5.7,
      "Tempo (possessions)": 64.1,
@@ -4228,7 +4228,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Big East",
-     "Model rank": 61,
+     "Model rank": 60,
      "Overall rating (pts/100 vs avg)": 14.0,
      "Adj. offense (pts/100 vs avg)": 4.1,
      "Adj. defense (pts/100 vs avg)": 9.9,
@@ -4279,7 +4279,7 @@
      "Conference": "MAC",
      "Model rank": 116,
      "Overall rating (pts/100 vs avg)": 5.0,
-     "Adj. offense (pts/100 vs avg)": 5.4,
+     "Adj. offense (pts/100 vs avg)": 5.5,
      "Adj. defense (pts/100 vs avg)": -0.5,
      "Tempo (possessions)": 70.7,
      "Last 5": "3-2"
@@ -4287,8 +4287,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -53.4,
-    "total": 159.4,
+    "spread": -53.3,
+    "total": 159.5,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -4326,7 +4326,7 @@
      "Conference": "Mountain West",
      "Model rank": 179,
      "Overall rating (pts/100 vs avg)": -1.5,
-     "Adj. offense (pts/100 vs avg)": 4.3,
+     "Adj. offense (pts/100 vs avg)": 4.4,
      "Adj. defense (pts/100 vs avg)": -5.9,
      "Tempo (possessions)": 64.9,
      "Last 5": "3-2"
@@ -4334,8 +4334,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -46.5,
-    "total": 157.0,
+    "spread": -46.4,
+    "total": 157.1,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -4358,10 +4358,10 @@
     "injuries": [],
     "stats": {
      "Conference": "Southland",
-     "Model rank": 203,
+     "Model rank": 202,
      "Overall rating (pts/100 vs avg)": -3.2,
-     "Adj. offense (pts/100 vs avg)": -2.4,
-     "Adj. defense (pts/100 vs avg)": -0.9,
+     "Adj. offense (pts/100 vs avg)": -2.3,
+     "Adj. defense (pts/100 vs avg)": -0.8,
      "Tempo (possessions)": 62.5,
      "Last 5": "3-2"
     }
@@ -4377,9 +4377,9 @@
     "injuries": [],
     "stats": {
      "Conference": "Southland",
-     "Model rank": 127,
+     "Model rank": 126,
      "Overall rating (pts/100 vs avg)": 3.2,
-     "Adj. offense (pts/100 vs avg)": 2.0,
+     "Adj. offense (pts/100 vs avg)": 2.1,
      "Adj. defense (pts/100 vs avg)": 1.1,
      "Tempo (possessions)": 68.6,
      "Last 5": "2-3"
@@ -4413,7 +4413,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Southland",
-     "Model rank": 315,
+     "Model rank": 314,
      "Overall rating (pts/100 vs avg)": -12.0,
      "Adj. offense (pts/100 vs avg)": -6.6,
      "Adj. defense (pts/100 vs avg)": -5.4,
@@ -4468,9 +4468,9 @@
     "injuries": [],
     "stats": {
      "Conference": "WCC",
-     "Model rank": 216,
+     "Model rank": 219,
      "Overall rating (pts/100 vs avg)": -4.4,
-     "Adj. offense (pts/100 vs avg)": 1.8,
+     "Adj. offense (pts/100 vs avg)": 1.7,
      "Adj. defense (pts/100 vs avg)": -6.1,
      "Tempo (possessions)": 62.3,
      "Last 5": "3-2"
@@ -4497,8 +4497,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -16.8,
-    "total": 146.6,
+    "spread": -16.9,
+    "total": 146.5,
     "home_win_prob": 0.937
    },
    "notes": [
@@ -4543,7 +4543,7 @@
     "stats": {
      "Conference": "Big 12",
      "Model rank": 9,
-     "Overall rating (pts/100 vs avg)": 27.2,
+     "Overall rating (pts/100 vs avg)": 27.3,
      "Adj. offense (pts/100 vs avg)": 11.6,
      "Adj. defense (pts/100 vs avg)": 15.7,
      "Tempo (possessions)": 63.7,
@@ -4608,7 +4608,7 @@
    "lines": null,
    "model": {
     "spread": -38.4,
-    "total": 157.2,
+    "total": 157.1,
     "home_win_prob": 1.0
    },
    "notes": [
@@ -4633,10 +4633,10 @@
     "injuries": [],
     "stats": {
      "Conference": "Summit",
-     "Model rank": 313,
+     "Model rank": 315,
      "Overall rating (pts/100 vs avg)": -12.0,
-     "Adj. offense (pts/100 vs avg)": -7.3,
-     "Adj. defense (pts/100 vs avg)": -4.6,
+     "Adj. offense (pts/100 vs avg)": -7.4,
+     "Adj. defense (pts/100 vs avg)": -4.7,
      "Tempo (possessions)": 66.6,
      "Last 5": "1-4"
     }
@@ -4653,7 +4653,7 @@
     "stats": {
      "Conference": "Big 12",
      "Model rank": 105,
-     "Overall rating (pts/100 vs avg)": 6.3,
+     "Overall rating (pts/100 vs avg)": 6.4,
      "Adj. offense (pts/100 vs avg)": 4.9,
      "Adj. defense (pts/100 vs avg)": 1.5,
      "Tempo (possessions)": 70.2,
@@ -4701,7 +4701,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Mountain West",
-     "Model rank": 59,
+     "Model rank": 58,
      "Overall rating (pts/100 vs avg)": 14.4,
      "Adj. offense (pts/100 vs avg)": 6.6,
      "Adj. defense (pts/100 vs avg)": 7.8,
@@ -4711,7 +4711,7 @@
    },
    "lines": null,
    "model": {
-    "spread": -62.9,
+    "spread": -62.8,
     "total": 157.6,
     "home_win_prob": 1.0
    },
@@ -4811,8 +4811,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -59.4,
-    "total": 162.6,
+    "spread": -59.2,
+    "total": 162.7,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -4901,7 +4901,7 @@
     "stats": {
      "Conference": "Summit",
      "Model rank": 221,
-     "Overall rating (pts/100 vs avg)": -4.6,
+     "Overall rating (pts/100 vs avg)": -4.5,
      "Adj. offense (pts/100 vs avg)": -1.3,
      "Adj. defense (pts/100 vs avg)": -3.3,
      "Tempo (possessions)": 67.2,
@@ -4923,14 +4923,14 @@
      "Overall rating (pts/100 vs avg)": 18.9,
      "Adj. offense (pts/100 vs avg)": 11.2,
      "Adj. defense (pts/100 vs avg)": 7.7,
-     "Tempo (possessions)": 70.6,
+     "Tempo (possessions)": 70.7,
      "Last 5": "5-0"
     }
    },
    "lines": null,
    "model": {
     "spread": -22.1,
-    "total": 152.6,
+    "total": 152.5,
     "home_win_prob": 0.978
    },
    "notes": [
@@ -5011,10 +5011,10 @@
     "stats": {
      "Conference": "SWAC",
      "Model rank": 334,
-     "Overall rating (pts/100 vs avg)": -14.3,
+     "Overall rating (pts/100 vs avg)": -14.2,
      "Adj. offense (pts/100 vs avg)": -6.3,
      "Adj. defense (pts/100 vs avg)": -7.9,
-     "Tempo (possessions)": 66.8,
+     "Tempo (possessions)": 66.7,
      "Last 5": "2-3"
     }
    },
@@ -5029,7 +5029,7 @@
     "injuries": [],
     "stats": {
      "Conference": "SEC",
-     "Model rank": 34,
+     "Model rank": 33,
      "Overall rating (pts/100 vs avg)": 20.4,
      "Adj. offense (pts/100 vs avg)": 11.3,
      "Adj. defense (pts/100 vs avg)": 9.1,
@@ -5040,7 +5040,7 @@
    "lines": null,
    "model": {
     "spread": -32.8,
-    "total": 159.4,
+    "total": 159.3,
     "home_win_prob": 0.999
    },
    "notes": [
@@ -5065,7 +5065,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Ivy",
-     "Model rank": 152,
+     "Model rank": 151,
      "Overall rating (pts/100 vs avg)": 0.9,
      "Adj. offense (pts/100 vs avg)": 0.9,
      "Adj. defense (pts/100 vs avg)": 0.0,
@@ -5176,7 +5176,7 @@
     "stats": {
      "Conference": "MVC",
      "Model rank": 97,
-     "Overall rating (pts/100 vs avg)": 8.2,
+     "Overall rating (pts/100 vs avg)": 8.3,
      "Adj. offense (pts/100 vs avg)": 7.1,
      "Adj. defense (pts/100 vs avg)": 1.1,
      "Tempo (possessions)": 64.3,
@@ -5195,7 +5195,7 @@
     "stats": {
      "Conference": "MVC",
      "Model rank": 256,
-     "Overall rating (pts/100 vs avg)": -7.4,
+     "Overall rating (pts/100 vs avg)": -7.3,
      "Adj. offense (pts/100 vs avg)": -1.6,
      "Adj. defense (pts/100 vs avg)": -5.7,
      "Tempo (possessions)": 66.5,
@@ -5205,7 +5205,7 @@
    "lines": null,
    "model": {
     "spread": 6.7,
-    "total": 147.9,
+    "total": 147.8,
     "home_win_prob": 0.272
    },
    "notes": [
@@ -5415,7 +5415,7 @@
     "stats": {
      "Conference": "SEC",
      "Model rank": 26,
-     "Overall rating (pts/100 vs avg)": 21.8,
+     "Overall rating (pts/100 vs avg)": 21.9,
      "Adj. offense (pts/100 vs avg)": 10.9,
      "Adj. defense (pts/100 vs avg)": 10.9,
      "Tempo (possessions)": 70.7,
@@ -5450,7 +5450,7 @@
     "injuries": [],
     "stats": {
      "Conference": "WCC",
-     "Model rank": 126,
+     "Model rank": 127,
      "Overall rating (pts/100 vs avg)": 3.2,
      "Adj. offense (pts/100 vs avg)": -2.4,
      "Adj. defense (pts/100 vs avg)": 5.6,
@@ -5505,7 +5505,7 @@
     "injuries": [],
     "stats": {
      "Conference": "MVC",
-     "Model rank": 138,
+     "Model rank": 137,
      "Overall rating (pts/100 vs avg)": 2.3,
      "Adj. offense (pts/100 vs avg)": -0.8,
      "Adj. defense (pts/100 vs avg)": 3.1,
@@ -5560,7 +5560,7 @@
     "injuries": [],
     "stats": {
      "Conference": "MVC",
-     "Model rank": 139,
+     "Model rank": 138,
      "Overall rating (pts/100 vs avg)": 2.3,
      "Adj. offense (pts/100 vs avg)": -0.5,
      "Adj. defense (pts/100 vs avg)": 2.8,
@@ -5579,7 +5579,7 @@
     "injuries": [],
     "stats": {
      "Conference": "MVC",
-     "Model rank": 218,
+     "Model rank": 217,
      "Overall rating (pts/100 vs avg)": -4.4,
      "Adj. offense (pts/100 vs avg)": -3.4,
      "Adj. defense (pts/100 vs avg)": -1.0,
@@ -5635,18 +5635,18 @@
     "stats": {
      "Conference": "Pac-12",
      "Model rank": 80,
-     "Overall rating (pts/100 vs avg)": 10.9,
+     "Overall rating (pts/100 vs avg)": 10.8,
      "Adj. offense (pts/100 vs avg)": 8.4,
-     "Adj. defense (pts/100 vs avg)": 2.5,
+     "Adj. defense (pts/100 vs avg)": 2.4,
      "Tempo (possessions)": 71.2,
      "Last 5": "2-3"
     }
    },
    "lines": null,
    "model": {
-    "spread": -13.8,
+    "spread": -13.7,
     "total": 163.1,
-    "home_win_prob": 0.895
+    "home_win_prob": 0.894
    },
    "notes": [
     "Early season: model line is 24% the market's view of these teams"
@@ -5691,9 +5691,9 @@
      "Conference": "Big West",
      "Model rank": 124,
      "Overall rating (pts/100 vs avg)": 3.4,
-     "Adj. offense (pts/100 vs avg)": -2.4,
+     "Adj. offense (pts/100 vs avg)": -2.3,
      "Adj. defense (pts/100 vs avg)": 5.8,
-     "Tempo (possessions)": 74.0,
+     "Tempo (possessions)": 73.9,
      "Last 5": "5-0"
     }
    },
@@ -5746,8 +5746,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -44.0,
-    "total": 149.8,
+    "spread": -43.9,
+    "total": 149.9,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -5793,8 +5793,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -59.2,
-    "total": 158.6,
+    "spread": -59.1,
+    "total": 158.7,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -5817,7 +5817,7 @@
     "injuries": [],
     "stats": {
      "Conference": "SoCon",
-     "Model rank": 209,
+     "Model rank": 208,
      "Overall rating (pts/100 vs avg)": -3.4,
      "Adj. offense (pts/100 vs avg)": 1.2,
      "Adj. defense (pts/100 vs avg)": -4.6,
@@ -5836,7 +5836,7 @@
     "injuries": [],
     "stats": {
      "Conference": "SEC",
-     "Model rank": 33,
+     "Model rank": 34,
      "Overall rating (pts/100 vs avg)": 20.4,
      "Adj. offense (pts/100 vs avg)": 12.3,
      "Adj. defense (pts/100 vs avg)": 8.1,
@@ -5892,18 +5892,18 @@
     "stats": {
      "Conference": "Big 12",
      "Model rank": 166,
-     "Overall rating (pts/100 vs avg)": -0.7,
+     "Overall rating (pts/100 vs avg)": -0.8,
      "Adj. offense (pts/100 vs avg)": 0.7,
-     "Adj. defense (pts/100 vs avg)": -1.4,
+     "Adj. defense (pts/100 vs avg)": -1.5,
      "Tempo (possessions)": 64.6,
      "Last 5": "3-2"
     }
    },
    "lines": null,
    "model": {
-    "spread": -12.0,
+    "spread": -11.9,
     "total": 156.7,
-    "home_win_prob": 0.862
+    "home_win_prob": 0.86
    },
    "notes": [
     "Early season: model line is 24% the market's view of these teams"
@@ -5927,9 +5927,9 @@
     "injuries": [],
     "stats": {
      "Conference": "Summit",
-     "Model rank": 190,
+     "Model rank": 189,
      "Overall rating (pts/100 vs avg)": -2.1,
-     "Adj. offense (pts/100 vs avg)": 1.8,
+     "Adj. offense (pts/100 vs avg)": 1.9,
      "Adj. defense (pts/100 vs avg)": -4.0,
      "Tempo (possessions)": 64.6,
      "Last 5": "5-0"
@@ -5947,18 +5947,18 @@
     "stats": {
      "Conference": "Mountain West",
      "Model rank": 83,
-     "Overall rating (pts/100 vs avg)": 10.3,
+     "Overall rating (pts/100 vs avg)": 10.2,
      "Adj. offense (pts/100 vs avg)": 5.5,
      "Adj. defense (pts/100 vs avg)": 4.8,
-     "Tempo (possessions)": 70.3,
+     "Tempo (possessions)": 70.2,
      "Last 5": "5-0"
     }
    },
    "lines": null,
    "model": {
-    "spread": -13.8,
+    "spread": -13.7,
     "total": 149.4,
-    "home_win_prob": 0.895
+    "home_win_prob": 0.894
    },
    "notes": [
     "Early season: model line is 24% the market's view of these teams"
@@ -5982,8 +5982,8 @@
     "injuries": [],
     "stats": {
      "Conference": "Ivy",
-     "Model rank": 188,
-     "Overall rating (pts/100 vs avg)": -2.1,
+     "Model rank": 187,
+     "Overall rating (pts/100 vs avg)": -2.0,
      "Adj. offense (pts/100 vs avg)": -0.3,
      "Adj. defense (pts/100 vs avg)": -1.7,
      "Tempo (possessions)": 63.9,
@@ -6001,9 +6001,9 @@
     "injuries": [],
     "stats": {
      "Conference": "WCC",
-     "Model rank": 66,
+     "Model rank": 67,
      "Overall rating (pts/100 vs avg)": 13.4,
-     "Adj. offense (pts/100 vs avg)": 11.5,
+     "Adj. offense (pts/100 vs avg)": 11.4,
      "Adj. defense (pts/100 vs avg)": 2.0,
      "Tempo (possessions)": 68.2,
      "Last 5": "3-2"
@@ -6013,7 +6013,7 @@
    "model": {
     "spread": -15.2,
     "total": 150.3,
-    "home_win_prob": 0.917
+    "home_win_prob": 0.916
    },
    "notes": [
     "Early season: model line is 22% the market's view of these teams"
@@ -6037,10 +6037,10 @@
     "injuries": [],
     "stats": {
      "Conference": "WCC",
-     "Model rank": 145,
-     "Overall rating (pts/100 vs avg)": 1.6,
+     "Model rank": 144,
+     "Overall rating (pts/100 vs avg)": 1.5,
      "Adj. offense (pts/100 vs avg)": 4.4,
-     "Adj. defense (pts/100 vs avg)": -2.8,
+     "Adj. defense (pts/100 vs avg)": -2.9,
      "Tempo (possessions)": 67.5,
      "Last 5": "5-0"
     }
@@ -6056,7 +6056,7 @@
     "injuries": [],
     "stats": {
      "Conference": "WCC",
-     "Model rank": 202,
+     "Model rank": 201,
      "Overall rating (pts/100 vs avg)": -3.0,
      "Adj. offense (pts/100 vs avg)": -3.0,
      "Adj. defense (pts/100 vs avg)": 0.1,
@@ -6068,7 +6068,7 @@
    "model": {
     "spread": -0.5,
     "total": 148.3,
-    "home_win_prob": 0.517
+    "home_win_prob": 0.519
    },
    "notes": [
     "Early season: model line is 20% the market's view of these teams"
@@ -6092,7 +6092,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Ivy",
-     "Model rank": 150,
+     "Model rank": 149,
      "Overall rating (pts/100 vs avg)": 1.1,
      "Adj. offense (pts/100 vs avg)": -1.3,
      "Adj. defense (pts/100 vs avg)": 2.4,
@@ -6111,7 +6111,7 @@
     "injuries": [],
     "stats": {
      "Conference": "WCC",
-     "Model rank": 136,
+     "Model rank": 135,
      "Overall rating (pts/100 vs avg)": 2.4,
      "Adj. offense (pts/100 vs avg)": -1.6,
      "Adj. defense (pts/100 vs avg)": 3.9,
@@ -6178,7 +6178,7 @@
     "book": "DraftKings",
     "spread": -9.5,
     "spread_open": -9.5,
-    "total": 149.5,
+    "total": 148.5,
     "total_open": 148.5,
     "home_ml": -429.0,
     "away_ml": 337.0,
@@ -6212,7 +6212,7 @@
     "injuries": [],
     "stats": {
      "Conference": "MAC",
-     "Model rank": 171,
+     "Model rank": 172,
      "Overall rating (pts/100 vs avg)": -1.0,
      "Adj. offense (pts/100 vs avg)": -0.5,
      "Adj. defense (pts/100 vs avg)": -0.5,
@@ -6234,7 +6234,7 @@
      "Model rank": 25,
      "Overall rating (pts/100 vs avg)": 22.0,
      "Adj. offense (pts/100 vs avg)": 11.8,
-     "Adj. defense (pts/100 vs avg)": 10.1,
+     "Adj. defense (pts/100 vs avg)": 10.2,
      "Tempo (possessions)": 77.6,
      "Last 5": "4-1"
     }
@@ -6267,10 +6267,10 @@
     "injuries": [],
     "stats": {
      "Conference": "SoCon",
-     "Model rank": 211,
+     "Model rank": 210,
      "Overall rating (pts/100 vs avg)": -4.0,
      "Adj. offense (pts/100 vs avg)": 0.5,
-     "Adj. defense (pts/100 vs avg)": -4.5,
+     "Adj. defense (pts/100 vs avg)": -4.4,
      "Tempo (possessions)": 67.7,
      "Last 5": "3-2"
     }
@@ -6286,10 +6286,10 @@
     "injuries": [],
     "stats": {
      "Conference": "SoCon",
-     "Model rank": 153,
+     "Model rank": 152,
      "Overall rating (pts/100 vs avg)": 0.9,
      "Adj. offense (pts/100 vs avg)": 0.4,
-     "Adj. defense (pts/100 vs avg)": 0.4,
+     "Adj. defense (pts/100 vs avg)": 0.5,
      "Tempo (possessions)": 68.7,
      "Last 5": "3-2"
     }
@@ -6351,9 +6351,9 @@
    },
    "lines": null,
    "model": {
-    "spread": -6.9,
+    "spread": -7.0,
     "total": 143.6,
-    "home_win_prob": 0.736
+    "home_win_prob": 0.737
    },
    "notes": [
     "Early season: model line is 22% the market's view of these teams"
@@ -6378,10 +6378,10 @@
     "stats": {
      "Conference": "Patriot",
      "Model rank": 163,
-     "Overall rating (pts/100 vs avg)": -0.3,
+     "Overall rating (pts/100 vs avg)": -0.2,
      "Adj. offense (pts/100 vs avg)": 3.5,
      "Adj. defense (pts/100 vs avg)": -3.7,
-     "Tempo (possessions)": 64.3,
+     "Tempo (possessions)": 64.2,
      "Last 5": "3-2"
     }
    },
@@ -6432,10 +6432,10 @@
     "injuries": [],
     "stats": {
      "Conference": "Patriot",
-     "Model rank": 296,
+     "Model rank": 297,
      "Overall rating (pts/100 vs avg)": -10.7,
      "Adj. offense (pts/100 vs avg)": -5.2,
-     "Adj. defense (pts/100 vs avg)": -5.5,
+     "Adj. defense (pts/100 vs avg)": -5.4,
      "Tempo (possessions)": 66.2,
      "Last 5": "2-3"
     }
@@ -6461,9 +6461,9 @@
    },
    "lines": null,
    "model": {
-    "spread": 0.2,
+    "spread": 0.1,
     "total": 142.1,
-    "home_win_prob": 0.494
+    "home_win_prob": 0.495
    },
    "notes": [
     "Early season: model line is 22% the market's view of these teams"
@@ -6487,9 +6487,9 @@
     "injuries": [],
     "stats": {
      "Conference": "NEC",
-     "Model rank": 343,
-     "Overall rating (pts/100 vs avg)": -15.9,
-     "Adj. offense (pts/100 vs avg)": -13.2,
+     "Model rank": 341,
+     "Overall rating (pts/100 vs avg)": -15.8,
+     "Adj. offense (pts/100 vs avg)": -13.1,
      "Adj. defense (pts/100 vs avg)": -2.7,
      "Tempo (possessions)": 62.0,
      "Last 5": "1-4"
@@ -6543,7 +6543,7 @@
     "stats": {
      "Conference": "American",
      "Model rank": 132,
-     "Overall rating (pts/100 vs avg)": 2.8,
+     "Overall rating (pts/100 vs avg)": 2.9,
      "Adj. offense (pts/100 vs avg)": 4.3,
      "Adj. defense (pts/100 vs avg)": -1.5,
      "Tempo (possessions)": 68.6,
@@ -6561,19 +6561,19 @@
     "injuries": [],
     "stats": {
      "Conference": "American",
-     "Model rank": 205,
-     "Overall rating (pts/100 vs avg)": -3.3,
+     "Model rank": 207,
+     "Overall rating (pts/100 vs avg)": -3.4,
      "Adj. offense (pts/100 vs avg)": -3.7,
-     "Adj. defense (pts/100 vs avg)": 0.4,
-     "Tempo (possessions)": 76.4,
+     "Adj. defense (pts/100 vs avg)": 0.3,
+     "Tempo (possessions)": 76.3,
      "Last 5": "3-2"
     }
    },
    "lines": null,
    "model": {
-    "spread": 0.9,
+    "spread": 1.0,
     "total": 156.5,
-    "home_win_prob": 0.466
+    "home_win_prob": 0.464
    },
    "notes": [
     "Early season: model line is 22% the market's view of these teams"
@@ -6618,8 +6618,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -35.2,
-    "total": 148.1,
+    "spread": -35.1,
+    "total": 148.2,
     "home_win_prob": 0.999
    },
    "notes": []
@@ -6700,7 +6700,7 @@
      "Model rank": 49,
      "Overall rating (pts/100 vs avg)": 15.8,
      "Adj. offense (pts/100 vs avg)": 3.6,
-     "Adj. defense (pts/100 vs avg)": 12.1,
+     "Adj. defense (pts/100 vs avg)": 12.2,
      "Tempo (possessions)": 62.2,
      "Last 5": "4-1"
     }
@@ -6716,7 +6716,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Big East",
-     "Model rank": 62,
+     "Model rank": 61,
      "Overall rating (pts/100 vs avg)": 13.9,
      "Adj. offense (pts/100 vs avg)": 3.7,
      "Adj. defense (pts/100 vs avg)": 10.2,
@@ -6728,7 +6728,7 @@
    "model": {
     "spread": -3.8,
     "total": 129.1,
-    "home_win_prob": 0.636
+    "home_win_prob": 0.635
    },
    "notes": [
     "Early season: model line is 24% the market's view of these teams"
@@ -6775,7 +6775,7 @@
      "Overall rating (pts/100 vs avg)": -8.9,
      "Adj. offense (pts/100 vs avg)": -5.4,
      "Adj. defense (pts/100 vs avg)": -3.5,
-     "Tempo (possessions)": 61.1,
+     "Tempo (possessions)": 61.0,
      "Last 5": "2-3"
     }
    },
@@ -6783,7 +6783,7 @@
    "model": {
     "spread": -3.7,
     "total": 137.4,
-    "home_win_prob": 0.632
+    "home_win_prob": 0.633
    },
    "notes": [
     "Early season: model line is 22% the market's view of these teams"
@@ -6862,7 +6862,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Patriot",
-     "Model rank": 208,
+     "Model rank": 206,
      "Overall rating (pts/100 vs avg)": -3.4,
      "Adj. offense (pts/100 vs avg)": -0.4,
      "Adj. defense (pts/100 vs avg)": -2.9,
@@ -6881,9 +6881,9 @@
     "injuries": [],
     "stats": {
      "Conference": "Patriot",
-     "Model rank": 269,
+     "Model rank": 271,
      "Overall rating (pts/100 vs avg)": -8.4,
-     "Adj. offense (pts/100 vs avg)": -4.0,
+     "Adj. offense (pts/100 vs avg)": -4.1,
      "Adj. defense (pts/100 vs avg)": -4.3,
      "Tempo (possessions)": 68.0,
      "Last 5": "2-3"
@@ -6893,7 +6893,7 @@
    "model": {
     "spread": -0.2,
     "total": 143.5,
-    "home_win_prob": 0.508
+    "home_win_prob": 0.507
    },
    "notes": [
     "Early season: model line is 24% the market's view of these teams"
@@ -6919,7 +6919,7 @@
      "Conference": "SoCon",
      "Model rank": 162,
      "Overall rating (pts/100 vs avg)": -0.2,
-     "Adj. offense (pts/100 vs avg)": 1.5,
+     "Adj. offense (pts/100 vs avg)": 1.6,
      "Adj. defense (pts/100 vs avg)": -1.7,
      "Tempo (possessions)": 64.3,
      "Last 5": "4-1"
@@ -6936,11 +6936,11 @@
     "injuries": [],
     "stats": {
      "Conference": "SoCon",
-     "Model rank": 187,
-     "Overall rating (pts/100 vs avg)": -2.1,
+     "Model rank": 186,
+     "Overall rating (pts/100 vs avg)": -2.0,
      "Adj. offense (pts/100 vs avg)": -1.7,
      "Adj. defense (pts/100 vs avg)": -0.4,
-     "Tempo (possessions)": 76.1,
+     "Tempo (possessions)": 76.0,
      "Last 5": "2-3"
     }
    },
@@ -6948,7 +6948,7 @@
    "model": {
     "spread": -3.1,
     "total": 151.7,
-    "home_win_prob": 0.61
+    "home_win_prob": 0.611
    },
    "notes": [
     "Early season: model line is 20% the market's view of these teams"
@@ -6972,9 +6972,9 @@
     "injuries": [],
     "stats": {
      "Conference": "SoCon",
-     "Model rank": 134,
+     "Model rank": 133,
      "Overall rating (pts/100 vs avg)": 2.6,
-     "Adj. offense (pts/100 vs avg)": 3.2,
+     "Adj. offense (pts/100 vs avg)": 3.3,
      "Adj. defense (pts/100 vs avg)": -0.7,
      "Tempo (possessions)": 70.8,
      "Last 5": "4-1"
@@ -7046,7 +7046,7 @@
     "injuries": [],
     "stats": {
      "Conference": "SoCon",
-     "Model rank": 201,
+     "Model rank": 200,
      "Overall rating (pts/100 vs avg)": -2.8,
      "Adj. offense (pts/100 vs avg)": 3.9,
      "Adj. defense (pts/100 vs avg)": -6.7,
@@ -7057,7 +7057,7 @@
    "lines": null,
    "model": {
     "spread": 3.4,
-    "total": 170.3,
+    "total": 170.2,
     "home_win_prob": 0.378
    },
    "notes": [
@@ -7082,7 +7082,7 @@
     "injuries": [],
     "stats": {
      "Conference": "Horizon",
-     "Model rank": 199,
+     "Model rank": 198,
      "Overall rating (pts/100 vs avg)": -2.7,
      "Adj. offense (pts/100 vs avg)": -0.4,
      "Adj. defense (pts/100 vs avg)": -2.2,
@@ -7102,7 +7102,7 @@
     "stats": {
      "Conference": "Horizon",
      "Model rank": 226,
-     "Overall rating (pts/100 vs avg)": -4.9,
+     "Overall rating (pts/100 vs avg)": -4.8,
      "Adj. offense (pts/100 vs avg)": -1.0,
      "Adj. defense (pts/100 vs avg)": -3.8,
      "Tempo (possessions)": 69.5,
@@ -7169,7 +7169,7 @@
    "model": {
     "spread": 4.6,
     "total": 151.4,
-    "home_win_prob": 0.338
+    "home_win_prob": 0.339
    },
    "notes": [
     "Early season: model line is 22% the market's view of these teams"
@@ -7269,8 +7269,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -29.1,
-    "total": 149.6,
+    "spread": -29.0,
+    "total": 149.7,
     "home_win_prob": 0.996
    },
    "notes": []
@@ -7324,7 +7324,7 @@
    "model": {
     "spread": -6.2,
     "total": 146.4,
-    "home_win_prob": 0.712
+    "home_win_prob": 0.713
    },
    "notes": [
     "Early season: model line is 22% the market's view of these teams"
@@ -7379,7 +7379,7 @@
    "model": {
     "spread": -1.6,
     "total": 153.4,
-    "home_win_prob": 0.557
+    "home_win_prob": 0.556
    },
    "notes": [
     "Early season: model line is 22% the market's view of these teams"
@@ -7477,9 +7477,9 @@
     "injuries": [],
     "stats": {
      "Conference": "Horizon",
-     "Model rank": 239,
+     "Model rank": 240,
      "Overall rating (pts/100 vs avg)": -6.2,
-     "Adj. offense (pts/100 vs avg)": -4.2,
+     "Adj. offense (pts/100 vs avg)": -4.3,
      "Adj. defense (pts/100 vs avg)": -1.9,
      "Tempo (possessions)": 72.7,
      "Last 5": "4-1"
@@ -7489,7 +7489,7 @@
    "model": {
     "spread": -4.2,
     "total": 160.3,
-    "home_win_prob": 0.648
+    "home_win_prob": 0.647
    },
    "notes": [
     "Early season: model line is 22% the market's view of these teams"
@@ -7516,7 +7516,7 @@
      "Model rank": 112,
      "Overall rating (pts/100 vs avg)": 5.4,
      "Adj. offense (pts/100 vs avg)": 5.1,
-     "Adj. defense (pts/100 vs avg)": 0.2,
+     "Adj. defense (pts/100 vs avg)": 0.3,
      "Tempo (possessions)": 67.4,
      "Last 5": "2-3"
     }
@@ -7535,7 +7535,7 @@
      "Model rank": 338,
      "Overall rating (pts/100 vs avg)": -15.4,
      "Adj. offense (pts/100 vs avg)": -3.8,
-     "Adj. defense (pts/100 vs avg)": -11.7,
+     "Adj. defense (pts/100 vs avg)": -11.6,
      "Tempo (possessions)": 67.1,
      "Last 5": "2-3"
     }
@@ -7568,11 +7568,11 @@
     "injuries": [],
     "stats": {
      "Conference": "Horizon",
-     "Model rank": 302,
-     "Overall rating (pts/100 vs avg)": -11.1,
+     "Model rank": 303,
+     "Overall rating (pts/100 vs avg)": -11.2,
      "Adj. offense (pts/100 vs avg)": -7.6,
      "Adj. defense (pts/100 vs avg)": -3.5,
-     "Tempo (possessions)": 64.2,
+     "Tempo (possessions)": 64.1,
      "Last 5": "1-4"
     }
    },
@@ -7598,8 +7598,8 @@
    "lines": null,
    "model": {
     "spread": -5.5,
-    "total": 139.5,
-    "home_win_prob": 0.691
+    "total": 139.3,
+    "home_win_prob": 0.692
    },
    "notes": [
     "Early season: model line is 22% the market's view of these teams"
@@ -7692,17 +7692,17 @@
     "stats": {
      "Conference": "SWAC",
      "Model rank": 333,
-     "Overall rating (pts/100 vs avg)": -14.1,
+     "Overall rating (pts/100 vs avg)": -14.0,
      "Adj. offense (pts/100 vs avg)": -7.6,
-     "Adj. defense (pts/100 vs avg)": -6.5,
+     "Adj. defense (pts/100 vs avg)": -6.4,
      "Tempo (possessions)": 65.0,
      "Last 5": "1-4"
     }
    },
    "lines": null,
    "model": {
-    "spread": -37.1,
-    "total": 149.4,
+    "spread": -37.0,
+    "total": 149.5,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -7729,7 +7729,7 @@
      "Overall rating (pts/100 vs avg)": 10.0,
      "Adj. offense (pts/100 vs avg)": 2.6,
      "Adj. defense (pts/100 vs avg)": 7.4,
-     "Tempo (possessions)": 63.4,
+     "Tempo (possessions)": 63.5,
      "Last 5": "5-0"
     }
    },
@@ -7737,29 +7737,29 @@
     "name": "Duquesne",
     "short": "Duquesne",
     "abbr": "DUQ",
-    "record": "8-5",
+    "record": "9-5",
     "score": null,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "A10",
-     "Model rank": 195,
-     "Overall rating (pts/100 vs avg)": -2.5,
-     "Adj. offense (pts/100 vs avg)": 1.2,
-     "Adj. defense (pts/100 vs avg)": -3.7,
-     "Tempo (possessions)": 61.9,
-     "Last 5": "2-3"
+     "Model rank": 214,
+     "Overall rating (pts/100 vs avg)": -4.2,
+     "Adj. offense (pts/100 vs avg)": 0.3,
+     "Adj. defense (pts/100 vs avg)": -4.5,
+     "Tempo (possessions)": 63.1,
+     "Last 5": "3-2"
     }
    },
    "lines": null,
    "model": {
-    "spread": 4.5,
-    "total": 136.2,
-    "home_win_prob": 0.341
+    "spread": 5.7,
+    "total": 137.4,
+    "home_win_prob": 0.302
    },
    "notes": [
-    "Early season: model line is 24% the market's view of these teams"
+    "Early season: model line is 22% the market's view of these teams"
    ]
   },
   {
@@ -7782,7 +7782,7 @@
      "Conference": "A10",
      "Model rank": 242,
      "Overall rating (pts/100 vs avg)": -6.5,
-     "Adj. offense (pts/100 vs avg)": -5.1,
+     "Adj. offense (pts/100 vs avg)": -5.0,
      "Adj. defense (pts/100 vs avg)": -1.4,
      "Tempo (possessions)": 70.1,
      "Last 5": "3-2"
@@ -7835,7 +7835,7 @@
     "injuries": [],
     "stats": {
      "Conference": "A10",
-     "Model rank": 141,
+     "Model rank": 140,
      "Overall rating (pts/100 vs avg)": 2.2,
      "Adj. offense (pts/100 vs avg)": 0.9,
      "Adj. defense (pts/100 vs avg)": 1.3,
@@ -7919,8 +7919,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -8.1,
-    "total": 146.2,
+    "spread": -8.0,
+    "total": 146.3,
     "home_win_prob": 0.768
    },
    "notes": [
@@ -7938,18 +7938,18 @@
     "name": "Saint Louis",
     "short": "Saint Louis",
     "abbr": "SLU",
-    "record": "9-4",
+    "record": "10-4",
     "score": null,
     "rest_days": 3,
     "b2b": false,
     "injuries": [],
     "stats": {
      "Conference": "A10",
-     "Model rank": 57,
-     "Overall rating (pts/100 vs avg)": 14.7,
-     "Adj. offense (pts/100 vs avg)": 11.9,
-     "Adj. defense (pts/100 vs avg)": 2.9,
-     "Tempo (possessions)": 71.0,
+     "Model rank": 63,
+     "Overall rating (pts/100 vs avg)": 13.7,
+     "Adj. offense (pts/100 vs avg)": 11.6,
+     "Adj. defense (pts/100 vs avg)": 2.1,
+     "Tempo (possessions)": 70.8,
      "Last 5": "5-0"
     }
    },
@@ -7974,12 +7974,12 @@
    },
    "lines": null,
    "model": {
-    "spread": 4.1,
+    "spread": 3.2,
     "total": 153.0,
-    "home_win_prob": 0.355
+    "home_win_prob": 0.384
    },
    "notes": [
-    "Early season: model line is 24% the market's view of these teams"
+    "Early season: model line is 22% the market's view of these teams"
    ]
   },
   {
@@ -8012,8 +8012,8 @@
     "stats": {
      "Conference": "SWAC",
      "Model rank": 362,
-     "Overall rating (pts/100 vs avg)": -27.6,
-     "Adj. offense (pts/100 vs avg)": -16.8,
+     "Overall rating (pts/100 vs avg)": -27.7,
+     "Adj. offense (pts/100 vs avg)": -16.9,
      "Adj. defense (pts/100 vs avg)": -10.8,
      "Tempo (possessions)": 68.5,
      "Last 5": "0-5"
@@ -8021,7 +8021,7 @@
    },
    "lines": null,
    "model": {
-    "spread": -25.7,
+    "spread": -25.5,
     "total": 149.8,
     "home_win_prob": 0.99
    },
@@ -8113,7 +8113,7 @@
     "injuries": [],
     "stats": {
      "Conference": "SoCon",
-     "Model rank": 209,
+     "Model rank": 208,
      "Overall rating (pts/100 vs avg)": -3.4,
      "Adj. offense (pts/100 vs avg)": 1.2,
      "Adj. defense (pts/100 vs avg)": -4.6,
@@ -8123,8 +8123,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -43.8,
-    "total": 157.5,
+    "spread": -43.7,
+    "total": 157.6,
     "home_win_prob": 1.0
    },
    "notes": []
@@ -8166,10 +8166,10 @@
     "injuries": [],
     "stats": {
      "Conference": "American",
-     "Model rank": 207,
-     "Overall rating (pts/100 vs avg)": -3.4,
+     "Model rank": 205,
+     "Overall rating (pts/100 vs avg)": -3.3,
      "Adj. offense (pts/100 vs avg)": -2.8,
-     "Adj. defense (pts/100 vs avg)": -0.6,
+     "Adj. defense (pts/100 vs avg)": -0.5,
      "Tempo (possessions)": 72.9,
      "Last 5": "2-3"
     }
@@ -8368,8 +8368,8 @@
     "stats": {
      "Conference": "Atlantic Sun",
      "Model rank": 324,
-     "Overall rating (pts/100 vs avg)": -12.7,
-     "Adj. offense (pts/100 vs avg)": -2.0,
+     "Overall rating (pts/100 vs avg)": -12.6,
+     "Adj. offense (pts/100 vs avg)": -1.9,
      "Adj. defense (pts/100 vs avg)": -10.7,
      "Tempo (possessions)": 67.5,
      "Last 5": "1-4"
@@ -8387,7 +8387,7 @@
     "stats": {
      "Conference": "UAC",
      "Model rank": 281,
-     "Overall rating (pts/100 vs avg)": -9.4,
+     "Overall rating (pts/100 vs avg)": -9.3,
      "Adj. offense (pts/100 vs avg)": -3.8,
      "Adj. defense (pts/100 vs avg)": -5.6,
      "Tempo (possessions)": 70.7,
@@ -8397,7 +8397,7 @@
    "lines": null,
    "model": {
     "spread": -7.9,
-    "total": 155.7,
+    "total": 155.6,
     "home_win_prob": 0.764
    },
    "notes": [
@@ -8422,7 +8422,7 @@
     "injuries": [],
     "stats": {
      "Conference": "A10",
-     "Model rank": 63,
+     "Model rank": 62,
      "Overall rating (pts/100 vs avg)": 13.8,
      "Adj. offense (pts/100 vs avg)": 7.3,
      "Adj. defense (pts/100 vs avg)": 6.5,
@@ -8441,7 +8441,7 @@
     "injuries": [],
     "stats": {
      "Conference": "A10",
-     "Model rank": 137,
+     "Model rank": 136,
      "Overall rating (pts/100 vs avg)": 2.3,
      "Adj. offense (pts/100 vs avg)": -0.2,
      "Adj. defense (pts/100 vs avg)": 2.6,
@@ -8508,7 +8508,7 @@
    "model": {
     "spread": 4.9,
     "total": 148.9,
-    "home_win_prob": 0.326
+    "home_win_prob": 0.327
    },
    "notes": [
     "Early season: model line is 24% the market's view of these teams"
@@ -8533,7 +8533,7 @@
     "stats": {
      "Conference": "American",
      "Model rank": 82,
-     "Overall rating (pts/100 vs avg)": 10.4,
+     "Overall rating (pts/100 vs avg)": 10.3,
      "Adj. offense (pts/100 vs avg)": 6.6,
      "Adj. defense (pts/100 vs avg)": 3.8,
      "Tempo (possessions)": 76.4,
@@ -8552,7 +8552,7 @@
     "stats": {
      "Conference": "American",
      "Model rank": 77,
-     "Overall rating (pts/100 vs avg)": 11.9,
+     "Overall rating (pts/100 vs avg)": 12.0,
      "Adj. offense (pts/100 vs avg)": 6.3,
      "Adj. defense (pts/100 vs avg)": 5.7,
      "Tempo (possessions)": 68.0,
@@ -8561,9 +8561,9 @@
    },
    "lines": null,
    "model": {
-    "spread": -5.5,
+    "spread": -5.6,
     "total": 156.6,
-    "home_win_prob": 0.693
+    "home_win_prob": 0.695
    },
    "notes": [
     "Early season: model line is 22% the market's view of these teams"
@@ -8600,17 +8600,17 @@
     "injuries": [],
     "stats": {
      "Conference": "Summit",
-     "Model rank": 317,
+     "Model rank": 318,
      "Overall rating (pts/100 vs avg)": -12.1,
-     "Adj. offense (pts/100 vs avg)": -3.8,
+     "Adj. offense (pts/100 vs avg)": -3.9,
      "Adj. defense (pts/100 vs avg)": -8.3,
-     "Tempo (possessions)": 66.6,
+     "Tempo (possessions)": 66.5,
      "Last 5": "3-2"
     }
    },
    "lines": null,
    "model": {
-    "spread": -39.4,
+    "spread": -39.2,
     "total": 155.0,
     "home_win_prob": 1.0
    },
@@ -8653,7 +8653,7 @@
     "injuries": [],
     "stats": {
      "Conference": "OVC",
-     "Model rank": 238,
+     "Model rank": 237,
      "Overall rating (pts/100 vs avg)": -6.0,
      "Adj. offense (pts/100 vs avg)": -6.9,
      "Adj. defense (pts/100 vs avg)": 0.9,
@@ -8665,7 +8665,7 @@
    "model": {
     "spread": -4.0,
     "total": 138.0,
-    "home_win_prob": 0.642
+    "home_win_prob": 0.643
    },
    "notes": [
     "Holiday Hoops Classic",
@@ -8692,8 +8692,8 @@
      "Conference": "OVC",
      "Model rank": 250,
      "Overall rating (pts/100 vs avg)": -7.0,
-     "Adj. offense (pts/100 vs avg)": -3.6,
-     "Adj. defense (pts/100 vs avg)": -3.5,
+     "Adj. offense (pts/100 vs avg)": -3.5,
+     "Adj. defense (pts/100 vs avg)": -3.4,
      "Tempo (possessions)": 68.5,
      "Last 5": "4-1"
     }
@@ -8709,7 +8709,7 @@
     "injuries": [],
     "stats": {
      "Conference": "OVC",
-     "Model rank": 144,
+     "Model rank": 143,
      "Overall rating (pts/100 vs avg)": 1.7,
      "Adj. offense (pts/100 vs avg)": 1.3,
      "Adj. defense (pts/100 vs avg)": 0.4,
@@ -8721,7 +8721,7 @@
    "model": {
     "spread": -11.9,
     "total": 147.7,
-    "home_win_prob": 0.859
+    "home_win_prob": 0.86
    },
    "notes": [
     "Early season: model line is 20% the market's view of these teams"
@@ -8766,7 +8766,7 @@
    },
    "lines": null,
    "model": {
-    "spread": -40.3,
+    "spread": -40.2,
     "total": 159.6,
     "home_win_prob": 1.0
    },
@@ -8791,7 +8791,7 @@
     "stats": {
      "Conference": "American",
      "Model rank": 258,
-     "Overall rating (pts/100 vs avg)": -7.5,
+     "Overall rating (pts/100 vs avg)": -7.4,
      "Adj. offense (pts/100 vs avg)": -4.0,
      "Adj. defense (pts/100 vs avg)": -3.5,
      "Tempo (possessions)": 69.9,
@@ -8868,8 +8868,8 @@
    },
    "lines": null,
    "model": {
-    "spread": -57.7,
-    "total": 165.1,
+    "spread": -57.5,
+    "total": 165.2,
     "home_win_prob": 1.0
    },
    "notes": []
