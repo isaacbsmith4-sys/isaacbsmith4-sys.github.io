@@ -1,7 +1,7 @@
 {
  "sport": "NCAAB",
  "format": 1,
- "generated_at": "2026-12-27T12:23Z",
+ "generated_at": "2026-12-27T18:18Z",
  "games": [
   {
    "id": "ncaab-401925784",
@@ -749,7 +749,7 @@
     }
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "spread": -13.5,
     "spread_open": -16.5,
     "total": 144.5,
@@ -998,7 +998,7 @@
     }
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "spread": -30.5,
     "spread_open": -32.5,
     "total": 147.5,
@@ -1110,7 +1110,7 @@
     }
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "spread": -34.5,
     "spread_open": -33.5,
     "total": 142.5,
@@ -1224,6 +1224,51 @@
    "notes": []
   },
   {
+   "id": "ncaab-401930569",
+   "date": "2026-12-28",
+   "start": "2026-12-29T00:00Z",
+   "status": "pre",
+   "status_text": null,
+   "neutral": false,
+   "away": {
+    "name": "Mobile",
+    "short": "Mobile",
+    "abbr": "MOBL",
+    "record": null,
+    "score": null,
+    "rest_days": 7,
+    "b2b": false,
+    "injuries": [],
+    "stats": {}
+   },
+   "home": {
+    "name": "South Alabama",
+    "short": "South Alabama",
+    "abbr": "USA",
+    "record": "7-7",
+    "score": null,
+    "rest_days": 7,
+    "b2b": false,
+    "injuries": [],
+    "stats": {
+     "Conference": "Sun Belt",
+     "Model rank": 262,
+     "Overall rating (pts/100 vs avg)": -7.6,
+     "Adj. offense (pts/100 vs avg)": -2.4,
+     "Adj. defense (pts/100 vs avg)": -5.2,
+     "Tempo (possessions)": 64.6,
+     "Last 5": "2-3"
+    }
+   },
+   "lines": null,
+   "model": {
+    "spread": -40.8,
+    "total": 152.1,
+    "home_win_prob": 1.0
+   },
+   "notes": []
+  },
+  {
    "id": "ncaab-401906799",
    "date": "2026-12-28",
    "start": "2026-12-29T00:30Z",
@@ -1269,7 +1314,7 @@
     }
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "spread": -16.5,
     "spread_open": -16.5,
     "total": 153.5,
@@ -1333,11 +1378,21 @@
      "Last 5": "5-0"
     }
    },
-   "lines": null,
+   "lines": {
+    "book": "DraftKings",
+    "spread": -13.5,
+    "spread_open": -13.5,
+    "total": 156.5,
+    "total_open": 156.5,
+    "home_ml": -880.0,
+    "away_ml": 630.0,
+    "home_ml_open": -880.0,
+    "away_ml_open": 630.0
+   },
    "model": {
-    "spread": -16.5,
-    "total": 157.1,
-    "home_win_prob": 0.934
+    "spread": -16.6,
+    "total": 157.2,
+    "home_win_prob": 0.935
    },
    "notes": [
     "Early season: model line is 22% the market's view of these teams"
@@ -1389,7 +1444,7 @@
     }
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "spread": -36.5,
     "spread_open": -36.5,
     "total": 135.5,
@@ -1499,8 +1554,8 @@
     }
    },
    "lines": {
-    "book": "Draft Kings",
-    "spread": -25.5,
+    "book": "DraftKings",
+    "spread": -26.5,
     "spread_open": -24.5,
     "total": 144.5,
     "total_open": 144.5,
@@ -1511,7 +1566,7 @@
    },
    "model": {
     "spread": -26.1,
-    "total": 149.4,
+    "total": 149.5,
     "home_win_prob": 0.991
    },
    "notes": [
@@ -1611,7 +1666,7 @@
     }
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "spread": -20.5,
     "spread_open": -19.5,
     "total": 152.5,
@@ -1623,7 +1678,7 @@
    },
    "model": {
     "spread": -22.9,
-    "total": 157.2,
+    "total": 157.3,
     "home_win_prob": 0.981
    },
    "notes": [
@@ -1676,7 +1731,7 @@
     }
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "spread": -7.5,
     "spread_open": -8.5,
     "total": 143.5,
@@ -1788,51 +1843,6 @@
    "notes": []
   },
   {
-   "id": "ncaab-401930569",
-   "date": "2026-12-28",
-   "start": "2026-12-29T01:00Z",
-   "status": "pre",
-   "status_text": null,
-   "neutral": false,
-   "away": {
-    "name": "Mobile",
-    "short": "Mobile",
-    "abbr": "MOBL",
-    "record": null,
-    "score": null,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {}
-   },
-   "home": {
-    "name": "South Alabama",
-    "short": "South Alabama",
-    "abbr": "USA",
-    "record": "7-7",
-    "score": null,
-    "rest_days": 7,
-    "b2b": false,
-    "injuries": [],
-    "stats": {
-     "Conference": "Sun Belt",
-     "Model rank": 262,
-     "Overall rating (pts/100 vs avg)": -7.6,
-     "Adj. offense (pts/100 vs avg)": -2.4,
-     "Adj. defense (pts/100 vs avg)": -5.2,
-     "Tempo (possessions)": 64.6,
-     "Last 5": "2-3"
-    }
-   },
-   "lines": null,
-   "model": {
-    "spread": -40.8,
-    "total": 152.1,
-    "home_win_prob": 1.0
-   },
-   "notes": []
-  },
-  {
    "id": "ncaab-401909749",
    "date": "2026-12-28",
    "start": "2026-12-29T02:00Z",
@@ -1878,10 +1888,10 @@
     }
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "spread": -36.5,
     "spread_open": -38.5,
-    "total": 149.5,
+    "total": 150.5,
     "total_open": 148.5,
     "home_ml": null,
     "away_ml": null,
@@ -2037,8 +2047,8 @@
     }
    },
    "lines": {
-    "book": "Draft Kings",
-    "spread": -13.5,
+    "book": "DraftKings",
+    "spread": -14.5,
     "spread_open": -12.5,
     "total": 159.5,
     "total_open": 160.5,
@@ -2050,7 +2060,7 @@
    "model": {
     "spread": -12.8,
     "total": 157.7,
-    "home_win_prob": 0.877
+    "home_win_prob": 0.878
    },
    "notes": [
     "Early season: model line is 24% the market's view of these teams"
@@ -2102,10 +2112,10 @@
     }
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "spread": 10.5,
     "spread_open": 10.5,
-    "total": 140.5,
+    "total": 139.5,
     "total_open": 140.5,
     "home_ml": null,
     "away_ml": null,
@@ -2963,13 +2973,13 @@
     }
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "spread": 1.5,
     "spread_open": -1.5,
-    "total": 160.5,
+    "total": 158.5,
     "total_open": 160.5,
-    "home_ml": -105.0,
-    "away_ml": -115.0,
+    "home_ml": -101.0,
+    "away_ml": -119.0,
     "home_ml_open": -113.0,
     "away_ml_open": -106.0
    },
@@ -4488,7 +4498,7 @@
    "lines": null,
    "model": {
     "spread": -16.8,
-    "total": 146.5,
+    "total": 146.6,
     "home_win_prob": 0.937
    },
    "notes": [
@@ -4853,15 +4863,15 @@
     }
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "spread": -10.5,
     "spread_open": -10.5,
-    "total": 156.5,
+    "total": 155.5,
     "total_open": 156.5,
-    "home_ml": null,
-    "away_ml": null,
-    "home_ml_open": null,
-    "away_ml_open": null
+    "home_ml": -516.0,
+    "away_ml": 398.0,
+    "home_ml_open": -495.0,
+    "away_ml_open": 383.0
    },
    "model": {
     "spread": -10.6,
@@ -6165,15 +6175,15 @@
     }
    },
    "lines": {
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "spread": -9.5,
     "spread_open": -9.5,
-    "total": 148.5,
+    "total": 149.5,
     "total_open": 148.5,
-    "home_ml": null,
-    "away_ml": null,
-    "home_ml_open": null,
-    "away_ml_open": null
+    "home_ml": -429.0,
+    "away_ml": 337.0,
+    "home_ml_open": -429.0,
+    "away_ml_open": 337.0
    },
    "model": {
     "spread": -11.7,
@@ -8387,8 +8397,8 @@
    "lines": null,
    "model": {
     "spread": -7.9,
-    "total": 155.6,
-    "home_win_prob": 0.763
+    "total": 155.7,
+    "home_win_prob": 0.764
    },
    "notes": [
     "Early season: model line is 22% the market's view of these teams"
