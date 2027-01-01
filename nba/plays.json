@@ -2,7 +2,7 @@
  "sport": "NBA",
  "app": "NBA Model",
  "format": 1,
- "generated_at": "2027-01-01T00:00Z",
+ "generated_at": "2027-01-01T03:06Z",
  "plays": [
   {
    "id": "nba-401909088-4351852-reb",
@@ -187501,85 +187501,26 @@
    "beat_close": null
   },
   {
-   "id": "nba-401910233-3032977-reb",
+   "id": "nba-401910232-3945274-fg3m",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Heat @ Thunder",
+   "start": null,
+   "event": "Lakers vs Pelicans",
    "market": "prop",
-   "selection": "Giannis Antetokounmpo under 12.5 rebounds",
-   "player": "Giannis Antetokounmpo",
-   "line": 12.5,
-   "price": -125.0,
-   "model_prob": 0.712,
-   "market_prob": 0.519,
-   "edge_prob": 0.193,
-   "ev": 0.281,
-   "edge_display": "19%",
+   "selection": "Luka Doncic under 4.5 threes",
+   "player": "Luka Doncic",
+   "line": 4.5,
+   "price": -102.0,
+   "model_prob": 0.652,
+   "market_prob": 0.472,
+   "edge_prob": 0.18,
+   "ev": 0.291,
+   "edge_display": "18%",
    "tier": "2U",
    "units": 2,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Bam Adebayo in, Davion Mitchell in tonight; 30 of his past games match that",
-    "Went over 12.5 in 4 of his last 10 games",
-    "Model says 71%; book says 52%; realistic \u2248 53% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 10.5,
-   "open_line": 11.5,
-   "recent": [
-    {
-     "date": "2026-12-12",
-     "opp": "New York Knicks",
-     "val": 16
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Chicago Bulls",
-     "val": 13
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Memphis Grizzlies",
-     "val": 20
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Los Angeles Clippers",
-     "val": 14
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Sacramento Kings",
-     "val": 10
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Chicago Bulls",
-     "val": 9
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Chicago Bulls",
-     "val": 9
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Boston Celtics",
-     "val": 7
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Charlotte Hornets",
-     "val": 10
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Dallas Mavericks",
-     "val": 9
-    }
-   ]
+   "beat_close": true
   },
   {
    "id": "nba-401910228-3913176-reb",
@@ -187602,6 +187543,28 @@
    "status": "loss",
    "result_units": -2.0,
    "beat_close": null
+  },
+  {
+   "id": "nba-401910233-3032977-reb",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Heat vs Thunder",
+   "market": "prop",
+   "selection": "Giannis Antetokounmpo under 12.5 rebounds",
+   "player": "Giannis Antetokounmpo",
+   "line": 12.5,
+   "price": -139.0,
+   "model_prob": 0.74,
+   "market_prob": 0.545,
+   "edge_prob": 0.194,
+   "ev": 0.272,
+   "edge_display": "19%",
+   "tier": "2U",
+   "units": 2,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": false
   },
   {
    "id": "nba-401910226-4845367-ast",
@@ -187629,8 +187592,8 @@
    "id": "nba-401910234-3136195-ast",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T02:00Z",
-   "event": "Knicks @ Suns",
+   "start": null,
+   "event": "Knicks vs Suns",
    "market": "prop",
    "selection": "Karl-Anthony Towns over 3.5 assists",
    "player": "Karl-Anthony Towns",
@@ -187645,69 +187608,7 @@
    "units": 2,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Jalen Brunson in, OG Anunoby out tonight; 19 of his past games match that, where his assists ran 21% higher",
-    "Went over 3.5 in 6 of his last 10 games",
-    "About 91 minutes of teammates out tonight",
-    "Model says 69%; book says 53%; realistic \u2248 52% (the model runs overconfident)"
-   ],
-   "flags": [
-    "OG Anunoby is out tonight; his recent games mostly had OG Anunoby playing (assists up 21% without him)"
-   ],
-   "proj": 4.9,
-   "open_line": 3.5,
-   "recent": [
-    {
-     "date": "2026-12-10",
-     "opp": "Charlotte Hornets",
-     "val": 6
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Miami Heat",
-     "val": 1
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Houston Rockets",
-     "val": 2
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "New Orleans Pelicans",
-     "val": 4
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Washington Wizards",
-     "val": 4
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Cleveland Cavaliers",
-     "val": 6
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Utah Jazz",
-     "val": 3
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "San Antonio Spurs",
-     "val": 2
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Brooklyn Nets",
-     "val": 4
-    },
-    {
-     "date": "2026-12-30",
-     "opp": "Utah Jazz",
-     "val": 8
-    }
-   ]
+   "beat_close": null
   },
   {
    "id": "nba-401910231-3155942-reb",
@@ -187727,8 +187628,8 @@
    "edge_display": "14%",
    "tier": "2U",
    "units": 2,
-   "status": "pending",
-   "result_units": null,
+   "status": "win",
+   "result_units": 2.06,
    "beat_close": null
   },
   {
@@ -187752,6 +187653,28 @@
    "status": "loss",
    "result_units": -1.0,
    "beat_close": null
+  },
+  {
+   "id": "nba-401910233-4066261-reb",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Heat vs Thunder",
+   "market": "prop",
+   "selection": "Bam Adebayo under 8.5 rebounds",
+   "player": "Bam Adebayo",
+   "line": 8.5,
+   "price": -108.0,
+   "model_prob": 0.628,
+   "market_prob": 0.486,
+   "edge_prob": 0.143,
+   "ev": 0.21,
+   "edge_display": "14%",
+   "tier": "2U",
+   "units": 2,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": true
   },
   {
    "id": "nba-401910227-5149077-fg3m",
@@ -187930,6 +187853,28 @@
    "beat_close": null
   },
   {
+   "id": "nba-401910232-3945274-reb",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Lakers vs Pelicans",
+   "market": "prop",
+   "selection": "Luka Doncic under 6.5 rebounds",
+   "player": "Luka Doncic",
+   "line": 6.5,
+   "price": -120.0,
+   "model_prob": 0.641,
+   "market_prob": 0.511,
+   "edge_prob": 0.13,
+   "ev": 0.175,
+   "edge_display": "13%",
+   "tier": "1U",
+   "units": 1,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": false
+  },
+  {
    "id": "nba-401910227-5082206-ast",
    "sport": "NBA",
    "date": "2026-12-31",
@@ -187991,8 +187936,8 @@
    "edge_display": "13%",
    "tier": "2U",
    "units": 2,
-   "status": "pending",
-   "result_units": null,
+   "status": "loss",
+   "result_units": -2.0,
    "beat_close": null
   },
   {
@@ -188106,88 +188051,6 @@
    "beat_close": null
   },
   {
-   "id": "nba-401910232-3945274-fg3m",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Lakers @ Pelicans",
-   "market": "prop",
-   "selection": "Luka Doncic under 4.5 threes",
-   "player": "Luka Doncic",
-   "line": 4.5,
-   "price": -117.0,
-   "model_prob": 0.627,
-   "market_prob": 0.505,
-   "edge_prob": 0.122,
-   "ev": 0.163,
-   "edge_display": "12%",
-   "tier": "1U",
-   "units": 1,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Austin Reaves in, Quentin Grimes in tonight; 19 of his past games match that, where his 3-pointers ran 14% higher",
-    "Went over 4.5 in 6 of his last 10 games",
-    "About 31 minutes of teammates out tonight",
-    "Model says 63%; book says 51%; realistic \u2248 51% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 4.0,
-   "open_line": 4.5,
-   "recent": [
-    {
-     "date": "2026-11-27",
-     "opp": "San Antonio Spurs",
-     "val": 1
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "Memphis Grizzlies",
-     "val": 6
-    },
-    {
-     "date": "2026-11-30",
-     "opp": "Houston Rockets",
-     "val": 2
-    },
-    {
-     "date": "2026-12-02",
-     "opp": "New Orleans Pelicans",
-     "val": 7
-    },
-    {
-     "date": "2026-12-06",
-     "opp": "Oklahoma City Thunder",
-     "val": 3
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Minnesota Timberwolves",
-     "val": 8
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Minnesota Timberwolves",
-     "val": 6
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Indiana Pacers",
-     "val": 5
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Denver Nuggets",
-     "val": 4
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Houston Rockets",
-     "val": 6
-    }
-   ]
-  },
-  {
    "id": "nba-401910227-5106262-reb",
    "sport": "NBA",
    "date": "2026-12-31",
@@ -188213,7 +188076,7 @@
    "id": "nba-401910232-4437244-fg3m",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
+   "start": null,
    "event": "Pelicans vs Lakers",
    "market": "prop",
    "selection": "Jalen Green under 1.5 threes",
@@ -188222,156 +188085,14 @@
    "price": 124.0,
    "model_prob": 0.517,
    "market_prob": 0.418,
-   "edge_prob": 0.098,
+   "edge_prob": 0.099,
    "ev": 0.157,
    "edge_display": "10%",
    "tier": "1U",
    "units": 1,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Zion Williamson out, Michael Porter Jr. in tonight; 1 of his past games match that",
-    "Went over 1.5 in 6 of his last 10 games",
-    "About 63 minutes of teammates out tonight",
-    "Model says 52%; book says 42%; realistic \u2248 49% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 1.7,
-   "open_line": 1.5,
-   "recent": [
-    {
-     "date": "2026-12-13",
-     "opp": "Sacramento Kings",
-     "val": 0
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Los Angeles Lakers",
-     "val": 0
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "New York Knicks",
-     "val": 3
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Sacramento Kings",
-     "val": 2
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "San Antonio Spurs",
-     "val": 3
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Memphis Grizzlies",
-     "val": 2
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Oklahoma City Thunder",
-     "val": 2
-    },
-    {
-     "date": "2026-12-26",
-     "opp": "Brooklyn Nets",
-     "val": 1
-    },
-    {
-     "date": "2026-12-28",
-     "opp": "Toronto Raptors",
-     "val": 1
-    },
-    {
-     "date": "2026-12-30",
-     "opp": "Detroit Pistons",
-     "val": 2
-    }
-   ]
-  },
-  {
-   "id": "nba-401910232-3945274-reb",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Lakers @ Pelicans",
-   "market": "prop",
-   "selection": "Luka Doncic under 6.5 rebounds",
-   "player": "Luka Doncic",
-   "line": 6.5,
-   "price": -112.0,
-   "model_prob": 0.61,
-   "market_prob": 0.494,
-   "edge_prob": 0.117,
-   "ev": 0.155,
-   "edge_display": "12%",
-   "tier": "1U",
-   "units": 1,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Austin Reaves in, Quentin Grimes in tonight; 19 of his past games match that",
-    "Went over 6.5 in 4 of his last 10 games",
-    "Pelicans allow 9% more rebounds than average",
-    "About 31 minutes of teammates out tonight"
-   ],
-   "flags": [],
-   "proj": 6.0,
-   "open_line": 6.5,
-   "recent": [
-    {
-     "date": "2026-11-27",
-     "opp": "San Antonio Spurs",
-     "val": 6
-    },
-    {
-     "date": "2026-11-29",
-     "opp": "Memphis Grizzlies",
-     "val": 7
-    },
-    {
-     "date": "2026-11-30",
-     "opp": "Houston Rockets",
-     "val": 1
-    },
-    {
-     "date": "2026-12-02",
-     "opp": "New Orleans Pelicans",
-     "val": 12
-    },
-    {
-     "date": "2026-12-06",
-     "opp": "Oklahoma City Thunder",
-     "val": 10
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Minnesota Timberwolves",
-     "val": 4
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Minnesota Timberwolves",
-     "val": 7
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Indiana Pacers",
-     "val": 6
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Denver Nuggets",
-     "val": 2
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Houston Rockets",
-     "val": 3
-    }
-   ]
+   "beat_close": null
   },
   {
    "id": "nba-401910230-3138196-reb",
@@ -188528,6 +188249,28 @@
    "beat_close": null
   },
   {
+   "id": "nba-401910232-4066457-ast",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Lakers vs Pelicans",
+   "market": "prop",
+   "selection": "Austin Reaves under 5.5 assists",
+   "player": "Austin Reaves",
+   "line": 5.5,
+   "price": -111.0,
+   "model_prob": 0.601,
+   "market_prob": 0.493,
+   "edge_prob": 0.108,
+   "ev": 0.143,
+   "edge_display": "11%",
+   "tier": "1U",
+   "units": 1,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": true
+  },
+  {
    "id": "nba-401910229-6478-ast",
    "sport": "NBA",
    "date": "2026-12-31",
@@ -188572,92 +188315,11 @@
    "beat_close": null
   },
   {
-   "id": "nba-401910233-4601025-reb",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Heat @ Thunder",
-   "market": "prop",
-   "selection": "Pelle Larsson under 3.5 rebounds",
-   "player": "Pelle Larsson",
-   "line": 3.5,
-   "price": -153.0,
-   "model_prob": 0.69,
-   "market_prob": 0.566,
-   "edge_prob": 0.123,
-   "ev": 0.14,
-   "edge_display": "12%",
-   "tier": "1U",
-   "units": 1,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Giannis Antetokounmpo in, Bam Adebayo in tonight; 27 of his past games match that, where his rebounds ran 5% lower",
-    "Went over 3.5 in 4 of his last 10 games",
-    "Model says 69%; book says 57%; realistic \u2248 52% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 2.8,
-   "open_line": 3.5,
-   "recent": [
-    {
-     "date": "2026-12-10",
-     "opp": "Cleveland Cavaliers",
-     "val": 1
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Chicago Bulls",
-     "val": 2
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Memphis Grizzlies",
-     "val": 4
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Los Angeles Clippers",
-     "val": 3
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Sacramento Kings",
-     "val": 4
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Chicago Bulls",
-     "val": 10
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Chicago Bulls",
-     "val": 0
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Boston Celtics",
-     "val": 1
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Charlotte Hornets",
-     "val": 4
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Dallas Mavericks",
-     "val": 3
-    }
-   ]
-  },
-  {
    "id": "nba-401910232-4397014-fg3m",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Lakers @ Pelicans",
+   "start": null,
+   "event": "Lakers vs Pelicans",
    "market": "prop",
    "selection": "Quentin Grimes over 1.5 threes",
    "player": "Quentin Grimes",
@@ -188672,67 +188334,7 @@
    "units": 1,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Luka Doncic in, Austin Reaves in tonight; 19 of his past games match that, where his 3-pointers ran 22% lower",
-    "Went over 1.5 in 8 of his last 10 games",
-    "About 31 minutes of teammates out tonight",
-    "Model says 59%; book says 48%; realistic \u2248 50% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 2.1,
-   "open_line": 1.5,
-   "recent": [
-    {
-     "date": "2026-12-10",
-     "opp": "Utah Jazz",
-     "val": 2
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "New Orleans Pelicans",
-     "val": 5
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Minnesota Timberwolves",
-     "val": 3
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Minnesota Timberwolves",
-     "val": 3
-    },
-    {
-     "date": "2026-12-19",
-     "opp": "Denver Nuggets",
-     "val": 2
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Indiana Pacers",
-     "val": 0
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Denver Nuggets",
-     "val": 0
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Philadelphia 76ers",
-     "val": 3
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Memphis Grizzlies",
-     "val": 3
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Houston Rockets",
-     "val": 7
-    }
-   ]
+   "beat_close": null
   },
   {
    "id": "nba-401910232-3945274-ast",
@@ -188840,8 +188442,8 @@
    "edge_display": "10%",
    "tier": "1U",
    "units": 1,
-   "status": "pending",
-   "result_units": null,
+   "status": "win",
+   "result_units": 0.935,
    "beat_close": null
   },
   {
@@ -188867,6 +188469,28 @@
    "beat_close": null
   },
   {
+   "id": "nba-401910233-4601025-reb",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Heat vs Thunder",
+   "market": "prop",
+   "selection": "Pelle Larsson under 3.5 rebounds",
+   "player": "Pelle Larsson",
+   "line": 3.5,
+   "price": -167.0,
+   "model_prob": 0.705,
+   "market_prob": 0.586,
+   "edge_prob": 0.119,
+   "ev": 0.128,
+   "edge_display": "12%",
+   "tier": "1U",
+   "units": 1,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": false
+  },
+  {
    "id": "nba-401910232-4433136-reb",
    "sport": "NBA",
    "date": "2026-12-31",
@@ -188881,6 +188505,28 @@
    "market_prob": 0.477,
    "edge_prob": 0.096,
    "ev": 0.123,
+   "edge_display": "10%",
+   "tier": "1U",
+   "units": 1,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": null
+  },
+  {
+   "id": "nba-401910233-4601025-ast",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Heat vs Thunder",
+   "market": "prop",
+   "selection": "Pelle Larsson under 2.5 assists",
+   "player": "Pelle Larsson",
+   "line": 2.5,
+   "price": -128.0,
+   "model_prob": 0.63,
+   "market_prob": 0.525,
+   "edge_prob": 0.105,
+   "ev": 0.122,
    "edge_display": "10%",
    "tier": "1U",
    "units": 1,
@@ -189002,8 +188648,8 @@
    "id": "nba-401910233-4066261-fg3m",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Heat @ Thunder",
+   "start": null,
+   "event": "Heat vs Thunder",
    "market": "prop",
    "selection": "Bam Adebayo under 1.5 threes",
    "player": "Bam Adebayo",
@@ -189018,67 +188664,7 @@
    "units": 1,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Giannis Antetokounmpo in, Davion Mitchell in tonight; 30 of his past games match that, where his 3-pointers ran 22% lower",
-    "Went over 1.5 in 4 of his last 10 games",
-    "Thunder allow 9% more 3-pointers than average",
-    "Model says 69%; book says 58%; realistic \u2248 52% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 1.1,
-   "open_line": 1.5,
-   "recent": [
-    {
-     "date": "2026-12-12",
-     "opp": "New York Knicks",
-     "val": 0
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Chicago Bulls",
-     "val": 2
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Memphis Grizzlies",
-     "val": 2
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Los Angeles Clippers",
-     "val": 2
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Sacramento Kings",
-     "val": 2
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Chicago Bulls",
-     "val": 0
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Chicago Bulls",
-     "val": 0
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Boston Celtics",
-     "val": 0
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Charlotte Hornets",
-     "val": 1
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Dallas Mavericks",
-     "val": 1
-    }
-   ]
+   "beat_close": null
   },
   {
    "id": "nba-401910230-4432181-fg3m",
@@ -189100,6 +188686,28 @@
    "units": 0,
    "status": "loss",
    "result_units": -1.0,
+   "beat_close": null
+  },
+  {
+   "id": "nba-401910233-5174983-ast",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Thunder vs Heat",
+   "market": "prop",
+   "selection": "Aday Mara over 2.5 assists",
+   "player": "Aday Mara",
+   "line": 2.5,
+   "price": 114.0,
+   "model_prob": 0.52,
+   "market_prob": 0.438,
+   "edge_prob": 0.083,
+   "ev": 0.114,
+   "edge_display": "8%",
+   "tier": "Lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
    "beat_close": null
   },
   {
@@ -189147,166 +188755,26 @@
    "beat_close": null
   },
   {
-   "id": "nba-401910233-3032977-ast",
+   "id": "nba-401910233-4601025-fg3m",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Heat @ Thunder",
+   "start": null,
+   "event": "Heat vs Thunder",
    "market": "prop",
-   "selection": "Giannis Antetokounmpo under 4.5 assists",
-   "player": "Giannis Antetokounmpo",
-   "line": 4.5,
-   "price": 120.0,
-   "model_prob": 0.505,
-   "market_prob": 0.426,
-   "edge_prob": 0.079,
-   "ev": 0.111,
-   "edge_display": "8%",
+   "selection": "Pelle Larsson under 0.5 threes",
+   "player": "Pelle Larsson",
+   "line": 0.5,
+   "price": 171.0,
+   "model_prob": 0.411,
+   "market_prob": 0.346,
+   "edge_prob": 0.064,
+   "ev": 0.113,
+   "edge_display": "6%",
    "tier": "Lean",
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Bam Adebayo in, Davion Mitchell in tonight; 30 of his past games match that",
-    "Went over 4.5 in 5 of his last 10 games",
-    "Model says 50%; book says 43%; realistic \u2248 49% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 4.7,
-   "open_line": 4.5,
-   "recent": [
-    {
-     "date": "2026-12-12",
-     "opp": "New York Knicks",
-     "val": 7
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Chicago Bulls",
-     "val": 10
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Memphis Grizzlies",
-     "val": 3
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Los Angeles Clippers",
-     "val": 6
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Sacramento Kings",
-     "val": 6
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Chicago Bulls",
-     "val": 4
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Chicago Bulls",
-     "val": 3
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Boston Celtics",
-     "val": 1
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Charlotte Hornets",
-     "val": 5
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Dallas Mavericks",
-     "val": 4
-    }
-   ]
-  },
-  {
-   "id": "nba-401910233-5174983-ast",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Thunder vs Heat",
-   "market": "prop",
-   "selection": "Aday Mara over 2.5 assists",
-   "player": "Aday Mara",
-   "line": 2.5,
-   "price": 114.0,
-   "model_prob": 0.518,
-   "market_prob": 0.438,
-   "edge_prob": 0.08,
-   "ev": 0.108,
-   "edge_display": "8%",
-   "tier": "Lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Shai Gilgeous-Alexander in, Ajay Mitchell out tonight; 7 of his past games match that, where his assists ran 15% higher",
-    "Went over 2.5 in 4 of his last 10 games",
-    "Model says 52%; book says 44%; realistic \u2248 49% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 2.9,
-   "open_line": 2.5,
-   "recent": [
-    {
-     "date": "2026-12-10",
-     "opp": "Phoenix Suns",
-     "val": 2
-    },
-    {
-     "date": "2026-12-13",
-     "opp": "Toronto Raptors",
-     "val": 4
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Sacramento Kings",
-     "val": 2
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Charlotte Hornets",
-     "val": 1
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Atlanta Hawks",
-     "val": 2
-    },
-    {
-     "date": "2026-12-22",
-     "opp": "Detroit Pistons",
-     "val": 6
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "New Orleans Pelicans",
-     "val": 7
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Minnesota Timberwolves",
-     "val": 0
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Houston Rockets",
-     "val": 2
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Milwaukee Bucks",
-     "val": 3
-    }
-   ]
+   "beat_close": true
   },
   {
    "id": "nba-401910226-3032979-fg3m",
@@ -189334,7 +188802,7 @@
    "id": "nba-401910232-4437244-ast",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
+   "start": null,
    "event": "Pelicans vs Lakers",
    "market": "prop",
    "selection": "Jalen Green under 2.5 assists",
@@ -189350,67 +188818,7 @@
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Zion Williamson out, Michael Porter Jr. in tonight; 1 of his past games match that, where his assists ran 9% lower",
-    "Went over 2.5 in 5 of his last 10 games",
-    "About 63 minutes of teammates out tonight",
-    "Model says 49%; book says 42%; realistic \u2248 48% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 2.8,
-   "open_line": 2.5,
-   "recent": [
-    {
-     "date": "2026-12-13",
-     "opp": "Sacramento Kings",
-     "val": 2
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Los Angeles Lakers",
-     "val": 4
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "New York Knicks",
-     "val": 6
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Sacramento Kings",
-     "val": 4
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "San Antonio Spurs",
-     "val": 5
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Memphis Grizzlies",
-     "val": 5
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Oklahoma City Thunder",
-     "val": 1
-    },
-    {
-     "date": "2026-12-26",
-     "opp": "Brooklyn Nets",
-     "val": 0
-    },
-    {
-     "date": "2026-12-28",
-     "opp": "Toronto Raptors",
-     "val": 1
-    },
-    {
-     "date": "2026-12-30",
-     "opp": "Detroit Pistons",
-     "val": 1
-    }
-   ]
+   "beat_close": null
   },
   {
    "id": "nba-401910230-2991139-reb",
@@ -189433,87 +188841,6 @@
    "status": "loss",
    "result_units": -1.0,
    "beat_close": null
-  },
-  {
-   "id": "nba-401910233-4601025-ast",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Heat @ Thunder",
-   "market": "prop",
-   "selection": "Pelle Larsson under 2.5 assists",
-   "player": "Pelle Larsson",
-   "line": 2.5,
-   "price": -128.0,
-   "model_prob": 0.62,
-   "market_prob": 0.525,
-   "edge_prob": 0.094,
-   "ev": 0.104,
-   "edge_display": "9%",
-   "tier": "1U",
-   "units": 1,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Giannis Antetokounmpo in, Bam Adebayo in tonight; 27 of his past games match that, where his assists ran 7% lower",
-    "Went over 2.5 in 4 of his last 10 games",
-    "Model says 62%; book says 53%; realistic \u2248 51% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 2.2,
-   "open_line": 2.5,
-   "recent": [
-    {
-     "date": "2026-12-10",
-     "opp": "Cleveland Cavaliers",
-     "val": 1
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Chicago Bulls",
-     "val": 3
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Memphis Grizzlies",
-     "val": 5
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Los Angeles Clippers",
-     "val": 3
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Sacramento Kings",
-     "val": 0
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Chicago Bulls",
-     "val": 1
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Chicago Bulls",
-     "val": 4
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Boston Celtics",
-     "val": 0
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Charlotte Hornets",
-     "val": 2
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Dallas Mavericks",
-     "val": 1
-    }
-   ]
   },
   {
    "id": "nba-401910227-5214640-ast",
@@ -189555,9 +188882,31 @@
    "edge_display": "9%",
    "tier": "1U",
    "units": 1,
+   "status": "win",
+   "result_units": 0.833,
+   "beat_close": null
+  },
+  {
+   "id": "nba-401910234-3907497-ast",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Suns vs Knicks",
+   "market": "prop",
+   "selection": "Dejounte Murray over 3.5 assists",
+   "player": "Dejounte Murray",
+   "line": 3.5,
+   "price": -105.0,
+   "model_prob": 0.565,
+   "market_prob": 0.48,
+   "edge_prob": 0.085,
+   "ev": 0.102,
+   "edge_display": "8%",
+   "tier": "Lean",
+   "units": 0,
    "status": "pending",
    "result_units": null,
-   "beat_close": null
+   "beat_close": true
   },
   {
    "id": "nba-401910229-3149673-fg3m",
@@ -189648,85 +188997,26 @@
    "beat_close": null
   },
   {
-   "id": "nba-401910233-4278073-reb",
+   "id": "nba-401910233-4066261-ast",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Thunder vs Heat",
+   "start": null,
+   "event": "Heat vs Thunder",
    "market": "prop",
-   "selection": "Shai Gilgeous-Alexander under 4.5 rebounds",
-   "player": "Shai Gilgeous-Alexander",
-   "line": 4.5,
-   "price": -155.0,
-   "model_prob": 0.666,
-   "market_prob": 0.569,
-   "edge_prob": 0.097,
-   "ev": 0.096,
-   "edge_display": "10%",
-   "tier": "1U",
-   "units": 1,
+   "selection": "Bam Adebayo under 3.5 assists",
+   "player": "Bam Adebayo",
+   "line": 3.5,
+   "price": -131.0,
+   "model_prob": 0.621,
+   "market_prob": 0.531,
+   "edge_prob": 0.09,
+   "ev": 0.095,
+   "edge_display": "9%",
+   "tier": "Lean",
+   "units": 0,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Ajay Mitchell out, Jared McCain in tonight; 16 of his past games match that, where his rebounds ran 8% lower",
-    "Went over 4.5 in 4 of his last 10 games",
-    "Model says 67%; book says 57%; realistic \u2248 52% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 3.8,
-   "open_line": 4.5,
-   "recent": [
-    {
-     "date": "2026-12-06",
-     "opp": "Los Angeles Lakers",
-     "val": 5
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Phoenix Suns",
-     "val": 9
-    },
-    {
-     "date": "2026-12-13",
-     "opp": "Toronto Raptors",
-     "val": 1
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Sacramento Kings",
-     "val": 5
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Charlotte Hornets",
-     "val": 2
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Atlanta Hawks",
-     "val": 6
-    },
-    {
-     "date": "2026-12-22",
-     "opp": "Detroit Pistons",
-     "val": 2
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "New Orleans Pelicans",
-     "val": 4
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Minnesota Timberwolves",
-     "val": 4
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Milwaukee Bucks",
-     "val": 2
-    }
-   ]
+   "beat_close": true
   },
   {
    "id": "nba-401910227-4397020-fg3m",
@@ -189798,8 +189088,8 @@
    "id": "nba-401910232-4397014-reb",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Lakers @ Pelicans",
+   "start": null,
+   "event": "Lakers vs Pelicans",
    "market": "prop",
    "selection": "Quentin Grimes over 2.5 rebounds",
    "player": "Quentin Grimes",
@@ -189814,73 +189104,79 @@
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Luka Doncic in, Austin Reaves in tonight; 19 of his past games match that, where his rebounds ran 14% lower",
-    "Went over 2.5 in 7 of his last 10 games",
-    "Pelicans allow 9% more rebounds than average",
-    "About 31 minutes of teammates out tonight"
-   ],
-   "flags": [],
-   "proj": 3.3,
-   "open_line": 2.5,
-   "recent": [
-    {
-     "date": "2026-12-10",
-     "opp": "Utah Jazz",
-     "val": 2
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "New Orleans Pelicans",
-     "val": 8
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Minnesota Timberwolves",
-     "val": 4
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Minnesota Timberwolves",
-     "val": 2
-    },
-    {
-     "date": "2026-12-19",
-     "opp": "Denver Nuggets",
-     "val": 3
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Indiana Pacers",
-     "val": 3
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Denver Nuggets",
-     "val": 4
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Philadelphia 76ers",
-     "val": 2
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Memphis Grizzlies",
-     "val": 3
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Houston Rockets",
-     "val": 6
-    }
-   ]
+   "beat_close": null
+  },
+  {
+   "id": "nba-401910233-2991350-reb",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Thunder vs Heat",
+   "market": "prop",
+   "selection": "Alex Caruso under 3.5 rebounds",
+   "player": "Alex Caruso",
+   "line": 3.5,
+   "price": -101.0,
+   "model_prob": 0.548,
+   "market_prob": 0.471,
+   "edge_prob": 0.078,
+   "ev": 0.091,
+   "edge_display": "8%",
+   "tier": "Lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": true
+  },
+  {
+   "id": "nba-401910233-3032977-ast",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Heat vs Thunder",
+   "market": "prop",
+   "selection": "Giannis Antetokounmpo under 5.5 assists",
+   "player": "Giannis Antetokounmpo",
+   "line": 5.5,
+   "price": -161.0,
+   "model_prob": 0.671,
+   "market_prob": 0.578,
+   "edge_prob": 0.093,
+   "ev": 0.088,
+   "edge_display": "9%",
+   "tier": "1U",
+   "units": 1,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": true
+  },
+  {
+   "id": "nba-401910233-6475-fg3m",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Heat vs Thunder",
+   "market": "prop",
+   "selection": "Klay Thompson under 3.5 threes",
+   "player": "Klay Thompson",
+   "line": 3.5,
+   "price": -150.0,
+   "model_prob": 0.653,
+   "market_prob": 0.562,
+   "edge_prob": 0.09,
+   "ev": 0.088,
+   "edge_display": "9%",
+   "tier": "1U",
+   "units": 1,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": false
   },
   {
    "id": "nba-401910234-3136193-ast",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T02:00Z",
+   "start": null,
    "event": "Suns vs Knicks",
    "market": "prop",
    "selection": "Devin Booker under 4.5 assists",
@@ -189896,67 +189192,7 @@
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Dillon Brooks out, Dejounte Murray in tonight; 6 of his past games match that, where his assists ran 9% lower",
-    "Went over 4.5 in 4 of his last 10 games",
-    "About 34 minutes of teammates out tonight",
-    "Model says 53%; book says 46%; realistic \u2248 49% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 4.6,
-   "open_line": 4.5,
-   "recent": [
-    {
-     "date": "2026-12-12",
-     "opp": "Minnesota Timberwolves",
-     "val": 3
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Atlanta Hawks",
-     "val": 2
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Detroit Pistons",
-     "val": 4
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Milwaukee Bucks",
-     "val": 6
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Memphis Grizzlies",
-     "val": 5
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Minnesota Timberwolves",
-     "val": 7
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Indiana Pacers",
-     "val": 1
-    },
-    {
-     "date": "2026-12-26",
-     "opp": "Dallas Mavericks",
-     "val": 4
-    },
-    {
-     "date": "2026-12-28",
-     "opp": "Golden State Warriors",
-     "val": 4
-    },
-    {
-     "date": "2026-12-30",
-     "opp": "Philadelphia 76ers",
-     "val": 6
-    }
-   ]
+   "beat_close": null
   },
   {
    "id": "nba-401910226-5061568-fg3m",
@@ -190003,6 +189239,28 @@
    "beat_close": null
   },
   {
+   "id": "nba-401910233-4278073-reb",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Thunder vs Heat",
+   "market": "prop",
+   "selection": "Shai Gilgeous-Alexander under 4.5 rebounds",
+   "player": "Shai Gilgeous-Alexander",
+   "line": 4.5,
+   "price": -160.0,
+   "model_prob": 0.667,
+   "market_prob": 0.576,
+   "edge_prob": 0.09,
+   "ev": 0.083,
+   "edge_display": "9%",
+   "tier": "1U",
+   "units": 1,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": false
+  },
+  {
    "id": "nba-401910231-3064514-reb",
    "sport": "NBA",
    "date": "2026-12-31",
@@ -190020,8 +189278,8 @@
    "edge_display": "9%",
    "tier": "Lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null,
+   "status": "win",
+   "result_units": 0.704,
    "beat_close": null
   },
   {
@@ -190113,170 +189371,6 @@
    "beat_close": null
   },
   {
-   "id": "nba-401910234-3147657-fg3m",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T02:00Z",
-   "event": "Knicks @ Suns",
-   "market": "prop",
-   "selection": "Mikal Bridges under 2.5 threes",
-   "player": "Mikal Bridges",
-   "line": 2.5,
-   "price": -142.0,
-   "model_prob": 0.632,
-   "market_prob": 0.548,
-   "edge_prob": 0.083,
-   "ev": 0.077,
-   "edge_display": "8%",
-   "tier": "Lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Jalen Brunson in, Karl-Anthony Towns in tonight; 134 of his past games match that",
-    "Went over 2.5 in 5 of his last 10 games",
-    "About 91 minutes of teammates out tonight",
-    "Model says 63%; book says 55%; realistic \u2248 51% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 2.2,
-   "open_line": 2.5,
-   "recent": [
-    {
-     "date": "2026-12-10",
-     "opp": "Charlotte Hornets",
-     "val": 1
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Miami Heat",
-     "val": 4
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Houston Rockets",
-     "val": 6
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "New Orleans Pelicans",
-     "val": 1
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Washington Wizards",
-     "val": 4
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Cleveland Cavaliers",
-     "val": 2
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Utah Jazz",
-     "val": 7
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "San Antonio Spurs",
-     "val": 0
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Brooklyn Nets",
-     "val": 3
-    },
-    {
-     "date": "2026-12-30",
-     "opp": "Utah Jazz",
-     "val": 2
-    }
-   ]
-  },
-  {
-   "id": "nba-401910234-3934672-reb",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T02:00Z",
-   "event": "Knicks @ Suns",
-   "market": "prop",
-   "selection": "Jalen Brunson over 2.5 rebounds",
-   "player": "Jalen Brunson",
-   "line": 2.5,
-   "price": -118.0,
-   "model_prob": 0.583,
-   "market_prob": 0.507,
-   "edge_prob": 0.076,
-   "ev": 0.077,
-   "edge_display": "8%",
-   "tier": "Lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Karl-Anthony Towns in, OG Anunoby out tonight; 19 of his past games match that",
-    "Went over 2.5 in 6 of his last 10 games",
-    "About 91 minutes of teammates out tonight",
-    "Model says 58%; book says 51%; realistic \u2248 50% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 3.3,
-   "open_line": 2.5,
-   "recent": [
-    {
-     "date": "2026-12-06",
-     "opp": "Washington Wizards",
-     "val": 3
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Charlotte Hornets",
-     "val": 1
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Miami Heat",
-     "val": 3
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Houston Rockets",
-     "val": 3
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "New Orleans Pelicans",
-     "val": 1
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Washington Wizards",
-     "val": 1
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Utah Jazz",
-     "val": 2
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "San Antonio Spurs",
-     "val": 7
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Brooklyn Nets",
-     "val": 3
-    },
-    {
-     "date": "2026-12-30",
-     "opp": "Utah Jazz",
-     "val": 4
-    }
-   ]
-  },
-  {
    "id": "nba-401910227-4869342-ast",
    "sport": "NBA",
    "date": "2026-12-31",
@@ -190297,88 +189391,6 @@
    "status": "win",
    "result_units": 0.901,
    "beat_close": null
-  },
-  {
-   "id": "nba-401910233-6475-fg3m",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Heat @ Thunder",
-   "market": "prop",
-   "selection": "Klay Thompson under 3.5 threes",
-   "player": "Klay Thompson",
-   "line": 3.5,
-   "price": -146.0,
-   "model_prob": 0.637,
-   "market_prob": 0.556,
-   "edge_prob": 0.081,
-   "ev": 0.073,
-   "edge_display": "8%",
-   "tier": "Lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Giannis Antetokounmpo in, Bam Adebayo in tonight; 30 of his past games match that",
-    "Went over 3.5 in 4 of his last 10 games",
-    "Thunder allow 9% more 3-pointers than average",
-    "Model says 64%; book says 56%; realistic \u2248 51% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 3.1,
-   "open_line": 3.5,
-   "recent": [
-    {
-     "date": "2026-12-12",
-     "opp": "New York Knicks",
-     "val": 3
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Chicago Bulls",
-     "val": 4
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Memphis Grizzlies",
-     "val": 3
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Los Angeles Clippers",
-     "val": 4
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Sacramento Kings",
-     "val": 3
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Chicago Bulls",
-     "val": 4
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Chicago Bulls",
-     "val": 3
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Boston Celtics",
-     "val": 0
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Charlotte Hornets",
-     "val": 3
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Dallas Mavericks",
-     "val": 4
-    }
-   ]
   },
   {
    "id": "nba-401910234-3136195-reb",
@@ -190420,8 +189432,8 @@
    "edge_display": "7%",
    "tier": "Lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null,
+   "status": "win",
+   "result_units": 1.02,
    "beat_close": null
   },
   {
@@ -190442,8 +189454,8 @@
    "edge_display": "6%",
    "tier": "Lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null,
+   "status": "loss",
+   "result_units": -1.0,
    "beat_close": null
   },
   {
@@ -190469,85 +189481,26 @@
    "beat_close": null
   },
   {
-   "id": "nba-401910233-4066261-reb",
+   "id": "nba-401910232-4397014-ast",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Heat @ Thunder",
+   "start": null,
+   "event": "Lakers vs Pelicans",
    "market": "prop",
-   "selection": "Bam Adebayo under 8.5 rebounds",
-   "player": "Bam Adebayo",
-   "line": 8.5,
-   "price": -129.0,
-   "model_prob": 0.601,
-   "market_prob": 0.527,
-   "edge_prob": 0.074,
-   "ev": 0.067,
-   "edge_display": "7%",
+   "selection": "Quentin Grimes under 2.5 assists",
+   "player": "Quentin Grimes",
+   "line": 2.5,
+   "price": 106.0,
+   "model_prob": 0.519,
+   "market_prob": 0.454,
+   "edge_prob": 0.065,
+   "ev": 0.069,
+   "edge_display": "6%",
    "tier": "Lean",
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Giannis Antetokounmpo in, Davion Mitchell in tonight; 30 of his past games match that, where his rebounds ran 6% lower",
-    "Went over 8.5 in 4 of his last 10 games",
-    "Model says 60%; book says 53%; realistic \u2248 50% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 7.9,
-   "open_line": 8.5,
-   "recent": [
-    {
-     "date": "2026-12-12",
-     "opp": "New York Knicks",
-     "val": 14
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Chicago Bulls",
-     "val": 7
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Memphis Grizzlies",
-     "val": 5
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Los Angeles Clippers",
-     "val": 10
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Sacramento Kings",
-     "val": 15
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Chicago Bulls",
-     "val": 8
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Chicago Bulls",
-     "val": 6
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Boston Celtics",
-     "val": 7
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Charlotte Hornets",
-     "val": 10
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Dallas Mavericks",
-     "val": 6
-    }
-   ]
+   "beat_close": true
   },
   {
    "id": "nba-401910228-4576087-ast",
@@ -190589,15 +189542,15 @@
    "edge_display": "8%",
    "tier": "Lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null,
+   "status": "win",
+   "result_units": 0.61,
    "beat_close": null
   },
   {
    "id": "nba-401910233-4222252-reb",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
+   "start": null,
    "event": "Thunder vs Heat",
    "market": "prop",
    "selection": "Isaiah Hartenstein under 11.5 rebounds",
@@ -190613,312 +189566,29 @@
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Shai Gilgeous-Alexander in, Ajay Mitchell out tonight; 66 of his past games match that",
-    "Went over 11.5 in 5 of his last 10 games",
-    "Model says 57%; book says 50%; realistic \u2248 50% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 11.2,
-   "open_line": 11.5,
-   "recent": [
-    {
-     "date": "2026-11-30",
-     "opp": "Brooklyn Nets",
-     "val": 13
-    },
-    {
-     "date": "2026-12-02",
-     "opp": "Brooklyn Nets",
-     "val": 11
-    },
-    {
-     "date": "2026-12-06",
-     "opp": "Los Angeles Lakers",
-     "val": 13
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Phoenix Suns",
-     "val": 12
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Charlotte Hornets",
-     "val": 5
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Atlanta Hawks",
-     "val": 16
-    },
-    {
-     "date": "2026-12-22",
-     "opp": "Detroit Pistons",
-     "val": 12
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "New Orleans Pelicans",
-     "val": 11
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Minnesota Timberwolves",
-     "val": 9
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Milwaukee Bucks",
-     "val": 8
-    }
-   ]
-  },
-  {
-   "id": "nba-401910233-4601025-fg3m",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Heat @ Thunder",
-   "market": "prop",
-   "selection": "Pelle Larsson under 0.5 threes",
-   "player": "Pelle Larsson",
-   "line": 0.5,
-   "price": 165.0,
-   "model_prob": 0.402,
-   "market_prob": 0.354,
-   "edge_prob": 0.048,
-   "ev": 0.066,
-   "edge_display": "5%",
-   "tier": "Light lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Giannis Antetokounmpo in, Bam Adebayo in tonight; 27 of his past games match that, where his 3-pointers ran 15% higher",
-    "Went over 0.5 in 7 of his last 10 games",
-    "Thunder allow 9% more 3-pointers than average",
-    "Model says 40%; book says 35%; realistic \u2248 47% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 1.0,
-   "open_line": 0.5,
-   "recent": [
-    {
-     "date": "2026-12-10",
-     "opp": "Cleveland Cavaliers",
-     "val": 0
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Chicago Bulls",
-     "val": 0
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Memphis Grizzlies",
-     "val": 2
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Los Angeles Clippers",
-     "val": 1
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Sacramento Kings",
-     "val": 1
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Chicago Bulls",
-     "val": 2
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Chicago Bulls",
-     "val": 2
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Boston Celtics",
-     "val": 0
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Charlotte Hornets",
-     "val": 1
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Dallas Mavericks",
-     "val": 1
-    }
-   ]
+   "beat_close": null
   },
   {
    "id": "nba-401910234-5203685-reb",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T02:00Z",
+   "start": null,
    "event": "Suns vs Knicks",
    "market": "prop",
-   "selection": "Khaman Maluach under 7.5 rebounds",
+   "selection": "Khaman Maluach under 6.5 rebounds",
    "player": "Khaman Maluach",
-   "line": 7.5,
-   "price": -146.0,
-   "model_prob": 0.632,
-   "market_prob": 0.556,
-   "edge_prob": 0.076,
-   "ev": 0.065,
-   "edge_display": "8%",
+   "line": 6.5,
+   "price": 108.0,
+   "model_prob": 0.513,
+   "market_prob": 0.45,
+   "edge_prob": 0.062,
+   "ev": 0.066,
+   "edge_display": "6%",
    "tier": "Lean",
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Devin Booker in, Dillon Brooks out tonight; 24 of his past games match that",
-    "Went over 7.5 in 4 of his last 10 games",
-    "About 34 minutes of teammates out tonight",
-    "Model says 63%; book says 56%; realistic \u2248 51% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 6.7,
-   "open_line": 7.5,
-   "recent": [
-    {
-     "date": "2026-12-12",
-     "opp": "Minnesota Timberwolves",
-     "val": 5
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Atlanta Hawks",
-     "val": 10
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Detroit Pistons",
-     "val": 7
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Milwaukee Bucks",
-     "val": 12
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Memphis Grizzlies",
-     "val": 6
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Minnesota Timberwolves",
-     "val": 7
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Indiana Pacers",
-     "val": 4
-    },
-    {
-     "date": "2026-12-26",
-     "opp": "Dallas Mavericks",
-     "val": 6
-    },
-    {
-     "date": "2026-12-28",
-     "opp": "Golden State Warriors",
-     "val": 9
-    },
-    {
-     "date": "2026-12-30",
-     "opp": "Philadelphia 76ers",
-     "val": 8
-    }
-   ]
-  },
-  {
-   "id": "nba-401910234-3907497-ast",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T02:00Z",
-   "event": "Suns vs Knicks",
-   "market": "prop",
-   "selection": "Dejounte Murray over 3.5 assists",
-   "player": "Dejounte Murray",
-   "line": 3.5,
-   "price": -112.0,
-   "model_prob": 0.562,
-   "market_prob": 0.494,
-   "edge_prob": 0.069,
-   "ev": 0.065,
-   "edge_display": "7%",
-   "tier": "Lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Devin Booker in, Dillon Brooks out tonight; 6 of his past games match that, where his assists ran 11% higher",
-    "Went over 3.5 in 4 of his last 10 games",
-    "Early season: 6% weighted to the book's expected number",
-    "About 34 minutes of teammates out tonight"
-   ],
-   "flags": [],
-   "proj": 4.1,
-   "open_line": 3.5,
-   "recent": [
-    {
-     "date": "2026-12-12",
-     "opp": "Minnesota Timberwolves",
-     "val": 4
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Atlanta Hawks",
-     "val": 1
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Detroit Pistons",
-     "val": 1
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Milwaukee Bucks",
-     "val": 3
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Memphis Grizzlies",
-     "val": 5
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Minnesota Timberwolves",
-     "val": 5
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Indiana Pacers",
-     "val": 3
-    },
-    {
-     "date": "2026-12-26",
-     "opp": "Dallas Mavericks",
-     "val": 1
-    },
-    {
-     "date": "2026-12-28",
-     "opp": "Golden State Warriors",
-     "val": 6
-    },
-    {
-     "date": "2026-12-30",
-     "opp": "Philadelphia 76ers",
-     "val": 3
-    }
-   ]
+   "beat_close": false
   },
   {
    "id": "nba-401910230-3112335-reb",
@@ -190940,6 +189610,28 @@
    "units": 0,
    "status": "win",
    "result_units": 0.763,
+   "beat_close": null
+  },
+  {
+   "id": "nba-401910234-3934672-fg3m",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Knicks vs Suns",
+   "market": "prop",
+   "selection": "Jalen Brunson under 2.5 threes",
+   "player": "Jalen Brunson",
+   "line": 2.5,
+   "price": -178.0,
+   "model_prob": 0.681,
+   "market_prob": 0.6,
+   "edge_prob": 0.082,
+   "ev": 0.064,
+   "edge_display": "8%",
+   "tier": "Lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
    "beat_close": null
   },
   {
@@ -190987,11 +189679,33 @@
    "beat_close": null
   },
   {
+   "id": "nba-401910234-3062679-fg3m",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Knicks vs Suns",
+   "market": "prop",
+   "selection": "Josh Hart over 1.5 threes",
+   "player": "Josh Hart",
+   "line": 1.5,
+   "price": 127.0,
+   "model_prob": 0.468,
+   "market_prob": 0.413,
+   "edge_prob": 0.055,
+   "ev": 0.061,
+   "edge_display": "5%",
+   "tier": "Light lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": true
+  },
+  {
    "id": "nba-401910232-3907498-reb",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Lakers @ Pelicans",
+   "start": null,
+   "event": "Lakers vs Pelicans",
    "market": "prop",
    "selection": "Matisse Thybulle under 2.5 rebounds",
    "player": "Matisse Thybulle",
@@ -191006,67 +189720,7 @@
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Luka Doncic in, Austin Reaves in tonight; 20 of his past games match that, where his rebounds ran 6% lower",
-    "Went over 2.5 in 4 of his last 10 games",
-    "Pelicans allow 9% more rebounds than average",
-    "About 31 minutes of teammates out tonight"
-   ],
-   "flags": [],
-   "proj": 2.5,
-   "open_line": 2.5,
-   "recent": [
-    {
-     "date": "2026-12-06",
-     "opp": "Oklahoma City Thunder",
-     "val": 3
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Utah Jazz",
-     "val": 5
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "New Orleans Pelicans",
-     "val": 2
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Minnesota Timberwolves",
-     "val": 4
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Minnesota Timberwolves",
-     "val": 0
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Indiana Pacers",
-     "val": 1
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Denver Nuggets",
-     "val": 4
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Philadelphia 76ers",
-     "val": 2
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Memphis Grizzlies",
-     "val": 1
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Houston Rockets",
-     "val": 2
-    }
-   ]
+   "beat_close": null
   },
   {
    "id": "nba-401910228-3908809-fg3m",
@@ -191108,8 +189762,8 @@
    "edge_display": "8%",
    "tier": "Lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null,
+   "status": "win",
+   "result_units": 0.575,
    "beat_close": null
   },
   {
@@ -191179,344 +189833,40 @@
    "beat_close": null
   },
   {
-   "id": "nba-401910234-4066383-fg3m",
+   "id": "nba-401910234-4888725-reb",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T02:00Z",
+   "start": null,
    "event": "Suns vs Knicks",
    "market": "prop",
-   "selection": "Miles Bridges over 1.5 threes",
-   "player": "Miles Bridges",
-   "line": 1.5,
-   "price": -145.0,
-   "model_prob": 0.625,
-   "market_prob": 0.554,
-   "edge_prob": 0.071,
-   "ev": 0.056,
-   "edge_display": "7%",
-   "tier": "Lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Devin Booker in, Dillon Brooks out tonight; 6 of his past games match that, where his 3-pointers ran 12% higher",
-    "Went over 1.5 in 8 of his last 10 games",
-    "Knicks allow 9% more 3-pointers than average",
-    "About 34 minutes of teammates out tonight"
-   ],
-   "flags": [],
-   "proj": 2.2,
-   "open_line": 1.5,
-   "recent": [
-    {
-     "date": "2026-12-12",
-     "opp": "Minnesota Timberwolves",
-     "val": 2
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Atlanta Hawks",
-     "val": 2
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Detroit Pistons",
-     "val": 3
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Milwaukee Bucks",
-     "val": 3
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Memphis Grizzlies",
-     "val": 2
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Minnesota Timberwolves",
-     "val": 3
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Indiana Pacers",
-     "val": 0
-    },
-    {
-     "date": "2026-12-26",
-     "opp": "Dallas Mavericks",
-     "val": 2
-    },
-    {
-     "date": "2026-12-28",
-     "opp": "Golden State Warriors",
-     "val": 1
-    },
-    {
-     "date": "2026-12-30",
-     "opp": "Philadelphia 76ers",
-     "val": 6
-    }
-   ]
-  },
-  {
-   "id": "nba-401910233-4066261-ast",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Heat @ Thunder",
-   "market": "prop",
-   "selection": "Bam Adebayo under 3.5 assists",
-   "player": "Bam Adebayo",
-   "line": 3.5,
-   "price": -136.0,
-   "model_prob": 0.609,
-   "market_prob": 0.539,
-   "edge_prob": 0.07,
-   "ev": 0.056,
-   "edge_display": "7%",
-   "tier": "Lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Giannis Antetokounmpo in, Davion Mitchell in tonight; 30 of his past games match that, where his assists ran 6% lower",
-    "Went over 3.5 in 3 of his last 10 games",
-    "Model says 61%; book says 54%; realistic \u2248 50% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 3.2,
-   "open_line": 3.5,
-   "recent": [
-    {
-     "date": "2026-12-12",
-     "opp": "New York Knicks",
-     "val": 2
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Chicago Bulls",
-     "val": 1
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Memphis Grizzlies",
-     "val": 1
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Los Angeles Clippers",
-     "val": 4
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Sacramento Kings",
-     "val": 2
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Chicago Bulls",
-     "val": 0
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Chicago Bulls",
-     "val": 7
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Boston Celtics",
-     "val": 2
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Charlotte Hornets",
-     "val": 6
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Dallas Mavericks",
-     "val": 3
-    }
-   ]
-  },
-  {
-   "id": "nba-401910233-2991350-reb",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Thunder vs Heat",
-   "market": "prop",
-   "selection": "Alex Caruso under 3.5 rebounds",
-   "player": "Alex Caruso",
-   "line": 3.5,
-   "price": -108.0,
-   "model_prob": 0.548,
-   "market_prob": 0.486,
-   "edge_prob": 0.062,
-   "ev": 0.056,
+   "selection": "Ryan Dunn under 4.5 rebounds",
+   "player": "Ryan Dunn",
+   "line": 4.5,
+   "price": 113.0,
+   "model_prob": 0.496,
+   "market_prob": 0.44,
+   "edge_prob": 0.056,
+   "ev": 0.057,
    "edge_display": "6%",
-   "tier": "Lean",
+   "tier": "Light lean",
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Shai Gilgeous-Alexander in, Ajay Mitchell out tonight; 56 of his past games match that",
-    "Went over 3.5 in 4 of his last 10 games",
-    "Model says 55%; book says 49%; realistic \u2248 49% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 3.6,
-   "open_line": 3.5,
-   "recent": [
-    {
-     "date": "2026-11-25",
-     "opp": "Minnesota Timberwolves",
-     "val": 2
-    },
-    {
-     "date": "2026-11-28",
-     "opp": "Milwaukee Bucks",
-     "val": 3
-    },
-    {
-     "date": "2026-11-30",
-     "opp": "Brooklyn Nets",
-     "val": 3
-    },
-    {
-     "date": "2026-12-02",
-     "opp": "Brooklyn Nets",
-     "val": 4
-    },
-    {
-     "date": "2026-12-06",
-     "opp": "Los Angeles Lakers",
-     "val": 2
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Phoenix Suns",
-     "val": 4
-    },
-    {
-     "date": "2026-12-13",
-     "opp": "Toronto Raptors",
-     "val": 7
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Sacramento Kings",
-     "val": 3
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Minnesota Timberwolves",
-     "val": 2
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Milwaukee Bucks",
-     "val": 5
-    }
-   ]
-  },
-  {
-   "id": "nba-401910232-4066457-ast",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Lakers @ Pelicans",
-   "market": "prop",
-   "selection": "Austin Reaves under 5.5 assists",
-   "player": "Austin Reaves",
-   "line": 5.5,
-   "price": -122.0,
-   "model_prob": 0.58,
-   "market_prob": 0.515,
-   "edge_prob": 0.065,
-   "ev": 0.055,
-   "edge_display": "6%",
-   "tier": "Lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Luka Doncic in, Quentin Grimes in tonight; 19 of his past games match that, where his assists ran 6% lower",
-    "Went over 5.5 in 8 of his last 10 games",
-    "About 31 minutes of teammates out tonight",
-    "Model says 58%; book says 52%; realistic \u2248 50% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 5.2,
-   "open_line": 5.5,
-   "recent": [
-    {
-     "date": "2026-12-10",
-     "opp": "Utah Jazz",
-     "val": 7
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "New Orleans Pelicans",
-     "val": 10
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Minnesota Timberwolves",
-     "val": 4
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Minnesota Timberwolves",
-     "val": 8
-    },
-    {
-     "date": "2026-12-19",
-     "opp": "Denver Nuggets",
-     "val": 8
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Indiana Pacers",
-     "val": 6
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Denver Nuggets",
-     "val": 4
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Philadelphia 76ers",
-     "val": 6
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Memphis Grizzlies",
-     "val": 9
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Houston Rockets",
-     "val": 7
-    }
-   ]
+   "beat_close": null
   },
   {
    "id": "nba-401910233-4278073-ast",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
+   "start": null,
    "event": "Thunder vs Heat",
    "market": "prop",
    "selection": "Shai Gilgeous-Alexander under 5.5 assists",
    "player": "Shai Gilgeous-Alexander",
    "line": 5.5,
-   "price": 117.0,
-   "model_prob": 0.486,
-   "market_prob": 0.432,
+   "price": 119.0,
+   "model_prob": 0.482,
+   "market_prob": 0.428,
    "edge_prob": 0.054,
    "ev": 0.055,
    "edge_display": "5%",
@@ -191524,66 +189874,7 @@
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Ajay Mitchell out, Jared McCain in tonight; 16 of his past games match that",
-    "Went over 5.5 in 4 of his last 10 games",
-    "Model says 49%; book says 43%; realistic \u2248 48% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 5.9,
-   "open_line": 5.5,
-   "recent": [
-    {
-     "date": "2026-12-06",
-     "opp": "Los Angeles Lakers",
-     "val": 13
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Phoenix Suns",
-     "val": 2
-    },
-    {
-     "date": "2026-12-13",
-     "opp": "Toronto Raptors",
-     "val": 4
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Sacramento Kings",
-     "val": 5
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Charlotte Hornets",
-     "val": 4
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Atlanta Hawks",
-     "val": 6
-    },
-    {
-     "date": "2026-12-22",
-     "opp": "Detroit Pistons",
-     "val": 4
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "New Orleans Pelicans",
-     "val": 4
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Minnesota Timberwolves",
-     "val": 7
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Milwaukee Bucks",
-     "val": 9
-    }
-   ]
+   "beat_close": null
   },
   {
    "id": "nba-401910231-5142620-ast",
@@ -191603,90 +189894,31 @@
    "edge_display": "7%",
    "tier": "Lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null,
+   "status": "win",
+   "result_units": 0.73,
    "beat_close": null
   },
   {
-   "id": "nba-401910233-3133626-reb",
+   "id": "nba-401910232-5144091-fg3m",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Thunder vs Heat",
+   "start": null,
+   "event": "Pelicans vs Lakers",
    "market": "prop",
-   "selection": "Kenrich Williams under 4.5 rebounds",
-   "player": "Kenrich Williams",
-   "line": 4.5,
-   "price": -122.0,
-   "model_prob": 0.579,
-   "market_prob": 0.515,
-   "edge_prob": 0.064,
-   "ev": 0.053,
-   "edge_display": "6%",
+   "selection": "Jeremiah Fears under 1.5 threes",
+   "player": "Jeremiah Fears",
+   "line": 1.5,
+   "price": -230.0,
+   "model_prob": 0.733,
+   "market_prob": 0.655,
+   "edge_prob": 0.079,
+   "ev": 0.052,
+   "edge_display": "8%",
    "tier": "Lean",
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Shai Gilgeous-Alexander in, Ajay Mitchell out tonight; 58 of his past games match that",
-    "Went over 4.5 in 4 of his last 10 games",
-    "Model says 58%; book says 52%; realistic \u2248 50% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 4.3,
-   "open_line": 4.5,
-   "recent": [
-    {
-     "date": "2026-12-10",
-     "opp": "Phoenix Suns",
-     "val": 5
-    },
-    {
-     "date": "2026-12-13",
-     "opp": "Toronto Raptors",
-     "val": 6
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Sacramento Kings",
-     "val": 3
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Charlotte Hornets",
-     "val": 4
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Atlanta Hawks",
-     "val": 2
-    },
-    {
-     "date": "2026-12-22",
-     "opp": "Detroit Pistons",
-     "val": 2
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "New Orleans Pelicans",
-     "val": 8
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Minnesota Timberwolves",
-     "val": 6
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Houston Rockets",
-     "val": 3
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Milwaukee Bucks",
-     "val": 1
-    }
-   ]
+   "beat_close": false
   },
   {
    "id": "nba-401910229-3133603-ast",
@@ -191711,85 +189943,48 @@
    "beat_close": null
   },
   {
-   "id": "nba-401910233-4278053-reb",
+   "id": "nba-401910234-3062679-ast",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Heat @ Thunder",
+   "start": null,
+   "event": "Knicks vs Suns",
    "market": "prop",
-   "selection": "Davion Mitchell under 2.5 rebounds",
-   "player": "Davion Mitchell",
-   "line": 2.5,
-   "price": 102.0,
-   "model_prob": 0.52,
-   "market_prob": 0.463,
-   "edge_prob": 0.057,
+   "selection": "Josh Hart under 5.5 assists",
+   "player": "Josh Hart",
+   "line": 5.5,
+   "price": -147.0,
+   "model_prob": 0.625,
+   "market_prob": 0.557,
+   "edge_prob": 0.069,
    "ev": 0.051,
-   "edge_display": "6%",
-   "tier": "Light lean",
+   "edge_display": "7%",
+   "tier": "Lean",
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Giannis Antetokounmpo in, Bam Adebayo in tonight; 30 of his past games match that",
-    "Went over 2.5 in 7 of his last 10 games",
-    "Model says 52%; book says 46%; realistic \u2248 49% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 2.7,
-   "open_line": 2.5,
-   "recent": [
-    {
-     "date": "2026-12-10",
-     "opp": "Cleveland Cavaliers",
-     "val": 3
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "New York Knicks",
-     "val": 1
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Chicago Bulls",
-     "val": 4
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Memphis Grizzlies",
-     "val": 6
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Sacramento Kings",
-     "val": 4
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Chicago Bulls",
-     "val": 4
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Chicago Bulls",
-     "val": 2
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Boston Celtics",
-     "val": 3
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Charlotte Hornets",
-     "val": 2
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Dallas Mavericks",
-     "val": 4
-    }
-   ]
+   "beat_close": false
+  },
+  {
+   "id": "nba-401910233-3133626-reb",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Thunder vs Heat",
+   "market": "prop",
+   "selection": "Kenrich Williams under 4.5 rebounds",
+   "player": "Kenrich Williams",
+   "line": 4.5,
+   "price": -123.0,
+   "model_prob": 0.58,
+   "market_prob": 0.516,
+   "edge_prob": 0.063,
+   "ev": 0.051,
+   "edge_display": "6%",
+   "tier": "Lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": null
   },
   {
    "id": "nba-401910231-5142620-fg3m",
@@ -191809,8 +190004,8 @@
    "edge_display": "6%",
    "tier": "Light lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null,
+   "status": "win",
+   "result_units": 1.03,
    "beat_close": null
   },
   {
@@ -191834,88 +190029,6 @@
    "status": "win",
    "result_units": 0.847,
    "beat_close": null
-  },
-  {
-   "id": "nba-401910232-4397014-ast",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Lakers @ Pelicans",
-   "market": "prop",
-   "selection": "Quentin Grimes over 2.5 assists",
-   "player": "Quentin Grimes",
-   "line": 2.5,
-   "price": 110.0,
-   "model_prob": 0.498,
-   "market_prob": 0.446,
-   "edge_prob": 0.053,
-   "ev": 0.047,
-   "edge_display": "5%",
-   "tier": "Light lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Luka Doncic in, Austin Reaves in tonight; 19 of his past games match that, where his assists ran 27% lower",
-    "Went over 2.5 in 7 of his last 10 games",
-    "About 31 minutes of teammates out tonight",
-    "Model says 50%; book says 45%; realistic \u2248 48% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 2.8,
-   "open_line": 2.5,
-   "recent": [
-    {
-     "date": "2026-12-10",
-     "opp": "Utah Jazz",
-     "val": 3
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "New Orleans Pelicans",
-     "val": 5
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Minnesota Timberwolves",
-     "val": 1
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Minnesota Timberwolves",
-     "val": 3
-    },
-    {
-     "date": "2026-12-19",
-     "opp": "Denver Nuggets",
-     "val": 7
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Indiana Pacers",
-     "val": 0
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Denver Nuggets",
-     "val": 2
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Philadelphia 76ers",
-     "val": 5
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Memphis Grizzlies",
-     "val": 5
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Houston Rockets",
-     "val": 3
-    }
-   ]
   },
   {
    "id": "nba-401910232-4066457-fg3m",
@@ -191982,88 +190095,6 @@
    "status": "win",
    "result_units": 1.02,
    "beat_close": null
-  },
-  {
-   "id": "nba-401910234-4888725-reb",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T02:00Z",
-   "event": "Suns vs Knicks",
-   "market": "prop",
-   "selection": "Ryan Dunn under 4.5 rebounds",
-   "player": "Ryan Dunn",
-   "line": 4.5,
-   "price": 111.0,
-   "model_prob": 0.496,
-   "market_prob": 0.444,
-   "edge_prob": 0.052,
-   "ev": 0.046,
-   "edge_display": "5%",
-   "tier": "Light lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Devin Booker in, Dillon Brooks out tonight; 64 of his past games match that, where his rebounds ran 15% higher",
-    "Went over 4.5 in 6 of his last 10 games",
-    "About 34 minutes of teammates out tonight",
-    "Model says 50%; book says 44%; realistic \u2248 48% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 4.9,
-   "open_line": 4.5,
-   "recent": [
-    {
-     "date": "2026-12-12",
-     "opp": "Minnesota Timberwolves",
-     "val": 2
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Atlanta Hawks",
-     "val": 3
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Detroit Pistons",
-     "val": 4
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Milwaukee Bucks",
-     "val": 7
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Memphis Grizzlies",
-     "val": 6
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Minnesota Timberwolves",
-     "val": 1
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Indiana Pacers",
-     "val": 5
-    },
-    {
-     "date": "2026-12-26",
-     "opp": "Dallas Mavericks",
-     "val": 5
-    },
-    {
-     "date": "2026-12-28",
-     "opp": "Golden State Warriors",
-     "val": 7
-    },
-    {
-     "date": "2026-12-30",
-     "opp": "Philadelphia 76ers",
-     "val": 5
-    }
-   ]
   },
   {
    "id": "nba-401910228-4701233-reb",
@@ -192198,6 +190229,72 @@
    "beat_close": null
   },
   {
+   "id": "nba-401910232-4592691-reb",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Lakers vs Pelicans",
+   "market": "prop",
+   "selection": "Jake LaRavia under 4.5 rebounds",
+   "player": "Jake LaRavia",
+   "line": 4.5,
+   "price": -164.0,
+   "model_prob": 0.646,
+   "market_prob": 0.582,
+   "edge_prob": 0.064,
+   "ev": 0.04,
+   "edge_display": "6%",
+   "tier": "Lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": false
+  },
+  {
+   "id": "nba-401910234-4066383-fg3m",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Suns vs Knicks",
+   "market": "prop",
+   "selection": "Miles Bridges over 1.5 threes",
+   "player": "Miles Bridges",
+   "line": 1.5,
+   "price": -151.0,
+   "model_prob": 0.625,
+   "market_prob": 0.564,
+   "edge_prob": 0.061,
+   "ev": 0.04,
+   "edge_display": "6%",
+   "tier": "Lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": false
+  },
+  {
+   "id": "nba-401910233-4278053-reb",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Heat vs Thunder",
+   "market": "prop",
+   "selection": "Davion Mitchell under 2.5 rebounds",
+   "player": "Davion Mitchell",
+   "line": 2.5,
+   "price": -107.0,
+   "model_prob": 0.537,
+   "market_prob": 0.484,
+   "edge_prob": 0.054,
+   "ev": 0.04,
+   "edge_display": "5%",
+   "tier": "Light lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": false
+  },
+  {
    "id": "nba-401910229-4397140-reb",
    "sport": "NBA",
    "date": "2026-12-31",
@@ -192259,8 +190356,8 @@
    "edge_display": "6%",
    "tier": "Light lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null,
+   "status": "win",
+   "result_units": 0.8,
    "beat_close": null
   },
   {
@@ -192303,8 +190400,8 @@
    "edge_display": "6%",
    "tier": "Lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null,
+   "status": "win",
+   "result_units": 0.654,
    "beat_close": null
   },
   {
@@ -192369,8 +190466,8 @@
    "edge_display": "6%",
    "tier": "Light lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null,
+   "status": "loss",
+   "result_units": -1.0,
    "beat_close": null
   },
   {
@@ -192396,86 +190493,26 @@
    "beat_close": null
   },
   {
-   "id": "nba-401910233-5241364-fg3m",
+   "id": "nba-401910234-3147657-fg3m",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Thunder vs Heat",
+   "start": null,
+   "event": "Knicks vs Suns",
    "market": "prop",
-   "selection": "Bennett Stirtz over 1.5 threes",
-   "player": "Bennett Stirtz",
-   "line": 1.5,
-   "price": -152.0,
-   "model_prob": 0.624,
-   "market_prob": 0.566,
-   "edge_prob": 0.058,
-   "ev": 0.035,
+   "selection": "Mikal Bridges under 2.5 threes",
+   "player": "Mikal Bridges",
+   "line": 2.5,
+   "price": -184.0,
+   "model_prob": 0.67,
+   "market_prob": 0.608,
+   "edge_prob": 0.063,
+   "ev": 0.034,
    "edge_display": "6%",
-   "tier": "Light lean",
+   "tier": "Lean",
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Shai Gilgeous-Alexander in, Ajay Mitchell out tonight; 7 of his past games match that, where his 3-pointers ran 7% lower",
-    "Went over 1.5 in 7 of his last 10 games",
-    "Heat allow 15% more 3-pointers than average",
-    "Model says 62%; book says 57%; realistic \u2248 51% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 2.2,
-   "open_line": 1.5,
-   "recent": [
-    {
-     "date": "2026-12-10",
-     "opp": "Phoenix Suns",
-     "val": 3
-    },
-    {
-     "date": "2026-12-13",
-     "opp": "Toronto Raptors",
-     "val": 3
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Sacramento Kings",
-     "val": 2
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Charlotte Hornets",
-     "val": 1
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Atlanta Hawks",
-     "val": 3
-    },
-    {
-     "date": "2026-12-22",
-     "opp": "Detroit Pistons",
-     "val": 1
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "New Orleans Pelicans",
-     "val": 2
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Minnesota Timberwolves",
-     "val": 0
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Houston Rockets",
-     "val": 3
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Milwaukee Bucks",
-     "val": 3
-    }
-   ]
+   "beat_close": false
   },
   {
    "id": "nba-401910229-4396909-ast",
@@ -192522,88 +190559,6 @@
    "beat_close": null
   },
   {
-   "id": "nba-401910232-4433137-reb",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Lakers @ Pelicans",
-   "market": "prop",
-   "selection": "Ziaire Williams under 2.5 rebounds",
-   "player": "Ziaire Williams",
-   "line": 2.5,
-   "price": -134.0,
-   "model_prob": 0.592,
-   "market_prob": 0.536,
-   "edge_prob": 0.056,
-   "ev": 0.034,
-   "edge_display": "6%",
-   "tier": "Light lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Luka Doncic in, Austin Reaves in tonight; 18 of his past games match that",
-    "Went over 2.5 in 5 of his last 10 games",
-    "Pelicans allow 9% more rebounds than average",
-    "About 31 minutes of teammates out tonight"
-   ],
-   "flags": [],
-   "proj": 2.4,
-   "open_line": 2.5,
-   "recent": [
-    {
-     "date": "2026-12-10",
-     "opp": "Utah Jazz",
-     "val": 2
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "New Orleans Pelicans",
-     "val": 3
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Minnesota Timberwolves",
-     "val": 3
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Minnesota Timberwolves",
-     "val": 1
-    },
-    {
-     "date": "2026-12-19",
-     "opp": "Denver Nuggets",
-     "val": 6
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Indiana Pacers",
-     "val": 3
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Denver Nuggets",
-     "val": 1
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Philadelphia 76ers",
-     "val": 2
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Memphis Grizzlies",
-     "val": 4
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Houston Rockets",
-     "val": 1
-    }
-   ]
-  },
-  {
    "id": "nba-401910226-4395630-ast",
    "sport": "NBA",
    "date": "2026-12-31",
@@ -192626,86 +190581,26 @@
    "beat_close": null
   },
   {
-   "id": "nba-401910234-3062679-fg3m",
+   "id": "nba-401910232-4433137-reb",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T02:00Z",
-   "event": "Knicks @ Suns",
+   "start": null,
+   "event": "Lakers vs Pelicans",
    "market": "prop",
-   "selection": "Josh Hart over 1.5 threes",
-   "player": "Josh Hart",
-   "line": 1.5,
-   "price": 105.0,
-   "model_prob": 0.503,
-   "market_prob": 0.456,
-   "edge_prob": 0.047,
-   "ev": 0.032,
-   "edge_display": "5%",
+   "selection": "Ziaire Williams under 2.5 rebounds",
+   "player": "Ziaire Williams",
+   "line": 2.5,
+   "price": -134.0,
+   "model_prob": 0.592,
+   "market_prob": 0.536,
+   "edge_prob": 0.056,
+   "ev": 0.033,
+   "edge_display": "6%",
    "tier": "Light lean",
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Jalen Brunson in, Karl-Anthony Towns in tonight; 122 of his past games match that",
-    "Went over 1.5 in 4 of his last 10 games",
-    "About 91 minutes of teammates out tonight",
-    "Model says 50%; book says 46%; realistic \u2248 49% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 1.8,
-   "open_line": 1.5,
-   "recent": [
-    {
-     "date": "2026-12-10",
-     "opp": "Charlotte Hornets",
-     "val": 1
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Miami Heat",
-     "val": 0
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Houston Rockets",
-     "val": 0
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "New Orleans Pelicans",
-     "val": 5
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Washington Wizards",
-     "val": 1
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Cleveland Cavaliers",
-     "val": 2
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Utah Jazz",
-     "val": 1
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "San Antonio Spurs",
-     "val": 3
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Brooklyn Nets",
-     "val": 1
-    },
-    {
-     "date": "2026-12-30",
-     "opp": "Utah Jazz",
-     "val": 3
-    }
-   ]
+   "beat_close": null
   },
   {
    "id": "nba-401910226-4396971-fg3m",
@@ -192730,87 +190625,6 @@
    "beat_close": null
   },
   {
-   "id": "nba-401910233-5174983-reb",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Thunder vs Heat",
-   "market": "prop",
-   "selection": "Aday Mara under 8.5 rebounds",
-   "player": "Aday Mara",
-   "line": 8.5,
-   "price": -119.0,
-   "model_prob": 0.56,
-   "market_prob": 0.508,
-   "edge_prob": 0.052,
-   "ev": 0.03,
-   "edge_display": "5%",
-   "tier": "Light lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Shai Gilgeous-Alexander in, Ajay Mitchell out tonight; 7 of his past games match that",
-    "Went over 8.5 in 4 of his last 10 games",
-    "Model says 56%; book says 51%; realistic \u2248 50% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 8.3,
-   "open_line": 8.5,
-   "recent": [
-    {
-     "date": "2026-12-10",
-     "opp": "Phoenix Suns",
-     "val": 12
-    },
-    {
-     "date": "2026-12-13",
-     "opp": "Toronto Raptors",
-     "val": 12
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Sacramento Kings",
-     "val": 8
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Charlotte Hornets",
-     "val": 4
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Atlanta Hawks",
-     "val": 7
-    },
-    {
-     "date": "2026-12-22",
-     "opp": "Detroit Pistons",
-     "val": 7
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "New Orleans Pelicans",
-     "val": 7
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Minnesota Timberwolves",
-     "val": 10
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Houston Rockets",
-     "val": 6
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Milwaukee Bucks",
-     "val": 11
-    }
-   ]
-  },
-  {
    "id": "nba-401910229-6478-fg3m",
    "sport": "NBA",
    "date": "2026-12-31",
@@ -192830,6 +190644,50 @@
    "units": 0,
    "status": "loss",
    "result_units": -1.0,
+   "beat_close": null
+  },
+  {
+   "id": "nba-401910234-3934672-reb",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Knicks vs Suns",
+   "market": "prop",
+   "selection": "Jalen Brunson under 2.5 rebounds",
+   "player": "Jalen Brunson",
+   "line": 2.5,
+   "price": 124.0,
+   "model_prob": 0.46,
+   "market_prob": 0.419,
+   "edge_prob": 0.041,
+   "ev": 0.03,
+   "edge_display": "4%",
+   "tier": "Light lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": true
+  },
+  {
+   "id": "nba-401910233-5174983-reb",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Thunder vs Heat",
+   "market": "prop",
+   "selection": "Aday Mara under 8.5 rebounds",
+   "player": "Aday Mara",
+   "line": 8.5,
+   "price": -119.0,
+   "model_prob": 0.56,
+   "market_prob": 0.508,
+   "edge_prob": 0.052,
+   "ev": 0.03,
+   "edge_display": "5%",
+   "tier": "Light lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
    "beat_close": null
   },
   {
@@ -193009,6 +190867,28 @@
    "beat_close": true
   },
   {
+   "id": "nba-401910234-3907497-reb",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Suns vs Knicks",
+   "market": "prop",
+   "selection": "Dejounte Murray under 3.5 rebounds",
+   "player": "Dejounte Murray",
+   "line": 3.5,
+   "price": -124.0,
+   "model_prob": 0.566,
+   "market_prob": 0.518,
+   "edge_prob": 0.048,
+   "ev": 0.022,
+   "edge_display": "5%",
+   "tier": "Light lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": null
+  },
+  {
    "id": "nba-401910234-3136195-fg3m",
    "sport": "NBA",
    "date": "2026-12-31",
@@ -193029,88 +190909,6 @@
    "status": "pending",
    "result_units": null,
    "beat_close": true
-  },
-  {
-   "id": "nba-401910234-3907497-reb",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T02:00Z",
-   "event": "Suns vs Knicks",
-   "market": "prop",
-   "selection": "Dejounte Murray under 3.5 rebounds",
-   "player": "Dejounte Murray",
-   "line": 3.5,
-   "price": -124.0,
-   "model_prob": 0.565,
-   "market_prob": 0.518,
-   "edge_prob": 0.047,
-   "ev": 0.021,
-   "edge_display": "5%",
-   "tier": "Light lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Devin Booker in, Dillon Brooks out tonight; 6 of his past games match that, where his rebounds ran 11% lower",
-    "Went over 3.5 in 4 of his last 10 games",
-    "Early season: 6% weighted to the book's expected number",
-    "About 34 minutes of teammates out tonight"
-   ],
-   "flags": [],
-   "proj": 3.5,
-   "open_line": 3.5,
-   "recent": [
-    {
-     "date": "2026-12-12",
-     "opp": "Minnesota Timberwolves",
-     "val": 6
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Atlanta Hawks",
-     "val": 2
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Detroit Pistons",
-     "val": 4
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Milwaukee Bucks",
-     "val": 4
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Memphis Grizzlies",
-     "val": 3
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Minnesota Timberwolves",
-     "val": 5
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Indiana Pacers",
-     "val": 2
-    },
-    {
-     "date": "2026-12-26",
-     "opp": "Dallas Mavericks",
-     "val": 0
-    },
-    {
-     "date": "2026-12-28",
-     "opp": "Golden State Warriors",
-     "val": 2
-    },
-    {
-     "date": "2026-12-30",
-     "opp": "Philadelphia 76ers",
-     "val": 1
-    }
-   ]
   },
   {
    "id": "nba-401910230-3936299-ast",
@@ -193179,88 +190977,26 @@
    "beat_close": null
   },
   {
-   "id": "nba-401910232-5144091-fg3m",
+   "id": "nba-401910233-5241364-fg3m",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Pelicans vs Lakers",
+   "start": null,
+   "event": "Thunder vs Heat",
    "market": "prop",
-   "selection": "Jeremiah Fears under 1.5 threes",
-   "player": "Jeremiah Fears",
+   "selection": "Bennett Stirtz over 1.5 threes",
+   "player": "Bennett Stirtz",
    "line": 1.5,
-   "price": -219.0,
-   "model_prob": 0.7,
-   "market_prob": 0.644,
-   "edge_prob": 0.056,
+   "price": -158.0,
+   "model_prob": 0.625,
+   "market_prob": 0.574,
+   "edge_prob": 0.051,
    "ev": 0.02,
-   "edge_display": "6%",
+   "edge_display": "5%",
    "tier": "Light lean",
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Zion Williamson out, Michael Porter Jr. in tonight; 1 of his past games match that, where his 3-pointers ran 11% higher",
-    "Went over 1.5 in 4 of his last 10 games",
-    "About 63 minutes of teammates out tonight",
-    "Model says 70%; book says 64%; realistic \u2248 52% (the model runs overconfident)"
-   ],
-   "flags": [
-    "Zion Williamson is out tonight; his recent games mostly had Zion Williamson playing (3-pointers up 11% without him)"
-   ],
-   "proj": 1.1,
-   "open_line": 0.5,
-   "recent": [
-    {
-     "date": "2026-12-13",
-     "opp": "Sacramento Kings",
-     "val": 2
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Los Angeles Lakers",
-     "val": 2
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "New York Knicks",
-     "val": 1
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Sacramento Kings",
-     "val": 0
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "San Antonio Spurs",
-     "val": 2
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Memphis Grizzlies",
-     "val": 0
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Oklahoma City Thunder",
-     "val": 2
-    },
-    {
-     "date": "2026-12-26",
-     "opp": "Brooklyn Nets",
-     "val": 0
-    },
-    {
-     "date": "2026-12-28",
-     "opp": "Toronto Raptors",
-     "val": 0
-    },
-    {
-     "date": "2026-12-30",
-     "opp": "Detroit Pistons",
-     "val": 0
-    }
-   ]
+   "beat_close": false
   },
   {
    "id": "nba-401910229-6478-reb",
@@ -193307,88 +191043,6 @@
    "beat_close": null
   },
   {
-   "id": "nba-401910234-3062679-ast",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T02:00Z",
-   "event": "Knicks @ Suns",
-   "market": "prop",
-   "selection": "Josh Hart under 5.5 assists",
-   "player": "Josh Hart",
-   "line": 5.5,
-   "price": -131.0,
-   "model_prob": 0.578,
-   "market_prob": 0.53,
-   "edge_prob": 0.048,
-   "ev": 0.019,
-   "edge_display": "5%",
-   "tier": "Light lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Jalen Brunson in, Karl-Anthony Towns in tonight; 122 of his past games match that",
-    "Went over 5.5 in 5 of his last 10 games",
-    "About 91 minutes of teammates out tonight",
-    "Model says 58%; book says 53%; realistic \u2248 50% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 5.3,
-   "open_line": 5.5,
-   "recent": [
-    {
-     "date": "2026-12-10",
-     "opp": "Charlotte Hornets",
-     "val": 5
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Miami Heat",
-     "val": 1
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Houston Rockets",
-     "val": 9
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "New Orleans Pelicans",
-     "val": 2
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Washington Wizards",
-     "val": 8
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Cleveland Cavaliers",
-     "val": 4
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Utah Jazz",
-     "val": 9
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "San Antonio Spurs",
-     "val": 3
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Brooklyn Nets",
-     "val": 6
-    },
-    {
-     "date": "2026-12-30",
-     "opp": "Utah Jazz",
-     "val": 6
-    }
-   ]
-  },
-  {
    "id": "nba-401910229-3133603-fg3m",
    "sport": "NBA",
    "date": "2026-12-31",
@@ -193411,10 +191065,32 @@
    "beat_close": null
   },
   {
+   "id": "nba-401910234-3934672-ast",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Knicks vs Suns",
+   "market": "prop",
+   "selection": "Jalen Brunson under 6.5 assists",
+   "player": "Jalen Brunson",
+   "line": 6.5,
+   "price": -144.0,
+   "model_prob": 0.599,
+   "market_prob": 0.552,
+   "edge_prob": 0.047,
+   "ev": 0.016,
+   "edge_display": "5%",
+   "tier": "Light lean",
+   "units": 0,
+   "status": "pending",
+   "result_units": null,
+   "beat_close": true
+  },
+  {
    "id": "nba-401910232-4437244-reb",
    "sport": "NBA",
    "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
+   "start": null,
    "event": "Pelicans vs Lakers",
    "market": "prop",
    "selection": "Jalen Green under 3.5 rebounds",
@@ -193430,233 +191106,7 @@
    "units": 0,
    "status": "pending",
    "result_units": null,
-   "why": [
-    "Role: Zion Williamson out, Michael Porter Jr. in tonight; 1 of his past games match that, where his rebounds ran 14% lower",
-    "Went over 3.5 in 4 of his last 10 games",
-    "About 63 minutes of teammates out tonight",
-    "Model says 62%; book says 57%; realistic \u2248 51% (the model runs overconfident)"
-   ],
-   "flags": [
-    "Zion Williamson is out tonight; his recent games mostly had Zion Williamson playing (rebounds down 14% without him)"
-   ],
-   "proj": 3.2,
-   "open_line": 3.5,
-   "recent": [
-    {
-     "date": "2026-12-13",
-     "opp": "Sacramento Kings",
-     "val": 3
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Los Angeles Lakers",
-     "val": 6
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "New York Knicks",
-     "val": 2
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Sacramento Kings",
-     "val": 5
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "San Antonio Spurs",
-     "val": 5
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Memphis Grizzlies",
-     "val": 4
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Oklahoma City Thunder",
-     "val": 0
-    },
-    {
-     "date": "2026-12-26",
-     "opp": "Brooklyn Nets",
-     "val": 1
-    },
-    {
-     "date": "2026-12-28",
-     "opp": "Toronto Raptors",
-     "val": 1
-    },
-    {
-     "date": "2026-12-30",
-     "opp": "Detroit Pistons",
-     "val": 2
-    }
-   ]
-  },
-  {
-   "id": "nba-401910234-3934672-ast",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T02:00Z",
-   "event": "Knicks @ Suns",
-   "market": "prop",
-   "selection": "Jalen Brunson over 5.5 assists",
-   "player": "Jalen Brunson",
-   "line": 5.5,
-   "price": -147.0,
-   "model_prob": 0.604,
-   "market_prob": 0.558,
-   "edge_prob": 0.046,
-   "ev": 0.014,
-   "edge_display": "5%",
-   "tier": "Light lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Karl-Anthony Towns in, OG Anunoby out tonight; 19 of his past games match that",
-    "Went over 5.5 in 6 of his last 10 games",
-    "About 91 minutes of teammates out tonight",
-    "Model says 60%; book says 56%; realistic \u2248 50% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 6.5,
-   "open_line": 6.5,
-   "recent": [
-    {
-     "date": "2026-12-06",
-     "opp": "Washington Wizards",
-     "val": 7
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Charlotte Hornets",
-     "val": 5
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Miami Heat",
-     "val": 6
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Houston Rockets",
-     "val": 3
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "New Orleans Pelicans",
-     "val": 12
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Washington Wizards",
-     "val": 4
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Utah Jazz",
-     "val": 7
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "San Antonio Spurs",
-     "val": 5
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Brooklyn Nets",
-     "val": 7
-    },
-    {
-     "date": "2026-12-30",
-     "opp": "Utah Jazz",
-     "val": 6
-    }
-   ]
-  },
-  {
-   "id": "nba-401910232-4592691-reb",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Lakers @ Pelicans",
-   "market": "prop",
-   "selection": "Jake LaRavia under 4.5 rebounds",
-   "player": "Jake LaRavia",
-   "line": 4.5,
-   "price": -158.0,
-   "model_prob": 0.621,
-   "market_prob": 0.573,
-   "edge_prob": 0.048,
-   "ev": 0.014,
-   "edge_display": "5%",
-   "tier": "Light lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Luka Doncic in, Austin Reaves in tonight; 60 of his past games match that, where his rebounds ran 6% lower",
-    "Went over 4.5 in 3 of his last 10 games",
-    "Pelicans allow 9% more rebounds than average",
-    "About 31 minutes of teammates out tonight"
-   ],
-   "flags": [],
-   "proj": 4.1,
-   "open_line": 3.5,
-   "recent": [
-    {
-     "date": "2026-12-10",
-     "opp": "Utah Jazz",
-     "val": 4
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "New Orleans Pelicans",
-     "val": 8
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Minnesota Timberwolves",
-     "val": 4
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Minnesota Timberwolves",
-     "val": 2
-    },
-    {
-     "date": "2026-12-19",
-     "opp": "Denver Nuggets",
-     "val": 2
-    },
-    {
-     "date": "2026-12-21",
-     "opp": "Indiana Pacers",
-     "val": 5
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Denver Nuggets",
-     "val": 3
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Philadelphia 76ers",
-     "val": 5
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Memphis Grizzlies",
-     "val": 4
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Houston Rockets",
-     "val": 4
-    }
-   ]
+   "beat_close": null
   },
   {
    "id": "nba-401910227-4997526-fg3m",
@@ -193681,88 +191131,6 @@
    "beat_close": null
   },
   {
-   "id": "nba-401910234-3934672-fg3m",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T02:00Z",
-   "event": "Knicks @ Suns",
-   "market": "prop",
-   "selection": "Jalen Brunson under 2.5 threes",
-   "player": "Jalen Brunson",
-   "line": 2.5,
-   "price": -175.0,
-   "model_prob": 0.642,
-   "market_prob": 0.596,
-   "edge_prob": 0.046,
-   "ev": 0.009,
-   "edge_display": "5%",
-   "tier": "Light lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Karl-Anthony Towns in, OG Anunoby out tonight; 19 of his past games match that",
-    "Went over 2.5 in 1 of his last 10 games",
-    "About 91 minutes of teammates out tonight",
-    "Model says 64%; book says 60%; realistic \u2248 51% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 2.1,
-   "open_line": 2.5,
-   "recent": [
-    {
-     "date": "2026-12-06",
-     "opp": "Washington Wizards",
-     "val": 3
-    },
-    {
-     "date": "2026-12-10",
-     "opp": "Charlotte Hornets",
-     "val": 1
-    },
-    {
-     "date": "2026-12-12",
-     "opp": "Miami Heat",
-     "val": 2
-    },
-    {
-     "date": "2026-12-14",
-     "opp": "Houston Rockets",
-     "val": 1
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "New Orleans Pelicans",
-     "val": 1
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Washington Wizards",
-     "val": 2
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "Utah Jazz",
-     "val": 2
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "San Antonio Spurs",
-     "val": 1
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Brooklyn Nets",
-     "val": 1
-    },
-    {
-     "date": "2026-12-30",
-     "opp": "Utah Jazz",
-     "val": 1
-    }
-   ]
-  },
-  {
    "id": "nba-401910227-5105623-fg3m",
    "sport": "NBA",
    "date": "2026-12-31",
@@ -193785,87 +191153,6 @@
    "beat_close": null
   },
   {
-   "id": "nba-401910233-3133626-ast",
-   "sport": "NBA",
-   "date": "2026-12-31",
-   "start": "2027-01-01T01:00Z",
-   "event": "Thunder vs Heat",
-   "market": "prop",
-   "selection": "Kenrich Williams under 2.5 assists",
-   "player": "Kenrich Williams",
-   "line": 2.5,
-   "price": -190.0,
-   "model_prob": 0.659,
-   "market_prob": 0.614,
-   "edge_prob": 0.045,
-   "ev": 0.007,
-   "edge_display": "5%",
-   "tier": "Light lean",
-   "units": 0,
-   "status": "pending",
-   "result_units": null,
-   "why": [
-    "Role: Shai Gilgeous-Alexander in, Ajay Mitchell out tonight; 58 of his past games match that, where his assists ran 16% higher",
-    "Went over 2.5 in 4 of his last 10 games",
-    "Model says 66%; book says 61%; realistic \u2248 51% (the model runs overconfident)"
-   ],
-   "flags": [],
-   "proj": 2.1,
-   "open_line": 2.5,
-   "recent": [
-    {
-     "date": "2026-12-10",
-     "opp": "Phoenix Suns",
-     "val": 1
-    },
-    {
-     "date": "2026-12-13",
-     "opp": "Toronto Raptors",
-     "val": 2
-    },
-    {
-     "date": "2026-12-16",
-     "opp": "Sacramento Kings",
-     "val": 3
-    },
-    {
-     "date": "2026-12-18",
-     "opp": "Charlotte Hornets",
-     "val": 3
-    },
-    {
-     "date": "2026-12-20",
-     "opp": "Atlanta Hawks",
-     "val": 2
-    },
-    {
-     "date": "2026-12-22",
-     "opp": "Detroit Pistons",
-     "val": 0
-    },
-    {
-     "date": "2026-12-23",
-     "opp": "New Orleans Pelicans",
-     "val": 5
-    },
-    {
-     "date": "2026-12-25",
-     "opp": "Minnesota Timberwolves",
-     "val": 3
-    },
-    {
-     "date": "2026-12-27",
-     "opp": "Houston Rockets",
-     "val": 2
-    },
-    {
-     "date": "2026-12-29",
-     "opp": "Milwaukee Bucks",
-     "val": 0
-    }
-   ]
-  },
-  {
    "id": "nba-401910231-4397688-fg3m",
    "sport": "NBA",
    "date": "2026-12-31",
@@ -193881,6 +191168,28 @@
    "edge_prob": 0.04,
    "ev": 0.007,
    "edge_display": "4%",
+   "tier": "Light lean",
+   "units": 0,
+   "status": "loss",
+   "result_units": -1.0,
+   "beat_close": null
+  },
+  {
+   "id": "nba-401910233-3133626-ast",
+   "sport": "NBA",
+   "date": "2026-12-31",
+   "start": null,
+   "event": "Thunder vs Heat",
+   "market": "prop",
+   "selection": "Kenrich Williams under 2.5 assists",
+   "player": "Kenrich Williams",
+   "line": 2.5,
+   "price": -190.0,
+   "model_prob": 0.659,
+   "market_prob": 0.614,
+   "edge_prob": 0.045,
+   "ev": 0.007,
+   "edge_display": "5%",
    "tier": "Light lean",
    "units": 0,
    "status": "pending",
@@ -193927,8 +191236,8 @@
    "edge_display": "4%",
    "tier": "Light lean",
    "units": 0,
-   "status": "pending",
-   "result_units": null,
+   "status": "loss",
+   "result_units": -1.0,
    "beat_close": null
   },
   {
